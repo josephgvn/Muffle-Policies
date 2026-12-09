@@ -21,6 +21,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
 BASE_URL = "https://muffle.spendryapp.com"
 APP_STORE_URL = "https://apps.apple.com/app/muffle-mic-mute-button/id6817455178"
+# App Analytics campaign links (App Store Connect > Analytics > Acquisition > Campaigns). The buttons on the site carry
+# them, so App Store Connect shows how many page views, downloads and sales the site brings, in any browser.
+# The provider token is the one Apple's own link generator gives for this account; "ct" is the campaign name.
+CAMPAIGN_PROVIDER = "128270734"
 SUPPORT_EMAIL = "hello@spendryapp.com"
 # The unlock price in the United States, for llms.txt. Change it here if the price changes.
 PRICE_US = "US$9.99"
@@ -215,6 +219,14 @@ def app_store_id():
     return match.group(1) if match else ""
 
 
+def store_link(path):
+    """The App Store link for a button on the page at this path: guides count as their own campaign."""
+    if not (APP_STORE_URL and CAMPAIGN_PROVIDER):
+        return APP_STORE_URL
+    campaign = "site-guides" if path.startswith("guides/") else "site"
+    return f"{APP_STORE_URL}?pt={CAMPAIGN_PROVIDER}&ct={campaign}&mt=8"
+
+
 def page(lang, c, path, title, description, body, jsonld, languages, not_found=False):
     """path: site path without language prefix, like '' or 'guides/mute-zoom-with-airpods/'.
 
@@ -266,7 +278,7 @@ def page(lang, c, path, title, description, body, jsonld, languages, not_found=F
             "for(var i=0;i<wanted.length;i++){var code=pick(wanted[i]);"
             "if(code){if(code!=='en')location.replace(code+'/'+location.search+location.hash);return}}})()</script>\n"
         )
-    return f"""<!doctype html>
+    html = f"""<!doctype html>
 <html lang="{lang}" dir="{direction}">
 <head>
 <meta charset="utf-8">
@@ -320,6 +332,8 @@ def page(lang, c, path, title, description, body, jsonld, languages, not_found=F
 </body>
 </html>
 """
+    # Buttons only: the plain link stays in the structured data and in llms.txt.
+    return html.replace(f'href="{e(APP_STORE_URL)}"', f'href="{e(store_link(path))}"')
 
 
 def organization_ld():
