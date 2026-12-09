@@ -402,3 +402,23 @@ footer .langs a[aria-current] { color: var(--text); font-weight: 600; }
   [dir="rtl"] .film-sound { left: 12px; }
   .film-sound svg { width: 19px; height: 19px; }
 }
+
+/* Scripts to copy, the comparison table and the fact sheet. */
+.code { margin: 14px 0 2px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; font: 14px/1.55 ui-monospace, "SF Mono", SFMono-Regular, Menlo, monospace; text-align: left; white-space: pre; tab-size: 4; }
+.how-steps.compact li > div { flex: 1; min-width: 0; }
+.prose h3 { font-size: 21px; letter-spacing: calc(var(--track) * .4); margin: 36px 0 6px; }
+.prose h3 .muted { font-size: 15px; font-weight: 400; letter-spacing: 0; margin-inline-start: 6px; }
+.prose h3 + p { margin-top: 0; }
+.prose.flush { padding-bottom: 0; }
+.article-head .muted { margin: 14px 0 0; font-size: 15px; }
+.keys.wide table { font-size: 16px; }
+.keys.wide th, .keys.wide td { padding: 14px 10px; vertical-align: top; }
+.keys.wide thead th { white-space: nowrap; }
+.keys.wide tbody th, .keys.wide tbody td { white-space: nowrap; }
+.keys.wide tbody td:nth-child(2) { white-space: normal; min-width: 13em; }
+.keys.facts tbody th { width: 32%; color: var(--text-2); font-weight: 500; vertical-align: top; }
+.keys.facts tbody tr:last-child th, .keys.facts tbody tr:last-child td { color: inherit; }
+.keys.facts tbody tr:last-child th { color: var(--text-2); }
+.keys.facts td { overflow-wrap: anywhere; }
+.tips li a { font-weight: 500; }
+@media (max-width: 640px) { .keys.wide table { font-size: 15px; } .keys.facts tbody th { width: 38%; } }

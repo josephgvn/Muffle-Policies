@@ -295,6 +295,14 @@
         "Pada iPhone, menekan tangkai AirPods anda meredam panggilan. Pada Mac, Google Meet berjalan dalam Chrome, dan Chrome tidak menghantar tekanan itu ke halaman web. Anda menekan, mendengar nada ralat, dan Meet terus menghantar suara anda.",
         "Muffle membetulkan perkara ini untuk setiap panggilan Meet. Ia menerima tekanan AirPods itu sendiri dan meredam mikrofon Mac anda, jadi Meet mendengar kesenyapan walaupun tab berada di latar belakang."
       ],
+      "native": {
+        "title": "Cara redam Meet sendiri",
+        "items": [
+          "Tekan Command-D untuk mematikan atau menghidupkan mikrofon. Ia hanya berfungsi semasa tab Meet berada di hadapan.",
+          "Tahan Bar Ruang untuk bercakap semasa diredam. Hidupkannya dahulu: dalam Meet, buka Tetapan, kemudian Audio, kemudian hidupkan tekan untuk bercakap.",
+          "Tekanan AirPods bukan salah satu daripadanya. Meet berjalan dalam pelayar web, jadi ia tidak pernah menerima tekanan itu."
+        ]
+      },
       "steps_title": "Redam Google Meet dengan AirPods anda",
       "steps": [
         "Pasang Muffle dan benarkan akses mikrofon apabila diminta.",
@@ -323,9 +331,17 @@
       "description": "Redam Zoom di Mac dengan tekanan AirPods atau satu pintasan global, walaupun Zoom bukan tetingkap aktif. Berfungsi dalam aplikasi Zoom dan pelayar.",
       "h1": "Cara redam Zoom guna AirPods atau pintasan di Mac",
       "intro": [
-        "Pintasan Zoom sendiri, Command-Shift-A, hanya berfungsi semasa Zoom ialah aplikasi di hadapan. Apabila anda sedang mencatat nota atau berkongsi tetingkap lain, mencari butang redam mengambil masa beberapa saat yang janggal.",
+        "Pintasan Zoom sendiri, Command-Shift-A, hanya berfungsi semasa Zoom ialah aplikasi di hadapan, melainkan anda mengubah satu tetapan. Apabila anda sedang mencatat nota atau berkongsi tetingkap lain, mencari butang redam mengambil masa beberapa saat yang janggal.",
         "Muffle memberikan anda satu kawalan redam untuk Zoom dan setiap aplikasi lain: AirPods anda, pintasan global, atau bar menu. Ia meredam mikrofon itu sendiri, jadi ia berfungsi dalam aplikasi Zoom dan dalam panggilan Zoom pada pelayar."
       ],
+      "native": {
+        "title": "Cara redam Zoom sendiri pada Mac",
+        "items": [
+          "Command-Shift-A meredam dan menyahredam anda semasa Zoom berada di hadapan.",
+          "Zoom juga boleh menjadikan pintasan itu berfungsi dari aplikasi lain. Buka tetapan Zoom, kemudian Pintasan Papan Kekunci, dan tandakan kotak di sebelah pintasan redam. Ia masih meredam Zoom sahaja.",
+          "Tahan Bar Ruang untuk bercakap semasa diredam. Pilihan itu ada dalam tetapan Zoom, di bawah Audio."
+        ]
+      },
       "steps_title": "Redam Zoom dari mana-mana sahaja",
       "steps": [
         "Pasang Muffle dan benarkan akses mikrofon.",
@@ -361,6 +377,14 @@
         "Pintasan Teams, Command-Shift-M, hanya berfungsi apabila tetingkap Teams aktif. Dalam mesyuarat anda biasanya berada di tempat lain: dokumen, pelayar, skrin yang dikongsi.",
         "Muffle meredam mikrofon anda dari mana-mana sahaja, dalam aplikasi Teams dan Teams pada web. Tekan AirPods anda, tekan satu pintasan, atau klik bar menu."
       ],
+      "native": {
+        "title": "Cara redam Teams sendiri pada Mac",
+        "items": [
+          "Command-Shift-M meredam dan menyahredam anda semasa tetingkap Teams aktif.",
+          "Tahan Option-Bar Ruang untuk bercakap semasa diredam. Hidupkannya dahulu: dalam Teams, buka Tetapan, kemudian Privasi, kemudian hidupkan pintasan papan kekunci untuk menyahredam.",
+          "Kedua-dua pintasan itu sama dalam Teams di web, selagi tabnya berada di hadapan."
+        ]
+      },
       "steps_title": "Redam Teams dari mana-mana sahaja",
       "steps": [
         "Pasang Muffle dan benarkan akses mikrofon.",
@@ -396,6 +420,14 @@
         "Kawalan huddle Slack berada dalam tetingkap kecil yang mudah hilang di sebalik kerja anda, dan pintasan redamnya hanya berfungsi semasa Slack berada di hadapan.",
         "Muffle meredam mikrofon anda untuk Slack dan setiap aplikasi lain dengan satu pintasan atau tekanan AirPods, di mana-mana sahaja anda berada pada Mac anda."
       ],
+      "native": {
+        "title": "Pintasan Slack sendiri untuk huddle",
+        "items": [
+          "Command-Shift-Bar Ruang meredam dan menyahredam anda dalam huddle semasa Slack berada di hadapan.",
+          "Command-Shift-H memulakan, menyertai atau meninggalkan huddle.",
+          "Slack tidak mempunyai kekunci yang anda tahan untuk bercakap."
+        ]
+      },
       "steps_title": "Redam huddle dari mana-mana sahaja",
       "steps": [
         "Pasang Muffle dan benarkan akses mikrofon.",
@@ -431,6 +463,15 @@
         "Fungsi push to talk Discord memerlukan kebenaran tambahan pada Mac dan tidak berfungsi untuk Discord dalam pelayar web. Jika anda turut menyertai panggilan Meet atau Zoom, anda terpaksa menggunakan kekunci redam yang berbeza bagi setiap aplikasi.",
         "Muffle memberikan satu kekunci untuk kesemuanya. Ketik untuk meredam, tahan untuk bercakap, atau tekan AirPods anda."
       ],
+      "native": {
+        "title": "Pintasan redam Discord sendiri pada Mac",
+        "items": [
+          "Command-Shift-M meredam dan menyahredam anda. Command-Shift-D mematikan mik anda dan juga bunyi yang anda dengar.",
+          "Untuk memilih kekunci anda sendiri, buka Tetapan Pengguna, kemudian bahagian ikatan kekunci (Keybinds), dan tambah kekunci untuk togol redam, tekan untuk bercakap atau redam semasa ditahan.",
+          "Sebelum kekuncinya berfungsi dalam aplikasi lain, Discord meminta kebenaran tambahan dalam Tetapan Sistem, di bawah Privasi & Keselamatan.",
+          "Dalam pelayar web, kekunci Discord hanya berfungsi semasa tabnya berada di hadapan."
+        ]
+      },
       "steps_title": "Sediakan push to talk untuk Discord",
       "steps": [
         "Pasang Muffle dan benarkan akses mikrofon.",
@@ -485,6 +526,10 @@
         {
           "q": "Bolehkah saya meredam Webex dengan AirPods?",
           "a": "Ya, tekan tangkai fon kepala semasa mesyuarat. Pintasan papan kekunci berfungsi dengan sebarang set kepala."
+        },
+        {
+          "q": "Apakah pintasan redam Webex pada Mac?",
+          "a": "Command-Shift-M meredam dan menyahredam anda semasa Webex berada di hadapan. Pintasan Muffle berfungsi dari mana-mana aplikasi."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Semakin banyak panggilan dibuat dalam pelayar web: Google Meet, Teams di web, pejabat maya seperti SoWork dan Gather, Whereby, Jitsi. Setiap satunya mempunyai butang dan pintasan redam tersendiri, dan ia hanya berfungsi apabila tab tersebut berada di hadapan.",
         "Pelayar web juga mengabaikan tindakan menekan AirPods untuk meredam pada Mac. Muffle menerima tekanan tersebut, atau satu pintasan sejagat, dan meredam mikrofon bagi semua tab serentak."
       ],
+      "native": {
+        "title": "Apa yang pelayar web sendiri boleh lakukan",
+        "items": [
+          "Setiap laman panggilan mempunyai kekunci redamnya sendiri, seperti Command-D dalam Google Meet. Ia hanya berfungsi semasa tab itu berada di hadapan.",
+          "Meredam tab hanya mematikan apa yang anda dengar. Mikrofon anda kekal hidup.",
+          "macOS memaparkan titik jingga dalam bar menu semasa tab menggunakan mikrofon anda, jadi anda sentiasa boleh menyemaknya."
+        ]
+      },
       "steps_title": "Redam sebarang panggilan web",
       "steps": [
         "Pasang Muffle dan benarkan akses mikrofon.",
@@ -559,6 +612,18 @@
         "macOS mempunyai kekunci untuk imlak tetapi tiada untuk meredam mik anda. Setiap aplikasi panggilan mempunyai pintasan tersendiri, dan setiap satunya hanya berfungsi apabila aplikasi itu berada di hadapan.",
         "Muffle menambah satu pintasan yang meredam mikrofon itu sendiri, dalam semua aplikasi sekali gus. Lalai ialah Kawalan-Pilihan-M, dan anda boleh memilih sebarang kombinasi."
       ],
+      "native": {
+        "title": "Buat pintasan redam anda sendiri dengan aplikasi Pintasan",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Buka aplikasi Pintasan. Dalam tetapannya, di bawah Lanjutan, hidupkan pilihan yang membenarkan skrip dijalankan.",
+          "Cipta pintasan baharu, tambah tindakan yang menjalankan AppleScript dan gantikan teksnya dengan skrip ini. Ia menukar tahap input antara sifar dan 75.",
+          "Buka butiran pintasan dan tambah pintasan papan kekunci.",
+          "Ia percuma dan berfungsi dalam setiap aplikasi. Hadnya: tiada apa-apa yang menunjukkan anda diredam, tahap lama anda hilang, dan aplikasi panggilan yang melaraskan tahap boleh membatalkannya."
+        ]
+      },
       "steps_title": "Redam dengan satu pintasan",
       "steps": [
         "Pasang Muffle.",
@@ -670,6 +735,16 @@
         "Push to talk memastikan anda kekal diredam sehingga anda menahan kekunci. Ini cara paling mudah untuk kekal senyap dalam mesyuarat besar atau bilik bising, tetapi hanya segelintir aplikasi menyokongnya, dan masing-masing menggunakan kekunci berbeza.",
         "Muffle menambah fungsi push to talk pada setiap aplikasi di Mac anda. Pilih “Tekan untuk bercakap” dalam Tetapan, tahan pintasan untuk bercakap dan lepaskan untuk meredam semula."
       ],
+      "native": {
+        "title": "Aplikasi dengan tekan untuk bercakap sendiri",
+        "items": [
+          "Zoom: tahan Bar Ruang, selepas pilihan itu dihidupkan dalam tetapan audio Zoom.",
+          "Google Meet: tahan Bar Ruang, selepas tekan untuk bercakap dihidupkan dalam tetapan audio Meet.",
+          "Microsoft Teams: tahan Option-Bar Ruang, selepas pintasan untuk menyahredam dihidupkan dalam tetapan privasi Teams.",
+          "Discord: tahan kekunci yang anda tetapkan dalam bahagian ikatan kekunci.",
+          "Setiap satunya hanya berfungsi dalam aplikasinya sendiri, dan kebanyakannya hanya semasa aplikasi itu berada di hadapan."
+        ]
+      },
       "steps_title": "Gunakan push to talk",
       "steps": [
         "Pasang Muffle.",
@@ -701,6 +776,15 @@
         "Banyak aplikasi panggilan melaraskan tahap input sendiri menerusi ciri kawalan gandaan automatik. Anda telah menetapkan tahap yang baik dalam Tetapan Sistem, menyertai panggilan Google Meet, dan beberapa minit kemudian peluncur beralih lalu orang lain mendengar suara anda terlalu perlahan atau herot.",
         "Muffle boleh mengunci tahap mik anda. Apabila mana-mana aplikasi mengubahnya, Muffle mengembalikannya serta-merta."
       ],
+      "native": {
+        "title": "Matikannya dalam setiap aplikasi",
+        "items": [
+          "Zoom: buka Tetapan, kemudian Audio, dan matikan pelarasan automatik volum mikrofon.",
+          "Microsoft Teams: buka Tetapan, kemudian Peranti, dan matikan pelarasan automatik kepekaan mik.",
+          "Discord: buka Tetapan Pengguna, kemudian Suara & Video, dan matikan kawalan gandaan automatik.",
+          "Google Meet tidak mempunyai suis untuk ini. Di sana, mengunci tahap ialah penyelesaian yang mudah."
+        ]
+      },
       "steps_title": "Kunci tahap mik anda",
       "steps": [
         "Pasang Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Tiada kekunci redam untuk mikrofon pada Mac. Bergantung pada aplikasi dan situasi, anda mempunyai beberapa pilihan, dan hanya sebahagian daripadanya berfungsi di mana-mana."
       ],
+      "native": {
+        "title": "Redam dengan macOS sahaja",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Buka Tetapan Sistem, kemudian Bunyi, kemudian Input. Pilih mikrofon anda dan seret gelangsar volum input sepenuhnya ke kiri.",
+          "Atau tampal baris ini ke dalam Terminal. Ia menetapkan tahap input kepada sifar.",
+          "Untuk didengari semula, seret gelangsar itu kembali, atau jalankan baris yang sama dengan 75 menggantikan 0.",
+          "Ini mengubah tahap dan bukan suis sebenar. Tiada apa-apa pada skrin yang menunjukkan anda diredam, sesetengah mikrofon masih menangkap bunyi pada sifar, dan aplikasi panggilan yang melaraskan tahap anda boleh menaikkannya semula."
+        ]
+      },
       "steps_title": "Pilihan anda",
       "steps": [
         "Butang atau pintasan aplikasi panggilan itu sendiri. Ia hanya berfungsi dalam aplikasi tersebut, dan hanya apabila aplikasi itu berada di hadapan.",

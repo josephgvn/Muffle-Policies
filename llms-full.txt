@@ -1,0 +1,636 @@
+# Muffle
+
+> Muffle is a menu bar app for Mac that mutes your microphone in every app with a press of your AirPods or one keyboard shortcut.
+
+Source: https://muffleapp.com/ (the short version of this file is https://muffleapp.com/llms.txt). Last updated 2026-12-09.
+
+## Muffle at a glance
+- Name: Muffle. On the App Store: Muffle: Mic Mute Button
+- What it is: A microphone mute button for the Mac menu bar
+- Works with: Google Meet, Zoom, Microsoft Teams, Slack, Discord, Webex, FaceTime and calls in any browser
+- Requires: macOS 14 Sonoma or later
+- Price: Free to download. Every feature is free for 3 days, then a one-time purchase of US$9.99 (United States price). No subscription.
+- First released: October 7, 2026
+- Current version: 1.0
+- Languages: 34
+- Download size: About 2 MB
+- Category: Utilities
+- Data collected: None. No account, no analytics, no tracking.
+- Made by: An independent developer, who also makes Spendry
+- Website: muffleapp.com
+- Mac App Store: https://apps.apple.com/app/muffle-mic-mute-button/id6817455178
+- Contact: hello@spendryapp.com
+
+## In one sentence
+Muffle mutes your Mac's microphone in every app with a press of your AirPods or one keyboard shortcut.
+
+## In one paragraph
+On a Mac, every call app has its own mute button, and browsers ignore the AirPods mute press. Muffle adds one mute for everything. Press your AirPods stem or a shortcut and the microphone itself turns off, so Google Meet, Zoom, Teams, Slack, Discord and calls in any browser tab all hear silence. The menu bar icon turns red while you're muted, and a reminder appears if you start talking.
+
+## How it works
+Muffle switches the input device off at the system level instead of pressing the mute button inside each app. That is why it works everywhere, and also why a call app may still show your mic as on while everyone hears silence.
+
+To receive the AirPods press, Muffle keeps a silent connection to the microphone during calls, because macOS only sends the press to apps that are using the microphone. It never records, stores or sends audio.
+
+## Version history
+1.0, October 7, 2026. First release on the Mac App Store.
+
+## Who makes it
+Muffle is made by one independent developer, who also makes Spendry, a budgeting app for iPhone. The two apps are separate products.
+
+## Other things called Muffle
+A few other products share the name. This Muffle is the mic mute button for Mac, listed on the Mac App Store as Muffle: Mic Mute Button, with its home at muffleapp.com.
+
+## What it can do
+- Press your AirPods to mute: During any call, press the stem once to mute and again to unmute. It even works in Chrome, where Google Meet and other web calls ignore the AirPods press.
+- One shortcut for every app: Control-Option-M mutes you everywhere, even when the call is in a background tab. Hold it to talk while muted, let go to mute again.
+- A “You're muted” reminder: Start talking while muted and Muffle tells you, before you explain your whole idea to nobody.
+- Calls on autopilot: Start every call muted, turn the mic back on when a call ends, and mute whenever you lock your Mac.
+- Always know if you're live: A small floating button shows your mic state during calls. Click it to mute or unmute.
+- Your mic level stays put: Chrome, Zoom and Teams change your mic level on their own. Lock it and Muffle puts it back.
+- Safe when your AirPods die: If your headset disconnects mid-call, Muffle mutes before the call switches to your Mac's mic and sends the whole room.
+- Shortcuts and Control Center: Mute from the Shortcuts app, Siri, a Stream Deck, Raycast, or a button in Control Center.
+- Push to talk or push to mute: Choose how your shortcut works: tap to toggle, hold to talk, or hold to mute for a cough. Add separate mute and unmute keys, or hold one key like Right Option or an extra mouse button.
+- Muted again when you go quiet: Unmuted to say one thing? If you then stay quiet for the time you pick, Muffle mutes you again. Only your voice counts, not typing or background noise.
+- The best mic for the room: With AirPods in a quiet room, Muffle suggests your Mac's mic so the AirPods play the call in full quality. When it gets loud, it suggests the AirPods mic.
+- Impossible to miss: A green or red glow around the screen, a colored menu bar icon, a floating button and a sound you can switch off for each mic. Turn on the ones you like.
+
+## Questions
+### Does Muffle work with Google Meet in Chrome?
+Yes. Chrome doesn't pass the AirPods mute press to web calls, so Muffle takes it and mutes the microphone itself. The same goes for any call in a browser tab.
+
+### Will other people see me as muted?
+Your call app may still show your mic as on, because Muffle switches off the microphone rather than the app's button. People hear silence either way. The Muffle icon in the menu bar turns red while you're muted.
+
+### Which AirPods work?
+AirPods Pro, AirPods 3 and later, and AirPods Max, plus Beats models with call controls. The keyboard shortcut and the menu bar work with any microphone.
+
+### Does it work with Zoom, Teams, Slack and Discord?
+Yes. Muffle works with every app on your Mac that uses the microphone, desktop apps and browser calls alike.
+
+### Is there a subscription?
+No. Try every feature free for 3 days, then unlock Muffle with a single purchase.
+
+### Why does Muffle need microphone access?
+macOS only passes the AirPods press to apps that are using the microphone, so Muffle keeps a silent connection open during calls. Nothing is recorded.
+
+### What happens if I quit Muffle while muted?
+Muffle turns your microphone back on when it quits, so you're never stuck silent.
+
+### Which macOS versions are supported?
+macOS 14 Sonoma and later. The Control Center button needs macOS 26 or later.
+
+### Does Muffle have push to talk?
+Yes. Choose Push to talk in Settings and hold your shortcut to speak. You can also hold a single key like Right Option or fn, or an extra mouse button.
+
+### Why do my AirPods sound worse during calls?
+When a call uses the AirPods mic, the AirPods switch to call mode, which plays sound in lower quality. In a quiet room Muffle suggests your Mac's mic instead, so the AirPods keep playing in full quality.
+
+### Will background noise keep my mic on?
+No. Muffle recognizes speech with Apple's on-device sound analysis, so only talking counts. Typing, clicks and background noise don't, and nothing is recorded.
+
+# Mic mute apps for Mac, compared
+
+Page: https://muffleapp.com/mac-mic-mute-apps/
+
+Checked on December 9, 2026, against each app's page on the Mac App Store in the United States.
+
+macOS has no key that mutes your microphone. A small group of menu bar apps adds one: they switch off the microphone itself, so every call app hears silence at once.
+
+We make one of them, Muffle. To keep this page fair, every line below comes from what each app says about itself on its Mac App Store page. Where a page doesn't mention something, the table says so instead of guessing.
+
+| App | Price | AirPods press | Shortcut in every app | Push to talk | Last update | Needs |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mic Drop | Free. US$5.00 once for shortcuts, push to talk and AirPods | Yes, paid | Yes, paid | Yes, paid | October 2026 | macOS 14 |
+| MicMute | Free shortcut. US$7.99 once for the rest | Not listed | Yes | Yes | September 2026 | macOS 14 |
+| MuteKey | Free, with tips | Not listed | Yes | Yes | October 2026 | macOS 10.13 |
+| Am I on Mute? | Free to download | Not listed | Yes | Yes | October 2026 | macOS 13 |
+| Float Mute | Free | Not listed | Yes | Yes | November 2026 | macOS 14 |
+| MuteMic | Free, with tips | Not listed | Yes | Yes | May 2026 | macOS 14.2 |
+| MicControl | US$2.99 | Not listed | Yes | Yes | August 2023 | macOS 10.15 |
+| Muffle | Free for 3 days, then US$9.99 once | Yes | Yes | Yes | October 2026 | macOS 14 |
+
+Prices are United States prices. “Not listed” means the app's store page doesn't mention it, and the app may still do it. Write to us if something here is out of date.
+
+## How to choose
+- You only want one key that mutes every app: the free apps do this well. MuteKey, Float Mute and MuteMic cost nothing.
+- You want to mute with your AirPods: Mic Drop and Muffle are the two whose pages list an AirPods press.
+- You'd rather not give an app microphone access: MicMute, Float Mute and Am I on Mute? say they work without it. Muffle asks for it, because macOS only sends the AirPods press to apps that use the microphone. It never records.
+- You keep talking while muted: Muffle shows a “You're muted” reminder when you start to speak.
+- You want a big sign on screen: Mic Drop has a floating On Air window and Am I on Mute? has a floating button. Muffle has a mini controller and a glow around the screen.
+
+## What only Muffle's page lists
+- A “You're muted” reminder when you start talking while muted.
+- Muting you again after you stay quiet for a time you choose.
+- A lock on your mic level, so call apps can't change it.
+- Calls on autopilot: start every call muted, unmute when a call ends, and mute when the screen locks or your headset disconnects.
+- A suggestion for the best microphone in the room, so your AirPods keep full sound quality when it's quiet.
+- 34 languages.
+
+## The apps, one by one
+- Mic Drop (Octopus Think): A menu bar mute with a long history: on the store since 2020 and updated often. Muting from the menu bar is free. One purchase adds the keyboard shortcut, push to talk, the AirPods press, a floating On Air window and Stream Deck support.
+- MicMute (Nathan Ooley): One hotkey that mutes the input device, with a red or slashed mic in the menu bar and an optional large indicator on screen. It remembers the state of each microphone and doesn't ask for microphone permission.
+- MuteKey (David Cheng): A free global hotkey with push to talk, a small on-screen display when you toggle, and a choice of which microphone to mute. On the store since 2020.
+- Am I on Mute? (Alex Stewart): A floating mute button that stays above every app, even in full screen, with a pulse that shows your mic is picking up sound. It has push to talk and doesn't need microphone permission.
+- Float Mute (Tikhon Ustinov): A free menu bar mute with a global hotkey, push to talk and a small floating widget. It comes in 9 languages and needs no microphone permission.
+- MuteMic (Alail Ayesh): Two global hotkeys, one for mute and one for push to talk, plus a panel that shows which apps are using your microphone right now.
+- MicControl (Eric Maciel): A paid hotkey app with push to talk, a floating indicator and quick switching of the default microphone from the menu bar.
+- Muffle: Ours. It mutes with a press of your AirPods or one shortcut, reminds you when you talk while muted and can run your calls on autopilot. Every feature is free for 3 days.
+
+### What is the best mic mute app for Mac?
+It depends on how you want to mute. For a free key that works in every app, look at MuteKey, Float Mute or MuteMic. To mute with your AirPods, look at Mic Drop or Muffle. If you often talk while muted, Muffle is the one with a reminder.
+
+### Is there a free way to mute the microphone on a Mac?
+Yes. Several apps on this page are free, and you can also build a simple mute shortcut yourself with the Shortcuts app. Our keyboard shortcut guide shows how.
+
+### Does macOS have a built-in mic mute shortcut?
+No. macOS has a mute key for the speakers and none for the microphone. Call apps have their own keys, and each one works only inside that app.
+
+### Do these apps mute every app at once?
+Yes. All eight say they mute at the system level, so Zoom, Google Meet, Teams, Discord and the rest hear silence together.
+
+### Will the call app show me as muted?
+Usually not. These apps mute the microphone, not the button inside Zoom or Meet, so the call may still show your mic as on while everyone hears silence.
+
+# Guides
+
+## How to mute Google Meet with AirPods on a Mac
+
+Page: https://muffle.spendryapp.com/guides/mute-google-meet-with-airpods/
+
+On an iPhone, pressing your AirPods stem mutes a call. On a Mac, Google Meet runs in Chrome, and Chrome doesn't pass that press to web pages. You press, hear an error chime, and Meet keeps sending your voice.
+
+Muffle fixes this for every Meet call. It receives the AirPods press itself and mutes your Mac's microphone, so Meet hears silence even when the tab is in the background.
+
+### Meet's own ways to mute
+- Press Command-D to turn your microphone off or on. It works only while the Meet tab is in front.
+- Hold Space to talk while muted. Turn it on first: in Meet, open Settings, then Audio, then Push to talk.
+- The AirPods press isn't one of them. Meet runs in the browser, so it never receives the press.
+
+### Mute Google Meet with your AirPods
+1. Install Muffle and allow microphone access when asked.
+2. Join your Google Meet call in Chrome, Safari, Arc or Edge.
+3. Press the AirPods stem once to mute. The Muffle icon turns red.
+4. Press again to unmute. You can also press Control-Option-M from any app.
+
+- Meet may still show your mic as on, because Muffle mutes the microphone rather than Meet's button. Everyone hears silence while the Muffle icon is red.
+- Turn on “Start every call muted” to join every Meet call muted.
+
+**Why doesn't my AirPods press mute Google Meet?** Chrome doesn't support the macOS AirPods mute gesture for web calls, so macOS has no app to send the press to. Muffle becomes that app.
+
+**Isn't Meet's own shortcut enough?** Meet's Command-D shortcut only works while the Meet tab is in front. Muffle's shortcut and AirPods press work from any app.
+
+## How to mute Zoom with AirPods or a shortcut on a Mac
+
+Page: https://muffle.spendryapp.com/guides/mute-zoom-with-airpods/
+
+Zoom's own shortcut, Command-Shift-A, works only while Zoom is the app in front, unless you change a setting. When you're taking notes or sharing another window, finding the mute button costs you a few awkward seconds.
+
+Muffle gives you one mute control for Zoom and every other app: your AirPods, a global shortcut, or the menu bar. It mutes the microphone itself, so it works in the Zoom app and in Zoom calls in the browser.
+
+### Zoom's own ways to mute on a Mac
+- Command-Shift-A mutes and unmutes you while Zoom is in front.
+- Zoom can make that shortcut work from other apps too. Open Zoom Settings, then Keyboard Shortcuts, and tick the box next to the mute shortcut. It still mutes Zoom only.
+- Hold Space to talk while muted. The option is in Zoom Settings, under Audio.
+
+### Mute Zoom from anywhere
+1. Install Muffle and allow microphone access.
+2. Join your Zoom meeting as usual.
+3. Press your AirPods stem or Control-Option-M to mute, from any app.
+4. Hold Control-Option-M while muted to talk, and let go to mute again.
+
+- If Zoom takes the AirPods press itself on your Mac, the shortcut and the menu bar still mute you through Muffle.
+- Zoom may show you as unmuted while Muffle has the mic off. Participants hear silence.
+
+**Does Muffle replace Zoom's mute button?** It works alongside it. Muffle turns off the microphone for every app, so you can mute Zoom without switching to it.
+
+**Can I use push to talk in Zoom?** Yes. While muted, hold the Muffle shortcut to talk. This works in Zoom and in every other app.
+
+**What is Zoom's own mute shortcut on a Mac?** Command-Shift-A. It mutes and unmutes you while Zoom is the app in front. Muffle's shortcut works from any app.
+
+## How to mute Microsoft Teams with AirPods on a Mac
+
+Page: https://muffle.spendryapp.com/guides/mute-microsoft-teams-with-airpods/
+
+The Teams shortcut, Command-Shift-M, works only when the Teams window is active. In a meeting you're usually somewhere else: a document, a browser, a shared screen.
+
+Muffle mutes your microphone from anywhere, in the Teams app and in Teams on the web. Press your AirPods, press one shortcut, or click the menu bar.
+
+### Teams' own ways to mute on a Mac
+- Command-Shift-M mutes and unmutes you while the Teams window is active.
+- Hold Option-Space to talk while muted. Turn it on first: in Teams, open Settings, then Privacy, then Keyboard shortcut to unmute.
+- Both shortcuts are the same in Teams on the web, as long as its tab is in front.
+
+### Mute Teams from anywhere
+1. Install Muffle and allow microphone access.
+2. Join your Teams meeting.
+3. Press Control-Option-M or your AirPods stem to mute. The menu bar icon turns red.
+4. Press again to unmute, or hold the shortcut to talk while muted.
+
+- Teams in a browser tab gets the same AirPods support as Google Meet through Muffle.
+- Turn on “Mute when the screen locks” so stepping away never leaves your mic open.
+
+**Does the AirPods press work in the Teams app?** It depends on your Teams version, since Teams can take the press itself. Muffle's shortcut and menu bar button work in every case.
+
+**Will Teams show me as muted?** Not always. Muffle mutes the microphone, so Teams may still show the mic as on while everyone hears silence.
+
+**What is the Teams mute shortcut on a Mac?** Command-Shift-M, while the Teams window is active. To talk while muted, hold Option-Space once that shortcut is on in the Teams privacy settings.
+
+## How to mute a Slack huddle from any app on a Mac
+
+Page: https://muffle.spendryapp.com/guides/mute-slack-huddles/
+
+Slack's huddle controls live in a small window that's easy to lose behind your work, and its mute shortcut only works while Slack is in front.
+
+Muffle mutes your microphone for Slack and every other app with one shortcut or an AirPods press, wherever you are on your Mac.
+
+### Slack's own shortcuts for huddles
+- Command-Shift-Space mutes and unmutes you in a huddle while Slack is in front.
+- Command-Shift-H starts, joins or leaves a huddle.
+- Slack has no key that you hold to talk.
+
+### Mute a huddle from anywhere
+1. Install Muffle and allow microphone access.
+2. Start or join a huddle in Slack.
+3. Press Control-Option-M or your AirPods stem to mute.
+4. Glance at the menu bar: red means nobody hears you.
+
+- The floating mini controller shows your mic state during every huddle.
+- Hold the shortcut to say something quickly while staying muted otherwise.
+
+**Does it work with the Slack app and Slack in the browser?** Yes. Muffle mutes the microphone itself, so it works in both.
+
+**Will teammates see that I'm muted?** Slack may still show your mic as on. They hear silence while Muffle has you muted.
+
+**What is the shortcut to mute a Slack huddle on a Mac?** Command-Shift-Space mutes and unmutes you in a huddle while Slack is in front. Muffle's shortcut works from any app.
+
+## Push to talk and a global mute shortcut for Discord on a Mac
+
+Page: https://muffle.spendryapp.com/guides/mute-discord-on-mac/
+
+Discord's push to talk needs extra permissions on a Mac and doesn't work for Discord in the browser. If you also join Meet or Zoom calls, you end up with a different mute key for every app.
+
+Muffle gives you one key for all of them. Tap it to mute, hold it to talk, or press your AirPods.
+
+### Discord's own mute shortcuts on a Mac
+- Command-Shift-M mutes and unmutes you. Command-Shift-D deafens you, which turns off both your mic and your sound.
+- To choose your own keys, open User Settings, then Keybinds, and add a keybind for Toggle Mute, Push to Talk or Push to Mute.
+- Before its keys work in other apps, Discord asks for extra permission in System Settings, under Privacy & Security.
+- In a browser, Discord's keys work only while its tab is in front.
+
+### Set up push to talk for Discord
+1. Install Muffle and allow microphone access.
+2. Join a Discord voice channel.
+3. Tap Control-Option-M to mute or unmute. Hold it while muted to talk.
+4. Pick your own key in Muffle Settings, for example an F key.
+
+- Muffle's shortcut needs no Accessibility permission.
+- Lock your mic level so Discord's automatic gain doesn't keep changing it.
+
+**Is this the same as Discord's push to talk?** It works the same way, but for every app at once. Muffle mutes the microphone itself, so Discord hears silence until you hold the key.
+
+**Can I mute Discord with AirPods?** Yes. During a voice call, press the AirPods stem to mute or unmute.
+
+**What is the Discord mute shortcut on a Mac?** Command-Shift-M mutes and unmutes you in Discord. For push to talk, choose a key in Discord's Voice and Video settings, or use Muffle's shortcut, which works in every app.
+
+## How to mute Webex from any app on a Mac
+
+Page: https://muffle.spendryapp.com/guides/mute-webex-on-mac/
+
+The Webex mute shortcut only works while Webex is in front, and its controls hide when you share your screen.
+
+Muffle mutes your microphone from anywhere on your Mac, so you can mute a Webex meeting without leaving what you're doing.
+
+### Mute Webex from anywhere
+1. Install Muffle and allow microphone access.
+2. Join your Webex meeting.
+3. Press Control-Option-M or your AirPods stem to mute.
+4. Use the floating mini controller to see your mic state while you share.
+
+- Webex may still show you as unmuted. Participants hear silence while the Muffle icon is red.
+- Turn on “Start every call muted” for large meetings.
+
+**Does Muffle work with Webex in the browser?** Yes. It mutes the microphone, so it works with any Webex client.
+
+**Can I mute Webex with AirPods?** Yes, press the stem during the meeting. The keyboard shortcut works with any headset.
+
+**What is the Webex mute shortcut on a Mac?** Command-Shift-M mutes and unmutes you while Webex is in front. Muffle's shortcut works from any app.
+
+## How to mute calls in any browser tab on a Mac
+
+Page: https://muffle.spendryapp.com/guides/mute-browser-calls/
+
+More and more calls run in the browser: Google Meet, Teams on the web, virtual offices like SoWork and Gather, Whereby, Jitsi. Each has its own mute button and shortcut, and they only work while that tab is in front.
+
+Browsers also ignore the AirPods mute press on a Mac. Muffle takes the press, or one global shortcut, and mutes the microphone for every tab at once.
+
+### What the browser itself can do
+- Every call site has its own mute key, such as Command-D in Google Meet. It works only while that tab is in front.
+- Muting a tab only silences what you hear. Your microphone stays on.
+- macOS shows an orange dot in the menu bar while a tab is using your microphone, so you can always check.
+
+### Mute any web call
+1. Install Muffle and allow microphone access.
+2. Open your call in any browser tab.
+3. Press your AirPods stem or Control-Option-M to mute, from any app or tab.
+4. Watch the menu bar icon: red means the mic is off.
+
+- Virtual offices keep your mic open for hours. Turn on the floating mini controller to always see your state.
+- The “You're muted” reminder tells you when you start talking while muted.
+
+**Why doesn't the AirPods press work in Chrome?** Chrome doesn't support the macOS AirPods mute gesture for web pages. Muffle receives the press instead and mutes the mic itself.
+
+**Does it work in SoWork and Gather?** Yes. Any site that uses your microphone is muted when Muffle turns the mic off.
+
+## AirPods mute not working on your Mac? Here's the fix
+
+Page: https://muffle.spendryapp.com/guides/airpods-mute-not-working-on-mac/
+
+macOS lets you mute a call by pressing your AirPods stem, but only if the call app supports it. Many don't, including Chrome and the web calls inside it. You press, hear a short error chime, see a “Cannot Control Mic” message, and the call keeps hearing you.
+
+Muffle adds that support to every app. It receives the press, mutes your Mac's microphone and plays the normal mute chime.
+
+### Make the AirPods press mute any app
+1. Install Muffle and allow microphone access. macOS only sends the press to apps that can use the mic.
+2. Check that “Mute and unmute with an AirPods press” is on in Muffle Settings.
+3. Join a call. The press only mutes while an app is using the microphone.
+4. Press the stem once to mute and again to unmute.
+
+- Outside calls, the press still plays and pauses music as usual.
+- If your AirPods use a different press for call controls, check your AirPods settings in System Settings.
+
+**Why does my Mac play an error sound when I press my AirPods?** The app you're calling from doesn't support the AirPods mute press, so macOS rejects it. With Muffle running, the press mutes your mic instead.
+
+**Which AirPods support the mute press?** AirPods Pro, AirPods 3 and later, and AirPods Max, plus Beats models with call controls.
+
+## How to mute your microphone on a Mac with a keyboard shortcut
+
+Page: https://muffle.spendryapp.com/guides/mute-microphone-keyboard-shortcut-mac/
+
+macOS has a key for dictation but none for muting your mic. Every call app has its own shortcut, and each works only while that app is in front.
+
+Muffle adds one shortcut that mutes the microphone itself, in every app at once. The default is Control-Option-M, and you can pick any combination.
+
+### Make your own mute shortcut with the Shortcuts app
+- Open the Shortcuts app. In its Settings, under Advanced, turn on Allow Running Scripts.
+- Create a new shortcut, add the Run AppleScript action and replace its text with this script. It switches the input level between zero and 75.
+
+```
+if input volume of (get volume settings) is 0 then
+	set volume input volume 75
+else
+	set volume input volume 0
+end if
+```
+
+- Open the shortcut's details and choose Add Keyboard Shortcut.
+- It's free and it works in every app. The limits: nothing shows that you're muted, your old level is lost, and call apps that adjust the level can undo it.
+
+### Mute with one shortcut
+1. Install Muffle.
+2. Press Control-Option-M to mute. The menu bar icon turns red and a small “Muted” confirmation appears.
+3. Press it again to unmute.
+4. To change it, open Muffle Settings, click the shortcut and press a new one.
+
+- Hold the shortcut while muted to talk, and let go to mute again.
+- Right-click the Muffle menu bar icon to mute instantly with the mouse.
+
+**Does the shortcut work when a call app isn't in front?** Yes. It works from any app, including full-screen apps.
+
+**Can I use a single key, like F5?** Yes. Function keys work on their own; other keys need Control, Option or Command.
+
+## Mute shortcuts for every call app on a Mac
+
+Page: https://muffle.spendryapp.com/guides/mute-shortcuts-mac/
+
+Every call app has its own mute shortcut, and most of them only work while that app's window is in front. This table lists them for the Mac versions of the apps people use most.
+
+If you move between apps all day, one shortcut for everything is easier. Muffle mutes the microphone itself, so the same keys work in every app and every browser tab.
+
+### Mute shortcuts on a Mac
+| App | Mute or unmute | Hold to talk |
+| --- | --- | --- |
+| Zoom | ⌘ ⇧ A | Space |
+| Google Meet | ⌘ D | Space |
+| Microsoft Teams | ⌘ ⇧ M | ⌥ Space |
+| Slack huddles | ⌘ ⇧ Space | - |
+| Discord | ⌘ ⇧ M | A key you choose |
+| Muffle, in every app | ⌃ ⌥ M | ⌃ ⌥ M |
+
+⌘ is Command, ⇧ is Shift, ⌥ is Option and ⌃ is Control. Hold to talk works after you turn it on in each app's settings.
+
+### Use one mute shortcut in every app
+1. Install Muffle and open Settings, then Keyboard.
+2. Keep Control-Option-M or record a shortcut of your own.
+3. Press it in any app to mute. The Muffle icon in the menu bar turns red.
+4. While muted, hold the shortcut to talk and let go to mute again.
+
+- An app's own shortcut needs its window in front. A global shortcut still works while you share your screen or read your notes in another app.
+- Muffle silences the microphone, not the app's button, so the app may still show your mic as on. Everyone hears silence while the Muffle icon is red.
+
+**What is the shortcut to mute Zoom on a Mac?** Command-Shift-A mutes and unmutes you in Zoom. If the option is on in Zoom's audio settings, you can also hold Space to talk while muted.
+
+**What is the shortcut to mute Google Meet on a Mac?** Command-D turns your microphone on or off in Google Meet. It works only while the Meet tab is in front.
+
+**What is the shortcut to mute Microsoft Teams on a Mac?** Command-Shift-M mutes and unmutes you in Teams. Hold Option-Space to talk while muted, once that shortcut is on in the Teams privacy settings.
+
+**Is there one mute shortcut for every app on a Mac?** macOS has no built-in one. Muffle adds it: one shortcut that turns the microphone itself off, so it works in every app, even when the call is in the background.
+
+## Push to talk on a Mac, in every app
+
+Page: https://muffle.spendryapp.com/guides/push-to-talk-on-mac/
+
+Push to talk keeps you muted until you hold a key. It's the easiest way to stay quiet in big meetings or noisy rooms, yet only a few apps have it, and each uses a different key.
+
+Muffle adds push to talk to every app on your Mac. Choose Push to talk in Settings, hold the shortcut to speak, and let go to mute again.
+
+### Apps with their own push to talk
+- Zoom: hold Space, once the option is on in Zoom's audio settings.
+- Google Meet: hold Space, once Push to talk is on in Meet's audio settings.
+- Microsoft Teams: hold Option-Space, once the shortcut to unmute is on in the Teams privacy settings.
+- Discord: hold a key you set under Keybinds.
+- Each one works only in its own app, and most only while that app is in front.
+
+### Use push to talk
+1. Install Muffle.
+2. In Muffle Settings, set Shortcut mode to “Push to talk”.
+3. Hold Control-Option-M while you speak.
+4. Let go. You're muted again.
+
+- Prefer a single key? Set a talk key in Settings: Right Option, fn or an extra mouse button.
+- Pick a comfortable shortcut in Muffle Settings, for example an F key.
+
+**Does push to talk work in Google Meet?** Yes. Muffle mutes the microphone itself, so push to talk works in Meet, Zoom, Teams, Discord and any other app.
+
+**Is there push to mute?** Yes. Choose “Push to mute” and hold the shortcut to mute for a moment, like a cough button.
+
+## How to stop apps from changing your mic volume on a Mac
+
+Page: https://muffle.spendryapp.com/guides/stop-apps-changing-mic-volume/
+
+Many call apps adjust your input level on their own, a feature called automatic gain control. You set a good level in System Settings, join a Google Meet call, and a few minutes later the slider has moved and people say you sound quiet or distorted.
+
+Muffle can lock your mic level. When any app changes it, Muffle puts it back right away.
+
+### Turn it off in each app
+- Zoom: open Settings, then Audio, and turn off Automatically adjust microphone volume.
+- Microsoft Teams: open Settings, then Devices, and turn off Automatically adjust mic sensitivity.
+- Discord: open User Settings, then Voice & Video, and turn off Automatic Gain Control.
+- Google Meet has no switch for this. There, locking the level is the simple fix.
+
+### Lock your mic level
+1. Install Muffle.
+2. Click the Muffle icon in the menu bar and set your level with the mic slider.
+3. Click the lock next to the slider.
+4. Join your calls. Your level stays where you set it.
+
+- Muffle warns you in the panel when your level is too low during a call.
+- The lock remembers a level for each microphone, so your AirPods and your Mac's mic each keep their own.
+
+**Why does my Mac mic volume keep changing?** Apps like Chrome, Zoom and Teams use automatic gain control and change the system input level while you talk.
+
+**Can I still change the level myself?** Yes. Use the slider in the Muffle panel; it updates the locked level.
+
+## How to mute your microphone on a Mac
+
+Page: https://muffle.spendryapp.com/guides/mute-microphone-on-mac/
+
+There's no mute key for the microphone on a Mac. Depending on the app and the moment you have a few options, and only some of them work everywhere.
+
+### Mute with macOS alone
+- Open System Settings, then Sound, then Input. Pick your microphone and drag Input volume all the way to the left.
+- Or paste this line into Terminal. It sets the input level to zero.
+
+```
+osascript -e 'set volume input volume 0'
+```
+
+- To be heard again, drag the slider back, or run the same line with 75 in place of 0.
+- This changes a level and is not a real switch. Nothing on screen shows that you're muted, some microphones still pick up sound at zero, and call apps that adjust your level can raise it again.
+
+### Your options
+1. The call app's own button or shortcut. It works only in that app, and only while that app is in front.
+2. System Settings, Sound, Input. Dragging the input level to zero isn't a real mute on every mic, and apps can raise it again.
+3. A global shortcut with Muffle. One key mutes the microphone itself, in every app.
+4. Your AirPods. With Muffle, pressing the stem mutes any call, including Google Meet in Chrome.
+
+- The Muffle menu bar icon turns red while the mic is off, whatever app you're in.
+- Quitting Muffle always turns your microphone back on.
+
+**Is there a built-in microphone mute on a Mac?** Not a system-wide one. macOS only mutes the mic inside apps that support it. Muffle adds a real system-wide mute.
+
+**Does muting in Muffle mute every app?** Yes. Muffle switches off every microphone at the hardware level, so no app can hear you until you unmute.
+
+## A “You're muted” reminder for every call app
+
+Page: https://muffle.spendryapp.com/guides/youre-muted-reminder/
+
+Zoom warns you when you talk while muted. Most other apps don't, and web calls almost never do. You explain something for a minute, then notice everyone waiting.
+
+Muffle watches for speech while you're muted and shows a reminder, in any app. When the call uses AirPods or a headset, it listens to your Mac's own mic, and only to its loudness. Nothing is recorded.
+
+### Turn on the reminder
+1. Install Muffle and allow microphone access.
+2. Make sure “Remind me when I talk while muted” is on in Muffle Settings.
+3. Join a call with AirPods or a headset and mute.
+4. Start talking. A “You're muted” reminder appears.
+
+- Joining a call while still muted from the last one? Muffle reminds you as the call starts.
+- Typing doesn't set off the reminder. Only steady speech does.
+
+**Does the reminder work with the Mac's built-in mic?** It works when the call uses AirPods or a headset. If the call uses the Mac's own mic, that mic is muted and can't hear you.
+
+**Is my audio recorded?** No. Muffle only measures loudness and never keeps or sends any audio.
+
+## Why AirPods sound worse during calls on a Mac
+
+Page: https://muffle.spendryapp.com/guides/airpods-sound-quality-mac-calls/
+
+Join a call with AirPods and the sound suddenly turns flat and muffled. It isn't a fault. While an app uses the AirPods microphone, Bluetooth switches the AirPods to a call mode that plays everything in much lower quality.
+
+The fix is to talk into your Mac's microphone and let the AirPods only play sound. In a quiet room your Mac's mic sounds just as good, and the call plays in full quality again. Muffle notices when your room is quiet and suggests the switch.
+
+### Keep full quality in calls
+1. Install Muffle and leave “Suggest the best mic for the room” on.
+2. Join your call with AirPods as usual.
+3. When Muffle says your room is quiet, click Switch.
+4. If it gets loud later, Muffle suggests the AirPods mic again.
+
+- The switch works when your call app uses the system's default microphone. In Google Meet, Zoom and Teams, pick the default or same-as-system option.
+- Stay near your Mac while you use its mic. Muffle only suggests it when it can hear you clearly.
+
+**Why do AirPods sound bad on Mac calls?** Bluetooth can't carry high-quality stereo and your voice at the same time, so AirPods drop to call mode while their mic is in use.
+
+**Does Muffle switch microphones by itself?** No. Muffle only suggests the better microphone. Nothing changes until you click Switch.
+
+## How to turn on Voice Isolation on a Mac
+
+Page: https://muffle.spendryapp.com/guides/voice-isolation-mac/
+
+Voice Isolation is the noise cancellation built into macOS. It keeps your voice and removes typing, traffic, fans and other background noise, live, on your Mac.
+
+It is one of the Mic Modes, and the menu for them only appears while an app is using your microphone. That is why most people never find it.
+
+### Turn on Voice Isolation
+1. Start or join a call, so an app is using your microphone.
+2. Click the camera or microphone icon that appears in the menu bar during the call.
+3. Click Mic Mode and choose Voice Isolation.
+4. On macOS 13 Ventura and macOS 12 Monterey, open Control Center instead and click Mic Mode.
+
+- macOS remembers the mode for each app, so choose it once in every app you take calls in.
+- The modes on offer depend on the app. If an app only lists Standard, use the noise removal in that app's own audio settings.
+- Wide Spectrum does the opposite: it keeps the sound of the room, for music or for several people around one Mac.
+- Voice Isolation cleans up your sound. It does not mute you. To be sure nobody hears you, turn the microphone itself off.
+
+**Why can't I find Mic Mode on my Mac?** The Mic Mode menu only shows while an app is using the microphone. Join a call first, then click the camera or microphone icon in the menu bar. Mic Modes need macOS 12 Monterey or later.
+
+**Does Voice Isolation work in Zoom, Google Meet and Teams?** It works in apps that support Mic Modes, and that changes with the app and its version. Open the Mic Mode menu during a call: if Voice Isolation is listed, it works there.
+
+**Is Voice Isolation the same as muting?** No. Voice Isolation removes background noise while you talk. Muting stops all sound from your microphone. Muffle mutes the microphone itself with your AirPods or one shortcut, in every app.
+
+# Support
+
+## Getting started
+- Muffle lives in the menu bar. Click the microphone icon for controls, or right-click it to mute instantly.
+- During a call, press your AirPods stem to mute and press again to unmute.
+- The default shortcut is Control-Option-M. Tap it to mute or unmute. While muted, hold it to talk.
+
+## The AirPods press doesn't mute
+- It only works during a call, while an app is using your microphone.
+- Allow microphone access for Muffle in System Settings, Privacy & Security, Microphone.
+- Check that “Mute and unmute with an AirPods press” is on in Muffle Settings.
+- Your AirPods need call controls: AirPods Pro, AirPods 3 and later, or AirPods Max.
+
+## The call app still shows my mic as on
+- That's expected. Muffle turns the microphone itself off, so every app receives silence while it still thinks the mic is on. Trust the Muffle icon in the menu bar: red means nobody hears you.
+
+## Purchases
+- Muffle is free to try for 3 days. After that, unlock it with a one-time purchase. There is no subscription.
+- To restore a purchase on another Mac, open Muffle Settings and choose Restore Purchase.
+
+Email us at hello@spendryapp.com
+
+# Privacy Policy
+
+Last updated September 30, 2026.
+
+Muffle mutes your Mac's microphone. It is built so that nothing you say ever leaves your Mac.
+
+## What Muffle does with your microphone
+During calls, Muffle keeps a silent connection to your microphone. macOS only passes the AirPods mute press to apps that are using the microphone, so this connection is what makes the AirPods press work.
+
+If you turn on the “talk while muted” reminder, Muffle also measures how loud your Mac's built-in microphone is while you are muted, to notice that you started talking.
+
+Muffle only looks at loudness numbers. It never records, stores, transcribes or sends audio.
+
+## Data we collect
+None. Muffle has no accounts, no analytics, no advertising and no tracking. It does not contact any server of ours.
+
+## Purchases
+The free trial and the one-time purchase go through Apple's App Store. Apple handles payment details; we never see them. Apple's privacy policy applies to those purchases.
+
+## Settings stored on your Mac
+Your preferences, such as your keyboard shortcut, stay on your Mac in Muffle's own storage. Deleting Muffle deletes them.
+
+## This website
+This website counts visits with Cloudflare Web Analytics, so we can see how many people read it and which pages are useful. It uses no cookies, stores nothing on your device and does not follow you across other sites. Cloudflare's privacy policy applies to this count.

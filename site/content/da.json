@@ -295,6 +295,14 @@
         "På en iPhone dæmper et tryk på stilken af dine AirPods et opkald. På en Mac kører Google Meet i Chrome, og Chrome sender ikke dette tryk videre til websider. Du trykker, hører en fejllyd, og Meet bliver ved med at sende din stemme.",
         "Muffle løser dette ved alle Meet-opkald. Appen modtager selv trykket på dine AirPods og dæmper din Macs mikrofon, så der er helt stille i Meet, selv når fanen ligger i baggrunden."
       ],
+      "native": {
+        "title": "Meets egne måder at dæmpe på",
+        "items": [
+          "Tryk på Kommando-D for at slå mikrofonen fra eller til. Det virker kun, mens Meet-fanen er forrest.",
+          "Hold Mellemrum nede for at tale, mens du er dæmpet. Slå det til først: åbn Indstillinger i Meet, derefter Lyd, og slå push to talk til.",
+          "Trykket på AirPods er ikke en af dem. Meet kører i browseren og får derfor aldrig trykket."
+        ]
+      },
       "steps_title": "Dæmp Google Meet med dine AirPods",
       "steps": [
         "Installer Muffle, og tillad mikrofonadgang, når du bliver spurgt.",
@@ -323,9 +331,17 @@
       "description": "Dæmp mikrofonen i Zoom på Mac med AirPods eller en global genvej, også når Zoom er i baggrunden. Virker i Zoom-appen og i browseren.",
       "h1": "Sådan dæmper du Zoom med AirPods eller en genvej på en Mac",
       "intro": [
-        "Zooms egen genvej, Kommando-Skift-A, virker kun, når Zoom er det aktive vindue. Hvis du tager noter eller deler et andet vindue, koster det dyrebare sekunder at finde mikrofonknappen.",
+        "Zooms egen genvej, Kommando-Skift-A, virker kun, når Zoom er det aktive vindue, medmindre du ændrer en indstilling. Hvis du tager noter eller deler et andet vindue, koster det dyrebare sekunder at finde mikrofonknappen.",
         "Muffle giver dig én knap til at dæmpe Zoom og alle andre apps: dine AirPods, en global genvej eller menulinjen. Den dæmper selve mikrofonen, så det virker både i Zoom-appen og ved Zoom-opkald i browseren."
       ],
+      "native": {
+        "title": "Zooms egne måder at dæmpe på en Mac",
+        "items": [
+          "Kommando-Skift-A dæmper dig og slår din lyd til igen, mens Zoom er forrest.",
+          "Zoom kan også få genvejen til at virke fra andre apps. Åbn Zooms indstillinger, derefter Tastaturgenveje, og sæt hak i feltet ud for genvejen til dæmpning. Den dæmper stadig kun Zoom.",
+          "Hold Mellemrum nede for at tale, mens du er dæmpet. Muligheden ligger i Zooms indstillinger under Lyd."
+        ]
+      },
       "steps_title": "Dæmp Zoom fra hvor som helst",
       "steps": [
         "Installer Muffle, og tillad mikrofonadgang.",
@@ -361,6 +377,14 @@
         "Genvejen i Teams, Kommando-Skift-M, virker kun, når Teams-vinduet er aktivt. Under et møde har du tit noget andet åbent: et dokument, en browser eller en delt skærm.",
         "Muffle dæmper din mikrofon fra hvor som helst, både i Teams-appen og i Teams på nettet. Tryk på dine AirPods, brug en genvej, eller klik i menulinjen."
       ],
+      "native": {
+        "title": "Teams' egne måder at dæmpe på en Mac",
+        "items": [
+          "Kommando-Skift-M dæmper dig og slår din lyd til igen, mens Teams-vinduet er aktivt.",
+          "Hold Alternativ-Mellemrum nede for at tale, mens du er dæmpet. Slå det til først: åbn Indstillinger i Teams, gå til indstillingerne for anonymitet, og aktivér tastaturgenvejen til at slå lyden til.",
+          "Begge genveje er de samme i Teams på nettet, så længe fanen er forrest."
+        ]
+      },
       "steps_title": "Dæmp Teams fra hvor som helst",
       "steps": [
         "Installer Muffle, og tillad mikrofonadgang.",
@@ -396,6 +420,14 @@
         "Betjeningen til Slack-huddles ligger i et lille vindue, der let forsvinder bag dit arbejde, og genvejen til at dæmpe virker kun, når Slack er forrest.",
         "Muffle dæmper din mikrofon til Slack og alle andre apps med en enkelt genvej eller et tryk på dine AirPods, uanset hvad du laver på din Mac."
       ],
+      "native": {
+        "title": "Slacks egne genveje til huddles",
+        "items": [
+          "Kommando-Skift-Mellemrum dæmper dig og slår din lyd til igen i en huddle, mens Slack er forrest.",
+          "Kommando-Skift-H starter en huddle, deltager i den eller forlader den.",
+          "Slack har ingen tast, som du holder nede for at tale."
+        ]
+      },
       "steps_title": "Dæmp en huddle fra hvor som helst",
       "steps": [
         "Installer Muffle, og tillad mikrofonadgang.",
@@ -431,6 +463,15 @@
         "Discords push-to-talk kræver ekstra tilladelser på en Mac og virker ikke i Discord i browseren. Hvis du også deltager i opkald på Meet eller Zoom, ender du med en forskellig mikrofonknap i hver app.",
         "Muffle giver dig én tast til dem alle. Tryk for at dæmpe, hold nede for at tale, eller tryk på dine AirPods."
       ],
+      "native": {
+        "title": "Discords egne genveje til dæmpning på en Mac",
+        "items": [
+          "Kommando-Skift-M dæmper dig og slår din lyd til igen. Kommando-Skift-D slår både din mikrofon og den lyd, du hører, fra.",
+          "Hvis du vil vælge dine egne taster, åbner du Brugerindstillinger, derefter afsnittet med tastebindinger, og tilføjer en tast til at slå dæmpning til og fra, til push to talk eller til at dæmpe, mens du holder tasten nede.",
+          "Før dens taster virker i andre apps, beder Discord om en ekstra tilladelse i Systemindstillinger under Anonymitet & sikkerhed.",
+          "I en browser virker Discords taster kun, mens dens fane er forrest."
+        ]
+      },
       "steps_title": "Indstil push-to-talk til Discord",
       "steps": [
         "Installer Muffle, og tillad mikrofonadgang.",
@@ -485,6 +526,10 @@
         {
           "q": "Kan jeg dæmpe Webex med AirPods?",
           "a": "Ja, tryk på stilken under mødet. Tastaturgenvejen virker med alle høretelefoner."
+        },
+        {
+          "q": "Hvad er Webex' genvej til at dæmpe på en Mac?",
+          "a": "Kommando-Skift-M dæmper dig og slår din lyd til igen, mens Webex er forrest. Muffles genvej virker fra alle apps."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Flere og flere opkald foregår i browseren: Google Meet, Teams på nettet, virtuelle kontorer som SoWork og Gather, Whereby, Jitsi. De har hver deres mikrofonknap og genvej, og de virker kun, når fanen er forrest.",
         "Browsere ignorerer også trykket på AirPods for at dæmpe på Mac. Muffle registrerer trykket, eller en global genvej, og dæmper mikrofonen for alle faner på én gang."
       ],
+      "native": {
+        "title": "Hvad browseren selv kan",
+        "items": [
+          "Hvert opkaldswebsted har sin egen tast til dæmpning, for eksempel Kommando-D i Google Meet. Den virker kun, mens den fane er forrest.",
+          "At slå lyden fra for en fane fjerner kun det, du hører. Din mikrofon er stadig tændt.",
+          "macOS viser en orange prik i menulinjen, mens en fane bruger din mikrofon, så du altid kan tjekke det."
+        ]
+      },
       "steps_title": "Dæmp ethvert webopkald",
       "steps": [
         "Installer Muffle, og tillad mikrofonadgang.",
@@ -559,6 +612,18 @@
         "macOS har en tast til diktering, men ingen til at dæmpe din mikrofon. Hver opkaldsapp har sin egen genvej, og den virker kun, når appen er i forgrunden.",
         "Muffle tilføjer én genvej, der dæmper selve mikrofonen i alle apps på én gang. Standarden er Control-Alternativ-M, og du kan vælge enhver kombination."
       ],
+      "native": {
+        "title": "Lav din egen genvej til dæmpning med appen Genveje",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Åbn appen Genveje. Slå den mulighed til, der tillader afvikling af scripts, i appens indstillinger under Avanceret.",
+          "Opret en ny genvej, tilføj den handling, der afvikler AppleScript, og erstat dens tekst med dette script. Det skifter inputniveauet mellem nul og 75.",
+          "Åbn genvejens detaljer, og tilføj en tastaturgenvej.",
+          "Det er gratis og virker i alle apps. Begrænsningerne: intet viser, at du er dæmpet, dit gamle niveau går tabt, og opkaldsapps, der justerer niveauet, kan ændre det tilbage."
+        ]
+      },
       "steps_title": "Dæmp med én genvej",
       "steps": [
         "Installer Muffle.",
@@ -670,6 +735,16 @@
         "Push to talk holder dig dæmpet, indtil du holder en tast nede. Det er den nemmeste måde at undgå støj i store møder eller larmende rum, men kun få apps har funktionen, og hver app bruger en forskellig tast.",
         "Muffle tilføjer tryk for at tale til alle apps på din Mac. Vælg ”Tryk for at tale” i Indstillinger, hold genvejen nede for at tale, og slip for at dæmpe igen."
       ],
+      "native": {
+        "title": "Apps med deres egen push to talk",
+        "items": [
+          "Zoom: hold Mellemrum nede, når muligheden er slået til i Zooms lydindstillinger.",
+          "Google Meet: hold Mellemrum nede, når push to talk er slået til i Meets lydindstillinger.",
+          "Microsoft Teams: hold Alternativ-Mellemrum nede, når genvejen til at slå lyden til er aktiveret i Teams' indstillinger for anonymitet.",
+          "Discord: hold en tast nede, som du har valgt under tastebindinger.",
+          "Hver af dem virker kun i sin egen app, og de fleste kun, mens den app er forrest."
+        ]
+      },
       "steps_title": "Sådan bruger du push to talk",
       "steps": [
         "Installer Muffle.",
@@ -701,6 +776,15 @@
         "Mange opkaldsapps justerer dit inputniveau automatisk via automatisk forstærkningskontrol. Du indstiller et passende niveau i Systemindstillinger, deltager i et opkald i Google Meet, og få minutter senere har skyderen flyttet sig, så andre klager over lav eller forvrænget lyd.",
         "Muffle kan låse dit mikrofonniveau. Når en app ændrer det, stiller Muffle det straks tilbage."
       ],
+      "native": {
+        "title": "Slå det fra i hver app",
+        "items": [
+          "Zoom: åbn Indstillinger, derefter Lyd, og slå automatisk justering af mikrofonens lydstyrke fra.",
+          "Microsoft Teams: åbn Indstillinger, derefter Enheder, og slå automatisk justering af mikrofonens følsomhed fra.",
+          "Discord: åbn Brugerindstillinger, derefter Stemme og video, og slå automatisk forstærkningskontrol fra.",
+          "Google Meet har ingen kontakt til det. Der er den enkle løsning at låse niveauet."
+        ]
+      },
       "steps_title": "Lås dit mikrofonniveau",
       "steps": [
         "Installer Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Der er ingen tast til at dæmpe mikrofonen på en Mac. Alt efter appen og situationen har du nogle få muligheder, og kun enkelte af dem virker overalt."
       ],
+      "native": {
+        "title": "Dæmp med macOS alene",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Åbn Systemindstillinger, derefter Lyd og Lyd ind. Vælg din mikrofon, og træk mærket for lydstyrke ind helt til venstre.",
+          "Eller indsæt denne linje i Terminal. Den sætter inputniveauet til nul.",
+          "For at blive hørt igen trækker du mærket tilbage eller kører den samme linje med 75 i stedet for 0.",
+          "Det ændrer et niveau og er ikke en rigtig kontakt. Intet på skærmen viser, at du er dæmpet, nogle mikrofoner opfanger stadig lyd ved nul, og opkaldsapps, der justerer dit niveau, kan skrue op igen."
+        ]
+      },
       "steps_title": "Dine muligheder",
       "steps": [
         "Opkaldsappens egen knap eller genvej. Den virker kun i den pågældende app, og kun når appen er i forgrunden.",

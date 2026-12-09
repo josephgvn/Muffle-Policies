@@ -295,6 +295,14 @@
         "iPhone kullanırken AirPods sapına bastığında görüşme sessize alınır. Mac'te ise Google Meet Chrome içinde çalışır ve Chrome bu basışı web sayfalarına iletmez. Sapa basarsın, hata sesi duyarsın ama Meet sesini göndermeye devam eder.",
         "Muffle her Meet görüşmesinde bu sorunu çözer. AirPods basışını kendisi yakalar ve Mac'inin mikrofonunu susturur. Böylece sekme arka planda kalsa bile Meet'e sadece sessizlik gider."
       ],
+      "native": {
+        "title": "Meet'in kendi susturma yolları",
+        "items": [
+          "Mikrofonu kapatıp açmak için Command-D'ye bas. Yalnızca Meet sekmesi öndeyken çalışır.",
+          "Sessizdeyken konuşmak için Boşluk tuşunu basılı tut. Önce açman gerekir: Meet'te Ayarlar'ı, ardından Ses'i aç ve Bas-konuş'u etkinleştir.",
+          "AirPods basışı bunlardan biri değil. Meet tarayıcıda çalıştığı için basış ona hiç ulaşmaz."
+        ]
+      },
       "steps_title": "AirPods ile Google Meet'i sustur",
       "steps": [
         "Muffle uygulamasını yükle ve istendiğinde mikrofon izni ver.",
@@ -323,9 +331,17 @@
       "description": "Zoom penceresi arka plandayken bile AirPods sapı veya tek bir kısayolla Zoom'u sustur. Uygulamada ve tarayıcıda çalışan pratik susturma çözümü.",
       "h1": "Mac'te AirPods veya bir kısayolla Zoom nasıl susturulur?",
       "intro": [
-        "Zoom'un kendi kısayolu olan Command-Shift-A, yalnızca Zoom penceresi en öndeyken çalışır. Not alırken ya da başka bir ekranı paylaşırken mikrofon susturma düğmesini aramak saniyeler kaybettirir.",
+        "Zoom'un kendi kısayolu olan Command-Shift-A, bir ayarı değiştirmediğin sürece yalnızca Zoom öndeki uygulamayken çalışır. Not alırken ya da başka bir pencereyi paylaşırken susturma düğmesini aramak sana birkaç saniye kaybettirir.",
         "Muffle sana Zoom ve diğer tüm uygulamalar için tek bir susturma denetimi sunar: AirPods sapı, genel bir kısayol veya menü çubuğu. Doğrudan mikrofonu susturduğu için hem Zoom uygulamasında hem de tarayıcıdaki Zoom aramalarında çalışır."
       ],
+      "native": {
+        "title": "Mac'te Zoom'un kendi susturma yolları",
+        "items": [
+          "Command-Shift-A, Zoom öndeyken seni susturur ve sesini geri açar.",
+          "Zoom bu kısayolu başka uygulamalardayken de çalıştırabilir. Zoom Ayarları'nı, ardından Klavye Kısayolları'nı aç ve susturma kısayolunun yanındaki kutuyu işaretle. Yine de yalnızca Zoom'u susturur.",
+          "Sessizdeyken konuşmak için Boşluk tuşunu basılı tut. Bu seçenek Zoom Ayarları'nda, Ses bölümünde."
+        ]
+      },
       "steps_title": "Zoom'u her yerden sustur",
       "steps": [
         "Muffle uygulamasını yükle ve mikrofon izni ver.",
@@ -361,6 +377,14 @@
         "Teams kısayolu olan Command-Shift-M, yalnızca Teams penceresi etkinken çalışır. Toplantı anında genelde başka bir yerdesindir: belgede, tarayıcıda ya da paylaşılan bir ekranda.",
         "Muffle hem Teams uygulamasında hem de web üzerindeki Teams görüşmelerinde mikrofonunu her yerden susturur. AirPods sapına bas, tek bir kısayola tıkla ya da menü çubuğunu kullan."
       ],
+      "native": {
+        "title": "Mac'te Teams'in kendi susturma yolları",
+        "items": [
+          "Command-Shift-M, Teams penceresi etkinken seni susturur ve sesini geri açar.",
+          "Sessizdeyken konuşmak için Option-Boşluk tuşlarını basılı tut. Önce açman gerekir: Teams'te Ayarlar'ı, ardından Gizlilik'i aç ve sesi açma klavye kısayolunu etkinleştir.",
+          "İki kısayol da web'deki Teams'te aynıdır, yeter ki sekmesi önde olsun."
+        ]
+      },
       "steps_title": "Teams görüşmesini her yerden sustur",
       "steps": [
         "Muffle uygulamasını yükle ve mikrofon izni ver.",
@@ -396,6 +420,14 @@
         "Slack'in huddle denetimleri diğer pencerelerin arkasında kolayca kaybolan ufak bir paneldedir ve susturma kısayolu yalnızca Slack en öndeyken çalışır.",
         "Muffle, Mac'inde nerede olursan ol tek bir kısayol veya AirPods basışıyla Slack ve diğer tüm uygulamalar için mikrofonunu anında susturur."
       ],
+      "native": {
+        "title": "Slack'in huddle'lar için kendi kısayolları",
+        "items": [
+          "Command-Shift-Boşluk, Slack öndeyken bir huddle'da seni susturur ve sesini geri açar.",
+          "Command-Shift-H bir huddle başlatır, huddle'a katılır ya da huddle'dan çıkar.",
+          "Slack'te basılı tutup konuşacağın bir tuş yok."
+        ]
+      },
       "steps_title": "Huddle görüşmesini her yerden sustur",
       "steps": [
         "Muffle uygulamasını yükle ve mikrofon izni ver.",
@@ -431,6 +463,15 @@
         "Discord'un bas konuş özelliği Mac'te ek izinler gerektirir ve tarayıcıdaki Discord'da çalışmaz. Meet veya Zoom görüşmelerine de katılıyorsan her uygulama için farklı bir susturma tuşuna alışmak zorunda kalırsın.",
         "Muffle tümü için tek bir tuş verir. Susturmak için bas, konuşmak için basılı tut veya AirPods sapına bas."
       ],
+      "native": {
+        "title": "Mac'te Discord'un kendi susturma kısayolları",
+        "items": [
+          "Command-Shift-M seni susturur ve sesini geri açar. Command-Shift-D ise seni sağırlaştırır, yani hem mikrofonunu hem de duyduğun sesi kapatır.",
+          "Kendi tuşlarını seçmek için Kullanıcı Ayarları'nı, ardından Tuş Atamaları'nı aç ve susturma, bas-konuş ya da bas-sustur için bir tuş ataması ekle.",
+          "Tuşlarının başka uygulamalardayken çalışması için Discord, Sistem Ayarları'ndaki Gizlilik ve Güvenlik bölümünden ek izin ister.",
+          "Tarayıcıda Discord'un tuşları yalnızca sekmesi öndeyken çalışır."
+        ]
+      },
       "steps_title": "Discord için bas konuş özelliğini ayarla",
       "steps": [
         "Muffle'ı yükle ve mikrofon izni ver.",
@@ -485,6 +526,10 @@
         {
           "q": "Webex'i AirPods ile susturabilir miyim?",
           "a": "Evet, toplantı sırasında sapa bas. Klavye kısayolu ise her kulaklıkla çalışır."
+        },
+        {
+          "q": "Mac'te Webex susturma kısayolu nedir?",
+          "a": "Command-Shift-M, Webex öndeyken seni susturur ve sesini geri açar. Muffle kısayolu ise her uygulamada çalışır."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Artık giderek daha fazla görüşme tarayıcıda yapılıyor: Google Meet, web üzerinde Teams, SoWork ve Gather gibi sanal ofisler, Whereby, Jitsi. Her birinin kendi susturma düğmesi ve kısayolu var ve bunlar yalnızca ilgili sekme öndeyken çalışıyor.",
         "Tarayıcılar ayrıca Mac'te AirPods susturma basışını da yok sayar. Muffle bu basışı veya tek bir genel kısayolu yakalar ve tüm sekmeler için mikrofonu aynı anda susturur."
       ],
+      "native": {
+        "title": "Tarayıcının kendi başına yapabildikleri",
+        "items": [
+          "Her görüşme sitesinin kendi susturma tuşu vardır, örneğin Google Meet'te Command-D. Yalnızca o sekme öndeyken çalışır.",
+          "Bir sekmenin sesini kapatmak yalnızca senin duyduğun sesi keser. Mikrofonun açık kalır.",
+          "Bir sekme mikrofonunu kullanırken macOS menü çubuğunda turuncu bir nokta gösterir, böylece istediğin an kontrol edebilirsin."
+        ]
+      },
       "steps_title": "Herhangi bir web görüşmesini sustur",
       "steps": [
         "Muffle'ı yükle ve mikrofon izni ver.",
@@ -559,6 +612,18 @@
         "macOS sisteminde dikte için bir tuş var ancak mikrofonu susturmak için bir tuş yok. Her toplantı uygulamasının kendi kısayolu bulunur ve bunlar sadece o uygulama en öndeyken çalışır.",
         "Muffle doğrudan mikrofonun kendisini susturan tek bir kısayol ekler ve her uygulamada aynı anda çalışır. Saptanmış kısayol Control-Option-M kombinasyonudur ve istediğin tuşla değiştirebilirsin."
       ],
+      "native": {
+        "title": "Kestirmeler uygulamasıyla kendi susturma kısayolunu yap",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Kestirmeler uygulamasını aç. Ayarlar'ında, İleri Düzey bölümünde betik çalıştırmaya izin veren seçeneği aç.",
+          "Yeni bir kestirme oluştur, AppleScript çalıştırma eylemini ekle ve içindeki metni bu betikle değiştir. Betik giriş seviyesini sıfır ile 75 arasında değiştirir.",
+          "Kestirmenin ayrıntılarını aç ve klavye kestirmesi ekleme seçeneğini seç.",
+          "Ücretsizdir ve her uygulamada çalışır. Sınırları: susturulduğunu gösteren hiçbir şey yoktur, eski seviyen kaybolur ve seviyeyi kendi ayarlayan görüşme uygulamaları bunu geri alabilir."
+        ]
+      },
       "steps_title": "Tek bir kısayolla sustur",
       "steps": [
         "Muffle uygulamasını yükle.",
@@ -670,6 +735,16 @@
         "Bas konuş özelliği bir tuşa basılı tutana kadar seni sessizde tutar. Kalabalık bir toplantı veya gürültülü bir ortamda sessiz kalmanın en kolay yoludur. Ancak çok az uygulamada bulunur ve her biri farklı bir tuş kullanır.",
         "Muffle, Mac'indeki her uygulamaya bas-konuş özelliği kazandırır. Ayarlar'da Bas-konuş seçeneğini belirle, konuşmak için kısayola basılı tut, susmak için bırak."
       ],
+      "native": {
+        "title": "Kendi bas-konuş özelliği olan uygulamalar",
+        "items": [
+          "Zoom: Zoom'un ses ayarlarında seçenek açıldıktan sonra Boşluk tuşunu basılı tut.",
+          "Google Meet: Meet'in ses ayarlarında Bas-konuş açıldıktan sonra Boşluk tuşunu basılı tut.",
+          "Microsoft Teams: Teams'in gizlilik ayarlarında sesi açma kısayolu açıldıktan sonra Option-Boşluk tuşlarını basılı tut.",
+          "Discord: Tuş Atamaları'nda belirlediğin bir tuşu basılı tut.",
+          "Her biri yalnızca kendi uygulamasında, çoğu da yalnızca o uygulama öndeyken çalışır."
+        ]
+      },
       "steps_title": "Bas konuş özelliğini kullan",
       "steps": [
         "Muffle uygulamasını yükle.",
@@ -701,6 +776,15 @@
         "Birçok görüşme uygulaması giriş seviyeni kendiliğinden ayarlar. Buna otomatik kazanç kontrolü denir. Sistem Ayarları üzerinden iyi bir seviye belirlersin, bir Google Meet görüşmesine katılırsın ve birkaç dakika sonra sürgü kayar; insanlar sesinin kısıldığını ya da bozulduğunu söyler.",
         "Muffle mikrofon seviyeni kilitleyebilir. Herhangi bir uygulama seviyeyi değiştirdiğinde Muffle onu hemen eski haline getirir."
       ],
+      "native": {
+        "title": "Her uygulamada tek tek kapat",
+        "items": [
+          "Zoom: Ayarlar'ı, ardından Ses'i aç ve mikrofon ses düzeyini otomatik ayarlama seçeneğini kapat.",
+          "Microsoft Teams: Ayarlar'ı, ardından Cihazlar'ı aç ve mikrofon hassasiyetini otomatik ayarlama seçeneğini kapat.",
+          "Discord: Kullanıcı Ayarları'nı, ardından Ses ve Görüntü'yü aç ve otomatik kazanç kontrolünü kapat.",
+          "Google Meet'te bunun için bir anahtar yok. Orada en basit çözüm seviyeyi kilitlemek."
+        ]
+      },
       "steps_title": "Mikrofon seviyeni kilitle",
       "steps": [
         "Muffle uygulamasını yükle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Mac klavyesinde mikrofonu kapatmak için özel bir tuş yoktur. Kullandığın uygulamaya ve duruma göre birkaç seçeneğin var, ancak bunların sadece bir kısmı her yerde çalışır."
       ],
+      "native": {
+        "title": "Yalnızca macOS ile susturma",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Sistem Ayarları'nı, ardından Ses'i ve Giriş'i aç. Mikrofonunu seç ve Giriş ses yüksekliği sürgüsünü en sola çek.",
+          "Ya da şu satırı Terminal'e yapıştır. Giriş seviyesini sıfıra indirir.",
+          "Sesini yeniden duyurmak için sürgüyü geri çek ya da aynı satırı 0 yerine 75 yazarak çalıştır.",
+          "Bu bir seviyeyi değiştirir, gerçek bir açma kapama düğmesi değildir. Ekranda susturulduğunu gösteren hiçbir şey olmaz, bazı mikrofonlar sıfırda bile ses alır ve seviyeni kendi ayarlayan görüşme uygulamaları onu yeniden yükseltebilir."
+        ]
+      },
       "steps_title": "Kullanabileceğin yollar",
       "steps": [
         "Görüşme uygulamasının kendi düğmesi ya da kısayolu. Sadece o uygulamada ve yalnızca uygulama en öndeyken çalışır.",

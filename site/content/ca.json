@@ -295,6 +295,14 @@
         "A l'iPhone, prémer la vareta dels AirPods silencia una trucada. Al Mac, Google Meet s'executa a Chrome, i Chrome no transmet aquest gest a les pàgines web. Prems la vareta, sents un to d'error i Meet continua enviant la teva veu.",
         "Muffle soluciona aquest problema a cada reunió de Meet. Rep directament la pressió dels AirPods i silencia el micròfon del Mac, de manera que a Meet només se sent silenci fins i tot si la pestanya està en segon pla."
       ],
+      "native": {
+        "title": "Les maneres pròpies de Meet de silenciar",
+        "items": [
+          "Prem Ordre-D per apagar o encendre el micròfon. Només funciona mentre la pestanya de Meet és en primer pla.",
+          "Mantén premut Espai per parlar mentre estàs silenciat. Activa-ho primer: a Meet, obre Configuració, després Àudio i activa prémer per parlar.",
+          "La pulsació dels AirPods no n'és una. Meet funciona al navegador, així que mai rep la pulsació."
+        ]
+      },
       "steps_title": "Silencia Google Meet amb els AirPods",
       "steps": [
         "Instal·la Muffle i permet l'accés al micròfon quan se't demani.",
@@ -323,9 +331,17 @@
       "description": "Silencia el micròfon a Zoom al Mac prement els AirPods o amb una drecera global, fins i tot si la finestra no està activa. Funciona a l'app i al navegador.",
       "h1": "Com silenciar Zoom amb els AirPods o una drecera al Mac",
       "intro": [
-        "La drecera de Zoom, Ordre-Majúscules-A, només funciona quan Zoom és l'app en primer pla. Quan estàs prenent notes o compartint una altra finestra, buscar el botó per silenciar-te et fa perdre uns segons incòmodes.",
+        "La drecera de Zoom, Ordre-Majúscules-A, només funciona quan Zoom és l'app en primer pla, tret que canviïs un ajust. Quan estàs prenent notes o compartint una altra finestra, buscar el botó per silenciar-te et fa perdre uns segons incòmodes.",
         "Muffle et proporciona un únic control de silenciament per a Zoom i qualsevol altra app: els AirPods, una drecera global o la barra de menús. Silencia el mateix micròfon, de manera que funciona a l'app Zoom i a les videotrucades de Zoom al navegador."
       ],
+      "native": {
+        "title": "Les maneres pròpies de Zoom de silenciar al Mac",
+        "items": [
+          "Ordre-Majúscules-A et silencia i et torna a activar mentre Zoom és en primer pla.",
+          "Zoom també pot fer que aquesta drecera funcioni des d'altres apps. Obre la configuració de Zoom, després Dreceres de teclat, i marca la casella que hi ha al costat de la drecera per silenciar. Tot i així, només silencia Zoom.",
+          "Mantén premut Espai per parlar mentre estàs silenciat. L'opció és a la configuració de Zoom, a Àudio."
+        ]
+      },
       "steps_title": "Silencia Zoom des de qualsevol lloc",
       "steps": [
         "Instal·la Muffle i permet l'accés al micròfon.",
@@ -361,6 +377,14 @@
         "La drecera de Teams, Ordre-Majúscules-M, només funciona quan la finestra de Teams està activa. Durant una reunió normalment fas altres coses: consultar un document, mirar el navegador o compartir la pantalla.",
         "Muffle silencia el micròfon des de qualsevol lloc, tant a l'app de Teams com a Teams al web. Prem els AirPods, prem una sola drecera o fes clic a la barra de menús."
       ],
+      "native": {
+        "title": "Les maneres pròpies de Teams de silenciar al Mac",
+        "items": [
+          "Ordre-Majúscules-M et silencia i et torna a activar mentre la finestra de Teams és activa.",
+          "Mantén premut Opció-Espai per parlar mentre estàs silenciat. Activa-ho primer: a Teams, obre Configuració, després Privacitat i activa la drecera de teclat per reactivar el so.",
+          "Les dues dreceres són les mateixes a Teams al web, sempre que la seva pestanya sigui en primer pla."
+        ]
+      },
       "steps_title": "Silencia Teams des de qualsevol lloc",
       "steps": [
         "Instal·la Muffle i permet l'accés al micròfon.",
@@ -396,6 +420,14 @@
         "Els controls de les converses de Slack es troben en una petita finestra que es perd fàcilment darrere de la feina, i la seva drecera de silenciament només funciona quan Slack està en primer pla.",
         "Muffle silencia el micròfon per a Slack i qualsevol altra app amb una drecera o prement els AirPods, siguis on siguis al Mac."
       ],
+      "native": {
+        "title": "Les dreceres pròpies de Slack per a les converses",
+        "items": [
+          "Ordre-Majúscules-Espai et silencia i et torna a activar en una conversa mentre Slack és en primer pla.",
+          "Ordre-Majúscules-H inicia una conversa, t'hi uneix o en surt.",
+          "Slack no té cap tecla que es mantingui premuda per parlar."
+        ]
+      },
       "steps_title": "Silencia una conversa des de qualsevol lloc",
       "steps": [
         "Instal·la Muffle i permet l'accés al micròfon.",
@@ -431,6 +463,15 @@
         "La funció de prémer per parlar de Discord necessita permisos addicionals al Mac i no funciona a Discord al navegador. Si a més fas trucades a Meet o Zoom, acabes amb una tecla per silenciar diferent per a cada app.",
         "Muffle et dona una sola tecla per a totes. Toca-la per silenciar, mantén-la premuda per parlar o prem els AirPods."
       ],
+      "native": {
+        "title": "Les dreceres pròpies de Discord per silenciar al Mac",
+        "items": [
+          "Ordre-Majúscules-M et silencia i et torna a activar. Ordre-Majúscules-D apaga tant el teu micròfon com el so que sents.",
+          "Per triar les teves pròpies tecles, obre la configuració d'usuari, després la secció d'assignació de tecles, i afegeix una tecla per silenciar i reactivar, per prémer per parlar o per silenciar mentre la mantens premuda.",
+          "Abans que les seves tecles funcionin en altres apps, Discord demana un permís addicional a la Configuració del sistema, a Privacitat i seguretat.",
+          "En un navegador, les tecles de Discord només funcionen mentre la seva pestanya és en primer pla."
+        ]
+      },
       "steps_title": "Configura prémer per parlar a Discord",
       "steps": [
         "Instal·la Muffle i permet l'accés al micròfon.",
@@ -485,6 +526,10 @@
         {
           "q": "Puc silenciar Webex amb els AirPods?",
           "a": "Sí, prem la vareta durant la reunió. La drecera de teclat funciona amb qualsevol auricular."
+        },
+        {
+          "q": "Quina és la drecera de Webex per silenciar al Mac?",
+          "a": "Ordre-Majúscules-M et silencia i et torna a activar mentre Webex és en primer pla. La drecera de Muffle funciona des de qualsevol app."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Cada vegada es fan més trucades al navegador: Google Meet, Teams al web, oficines virtuals com SoWork i Gather, Whereby o Jitsi. Cadascuna té el seu propi botó i drecera per silenciar, i només funcionen mentre aquella pestanya està en primer pla.",
         "A més, els navegadors ignoren la premuda dels AirPods per silenciar al Mac. Muffle rep la premuda, o una sola drecera global, i silencia el micròfon per a totes les pestanyes alhora."
       ],
+      "native": {
+        "title": "Què pot fer el navegador tot sol",
+        "items": [
+          "Cada lloc de trucades té la seva pròpia tecla per silenciar, com ara Ordre-D a Google Meet. Només funciona mentre aquesta pestanya és en primer pla.",
+          "Silenciar una pestanya només apaga el que sents tu. El teu micròfon continua encès.",
+          "macOS mostra un punt taronja a la barra de menús mentre una pestanya fa servir el teu micròfon, així que sempre ho pots comprovar."
+        ]
+      },
       "steps_title": "Silencia qualsevol trucada web",
       "steps": [
         "Instal·la Muffle i permet l'accés al micròfon.",
@@ -559,6 +612,18 @@
         "macOS té una tecla per al dictat, però cap per silenciar el micròfon. Cada app de trucada té la seva drecera i només funciona quan aquella app està en primer pla.",
         "Muffle afegeix una sola drecera que silencia el mateix micròfon a totes les apps alhora. La combinació per omissió és Control-Opció-M i pots triar la que vulguis."
       ],
+      "native": {
+        "title": "Crea la teva pròpia drecera per silenciar amb l'app Dreceres",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Obre l'app Dreceres. A la seva configuració, a Avançat, activa l'opció que permet executar scripts.",
+          "Crea una drecera nova, afegeix-hi l'acció que executa AppleScript i substitueix-ne el text per aquest script. Fa que el nivell d'entrada canviï entre zero i 75.",
+          "Obre els detalls de la drecera i afegeix-hi una drecera de teclat.",
+          "És gratis i funciona a totes les apps. Els límits: res indica que estàs silenciat, el teu nivell anterior es perd i les apps de trucades que ajusten el nivell ho poden desfer."
+        ]
+      },
       "steps_title": "Silencia amb una sola drecera",
       "steps": [
         "Instal·la Muffle.",
@@ -670,6 +735,16 @@
         "La funció de prémer per parlar et manté silenciat fins que mantens premuda una tecla. És la manera més senzilla de mantenir el silenci en reunions grans o llocs sorollosos, però molt poques apps la tenen i cadascuna fa servir una tecla diferent.",
         "Muffle afegeix l'opció de prémer per parlar a totes les apps del Mac. Tria «Prémer per parlar» a la configuració, mantén premuda la drecera per parlar i deixa-la anar per tornar a silenciar."
       ],
+      "native": {
+        "title": "Apps que tenen el seu propi prémer per parlar",
+        "items": [
+          "Zoom: mantén premut Espai, un cop activada l'opció a la configuració d'àudio de Zoom.",
+          "Google Meet: mantén premut Espai, un cop activat prémer per parlar a la configuració d'àudio de Meet.",
+          "Microsoft Teams: mantén premut Opció-Espai, un cop activada la drecera per reactivar el so a la configuració de privacitat de Teams.",
+          "Discord: mantén premuda una tecla que hagis definit a l'assignació de tecles.",
+          "Cadascun funciona només a la seva pròpia app, i la majoria només mentre aquesta app és en primer pla."
+        ]
+      },
       "steps_title": "Fes servir la funció de prémer per parlar",
       "steps": [
         "Instal·la Muffle.",
@@ -701,6 +776,15 @@
         "Moltes apps de trucades ajusten el nivell d'entrada pel seu compte amb el control automàtic de guany. Configures un bon nivell a la Configuració del sistema, entres a Google Meet i uns minuts després el lliscador s'ha mogut i la gent et diu que se't sent fluix o distorsionat.",
         "Muffle pot bloquejar el nivell del micròfon. Quan una app el canvia, Muffle el torna a ajustar immediatament."
       ],
+      "native": {
+        "title": "Desactiva-ho a cada app",
+        "items": [
+          "Zoom: obre Configuració, després Àudio, i desactiva l'ajust automàtic del volum del micròfon.",
+          "Microsoft Teams: obre Configuració, després Dispositius, i desactiva l'ajust automàtic de la sensibilitat del micròfon.",
+          "Discord: obre la configuració d'usuari, després Veu i vídeo, i desactiva el control automàtic de guany.",
+          "Google Meet no té cap interruptor per a això. Allà, bloquejar el nivell és la solució senzilla."
+        ]
+      },
       "steps_title": "Bloqueja el nivell del micròfon",
       "steps": [
         "Instal·la Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Al Mac no hi ha cap tecla per silenciar el micròfon. Segons l'app i la situació tens diverses opcions, però només algunes funcionen a tot arreu."
       ],
+      "native": {
+        "title": "Silenciar només amb macOS",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Obre Configuració del sistema, després So, després Entrada. Tria el teu micròfon i arrossega el volum d'entrada del tot cap a l'esquerra.",
+          "O enganxa aquesta línia al Terminal. Posa el nivell d'entrada a zero.",
+          "Perquè et tornin a sentir, torna a arrossegar el regulador o executa la mateixa línia amb 75 en lloc de 0.",
+          "Això canvia un nivell i no és un interruptor de debò. Res a la pantalla indica que estàs silenciat, alguns micròfons encara capten so a zero i les apps de trucades que ajusten el teu nivell el poden tornar a apujar."
+        ]
+      },
       "steps_title": "Les teves opcions",
       "steps": [
         "El botó o la drecera de la mateixa app de trucades. Només funciona en aquesta app i només mentre la tinguis en primer pla.",

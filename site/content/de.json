@@ -295,6 +295,14 @@
         "Auf dem iPhone schaltet ein Druck auf den AirPods-Stiel deinen Anruf stumm. Auf dem Mac läuft Google Meet in Chrome, und Chrome leitet diesen Druck nicht an Webseiten weiter. Du drückst, hörst einen Fehlerton und Meet überträgt deine Stimme einfach weiter.",
         "Muffle löst das für jedes Meet-Meeting. Es empfängt den AirPods-Druck selbst und schaltet das Mikrofon deines Mac stumm. So hört Meet nichts mehr, selbst wenn der Tab im Hintergrund liegt."
       ],
+      "native": {
+        "title": "Stummschalten mit Meets eigenen Mitteln",
+        "items": [
+          "Drücke Befehlstaste-D, um dein Mikrofon aus- oder einzuschalten. Das funktioniert nur, solange der Meet-Tab im Vordergrund ist.",
+          "Halte die Leertaste gedrückt, um trotz Stummschaltung zu sprechen. Schalte das zuerst ein: Öffne in Meet die Einstellungen, dann „Audio“ und aktiviere Push-to-Talk.",
+          "Der AirPods-Druck gehört nicht dazu. Meet läuft im Browser und bekommt den Druck deshalb nie."
+        ]
+      },
       "steps_title": "Google Meet mit deinen AirPods stummschalten",
       "steps": [
         "Installiere Muffle und erlaube den Mikrofonzugriff, wenn du gefragt wirst.",
@@ -323,9 +331,17 @@
       "description": "Schalte Zoom auf dem Mac per AirPods-Druck oder globalem Tastenkürzel stumm, auch im Hintergrund. Funktioniert in der Zoom App und im Browser.",
       "h1": "So schaltest du Zoom mit AirPods oder Tastenkürzel auf dem Mac stumm",
       "intro": [
-        "Zooms eigenes Tastenkürzel, Befehlstaste-Umschalttaste-A, funktioniert nur, wenn Zoom das aktive Fenster ist. Wenn du Notizen machst oder ein anderes Fenster teilst, kostet das Suchen der Stummschalttaste wertvolle Sekunden.",
+        "Zooms eigenes Tastenkürzel, Befehlstaste-Umschalttaste-A, funktioniert nur, wenn Zoom die aktive App ist, es sei denn, du änderst eine Einstellung. Wenn du Notizen machst oder ein anderes Fenster teilst, kostet dich die Suche nach der Stummschalttaste ein paar unangenehme Sekunden.",
         "Muffle gibt dir eine einheitliche Steuerung für Zoom und jede andere App: deine AirPods, ein globales Tastenkürzel oder die Menüleiste. Es schaltet das Mikrofon selbst stumm, sodass es in der Zoom App genauso funktioniert wie bei Videoanrufen im Browser."
       ],
+      "native": {
+        "title": "Stummschalten mit Zooms eigenen Mitteln am Mac",
+        "items": [
+          "Befehlstaste-Umschalttaste-A schaltet dich stumm und wieder laut, solange Zoom im Vordergrund ist.",
+          "Zoom kann dieses Kürzel auch aus anderen Apps heraus nutzbar machen. Öffne die Zoom-Einstellungen, dann „Tastaturkürzel“, und setze das Häkchen neben dem Kürzel zum Stummschalten. Es schaltet weiterhin nur Zoom stumm.",
+          "Halte die Leertaste gedrückt, um trotz Stummschaltung zu sprechen. Die Option findest du in den Zoom-Einstellungen unter „Audio“."
+        ]
+      },
       "steps_title": "Zoom von überall aus stummschalten",
       "steps": [
         "Installiere Muffle und erlaube den Mikrofonzugriff.",
@@ -361,6 +377,14 @@
         "Das Tastenkürzel von Teams, Befehlstaste-Umschalttaste-M, funktioniert nur, wenn das Teams-Fenster aktiv ist. Im Meeting bist du aber meist woanders: in einem Dokument, im Browser oder auf einem geteilten Bildschirm.",
         "Muffle schaltet dein Mikrofon von überall aus stumm, in der Teams App und bei Teams im Web. Drücke deine AirPods, nutze ein Hotkey-Tastenkürzel oder klicke in die Menüleiste."
       ],
+      "native": {
+        "title": "Stummschalten mit den eigenen Mitteln von Teams am Mac",
+        "items": [
+          "Befehlstaste-Umschalttaste-M schaltet dich stumm und wieder laut, solange das Teams-Fenster aktiv ist.",
+          "Halte Wahltaste-Leertaste gedrückt, um trotz Stummschaltung zu sprechen. Schalte das zuerst ein: Öffne in Teams die Einstellungen, dann „Datenschutz“ und aktiviere das Tastenkürzel zum Aufheben der Stummschaltung.",
+          "Beide Kürzel sind in Teams im Web dieselben, solange der Tab im Vordergrund ist."
+        ]
+      },
       "steps_title": "Teams von überall aus stummschalten",
       "steps": [
         "Installiere Muffle und erlaube den Mikrofonzugriff.",
@@ -396,6 +420,14 @@
         "Die Steuerung für Slack Huddles liegt in einem winzigen Fenster, das schnell hinter deinen anderen Fenstern verschwindet. Zudem funktioniert das Slack-Tastenkürzel nur, wenn Slack im Vordergrund ist.",
         "Muffle schaltet dein Mikrofon für Slack und jede andere App mit einem einzigen Tastenkürzel oder AirPods-Druck stumm, ganz egal, wo du gerade auf deinem Mac arbeitest."
       ],
+      "native": {
+        "title": "Slacks eigene Tastenkürzel für Huddles",
+        "items": [
+          "Befehlstaste-Umschalttaste-Leertaste schaltet dich in einem Huddle stumm und wieder laut, solange Slack im Vordergrund ist.",
+          "Befehlstaste-Umschalttaste-H startet einen Huddle, tritt ihm bei oder verlässt ihn.",
+          "Slack hat keine Taste, die du zum Sprechen gedrückt hältst."
+        ]
+      },
       "steps_title": "Einen Huddle von überall aus stummschalten",
       "steps": [
         "Installiere Muffle und erlaube den Mikrofonzugriff.",
@@ -431,6 +463,15 @@
         "Discord Push-to-Talk benötigt auf dem Mac zusätzliche Berechtigungen und funktioniert nicht für Discord im Browser. Wenn du auch an Google Meet oder Zoom Anrufen teilnimmst, hast du für jede App eine andere Taste zum Stummschalten.",
         "Muffle gibt dir eine Taste für alle Apps. Einmal drücken zum Stummschalten, gedrückt halten zum Sprechen oder einfach deine AirPods drücken."
       ],
+      "native": {
+        "title": "Discords eigene Tastenkürzel zum Stummschalten am Mac",
+        "items": [
+          "Befehlstaste-Umschalttaste-M schaltet dich stumm und wieder laut. Befehlstaste-Umschalttaste-D schaltet dich taub, also dein Mikrofon und deinen Ton aus.",
+          "Um eigene Tasten zu wählen, öffne die Benutzereinstellungen, dann den Bereich für Tastenbelegungen, und füge eine Belegung für Stummschalten, Push-to-Talk oder Push-to-Mute hinzu.",
+          "Bevor seine Tasten in anderen Apps funktionieren, verlangt Discord eine zusätzliche Berechtigung in den Systemeinstellungen unter „Datenschutz & Sicherheit“.",
+          "Im Browser funktionieren die Tasten von Discord nur, solange sein Tab im Vordergrund ist."
+        ]
+      },
       "steps_title": "Push-to-Talk für Discord einrichten",
       "steps": [
         "Installiere Muffle und erlaube den Mikrofonzugriff.",
@@ -485,6 +526,10 @@
         {
           "q": "Kann ich Webex mit den AirPods stummschalten?",
           "a": "Ja, drücke während des Meetings auf den Stiel. Das Tastenkürzel funktioniert mit jedem Kopfhörer und Headset."
+        },
+        {
+          "q": "Wie lautet das Webex-Tastenkürzel zum Stummschalten auf dem Mac?",
+          "a": "Befehlstaste-Umschalttaste-M schaltet dich stumm und wieder laut, solange Webex im Vordergrund ist. Das Tastenkürzel von Muffle funktioniert aus jeder App."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Immer mehr Anrufe und Konferenzen laufen im Browser: Google Meet, Teams im Web, virtuelle Büros wie SoWork und Gather, Whereby oder Jitsi. Jeder Dienst hat eigene Tasten und Shortcuts, die nur im aktiven Tab funktionieren.",
         "Browser ignorieren zudem den AirPods-Druck zum Stummschalten auf dem Mac. Muffle erkennt den Druck oder einen globalen Hotkey und schaltet das Mikrofon für jeden Tab gleichzeitig stumm."
       ],
+      "native": {
+        "title": "Was der Browser selbst kann",
+        "items": [
+          "Jede Anrufseite hat ihre eigene Taste zum Stummschalten, etwa Befehlstaste-D in Google Meet. Sie funktioniert nur, solange dieser Tab im Vordergrund ist.",
+          "Einen Tab stummzuschalten schaltet nur das stumm, was du hörst. Dein Mikrofon bleibt an.",
+          "macOS zeigt einen orangefarbenen Punkt in der Menüleiste, solange ein Tab dein Mikrofon verwendet. So kannst du jederzeit nachsehen."
+        ]
+      },
       "steps_title": "Jeden Web-Anruf stummschalten",
       "steps": [
         "Installiere Muffle und erlaube den Mikrofonzugriff.",
@@ -559,6 +612,18 @@
         "macOS hat eine Taste für die Diktierfunktion, aber keine zum Stummschalten deines Mikrofons. Jede Meeting-App nutzt ein eigenes Kürzel, das nur funktioniert, wenn das Fenster im Vordergrund ist.",
         "Muffle bringt einen systemweiten Hotkey, der das Mikrofon direkt stummschaltet, in jeder App gleichzeitig. Standardmäßig drückst du Control-Wahltaste-M, kannst aber jede beliebige Tastenkombination wählen."
       ],
+      "native": {
+        "title": "Eigenes Stummschalt-Kürzel mit der Kurzbefehle-App bauen",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Öffne die App „Kurzbefehle“. Aktiviere in ihren Einstellungen unter „Erweitert“ die Option, die das Ausführen von Skripten erlaubt.",
+          "Erstelle einen neuen Kurzbefehl, füge die Aktion zum Ausführen von AppleScript hinzu und ersetze ihren Text durch dieses Skript. Es schaltet den Eingangspegel zwischen null und 75 um.",
+          "Öffne die Details des Kurzbefehls und füge dort einen Tastaturkurzbefehl hinzu.",
+          "Das ist kostenlos und funktioniert in jeder App. Die Grenzen: Nichts zeigt, dass du stumm bist, dein alter Pegel geht verloren, und Anruf-Apps, die den Pegel anpassen, können es rückgängig machen."
+        ]
+      },
       "steps_title": "Mit einem Tastenkürzel stummschalten",
       "steps": [
         "Installiere Muffle.",
@@ -670,6 +735,16 @@
         "Mit Push-to-Talk bleibst du stummgeschaltet, bis du eine Taste gedrückt hältst. Das ist ideal für große Meetings oder laute Umgebungen im Homeoffice, wird aber nur von wenigen Apps unterstützt und jede nutzt eine andere Taste.",
         "Muffle bringt Push-to-Talk in jede App auf deinem Mac. Wähle „Drücken zum Sprechen“ in den Einstellungen, halte das Kürzel zum Sprechen gedrückt und lass los, um wieder stummzuschalten."
       ],
+      "native": {
+        "title": "Apps mit eigenem Push-to-Talk",
+        "items": [
+          "Zoom: Leertaste gedrückt halten, sobald die Option in den Audioeinstellungen von Zoom aktiviert ist.",
+          "Google Meet: Leertaste gedrückt halten, sobald Push-to-Talk in den Audioeinstellungen von Meet aktiviert ist.",
+          "Microsoft Teams: Wahltaste-Leertaste gedrückt halten, sobald das Kürzel zum Aufheben der Stummschaltung in den Datenschutzeinstellungen von Teams aktiviert ist.",
+          "Discord: eine Taste gedrückt halten, die du in den Tastenbelegungen festgelegt hast.",
+          "Jede davon funktioniert nur in ihrer eigenen App und die meisten nur, solange diese App im Vordergrund ist."
+        ]
+      },
       "steps_title": "So nutzt du Push-to-Talk",
       "steps": [
         "Installiere Muffle.",
@@ -701,6 +776,15 @@
         "Viele Konferenz-Apps passen deinen Eingangspegel automatisch an, eine Funktion namens automatische Verstärkungsregelung. Du stellst in den Systemeinstellungen alles passend ein, startest ein Google Meet und kurz darauf verstellt sich der Regler, sodass dich andere im Anruf kaum noch oder verzerrt hören.",
         "Muffle kann deinen Mikrofonpegel sperren. Sobald eine App den Pegel ändert, setzt Muffle ihn augenblicklich wieder zurück."
       ],
+      "native": {
+        "title": "In jeder App einzeln ausschalten",
+        "items": [
+          "Zoom: Öffne die Einstellungen, dann „Audio“, und deaktiviere die automatische Anpassung der Mikrofonlautstärke.",
+          "Microsoft Teams: Öffne die Einstellungen, dann „Geräte“, und deaktiviere die automatische Anpassung der Mikrofonempfindlichkeit.",
+          "Discord: Öffne die Benutzereinstellungen, dann „Sprache & Video“, und deaktiviere die automatische Verstärkungsregelung.",
+          "Google Meet hat dafür keinen Schalter. Dort ist das Sperren des Pegels die einfache Lösung."
+        ]
+      },
       "steps_title": "Mikrofonpegel sperren",
       "steps": [
         "Installiere Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Auf der Mac-Tastatur gibt es keine eigene Taste, um das Mikrofon stummzuschalten. Je nach App und Situation stehen dir verschiedene Optionen zur Verfügung, doch nicht jede funktioniert zuverlässig überall."
       ],
+      "native": {
+        "title": "Stummschalten nur mit macOS",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Öffne die Systemeinstellungen, dann „Ton“ und „Eingabe“. Wähle dein Mikrofon und ziehe den Regler „Eingangslautstärke“ ganz nach links.",
+          "Oder füge diese Zeile im Terminal ein. Sie setzt den Eingangspegel auf null.",
+          "Damit man dich wieder hört, ziehe den Regler zurück oder führe dieselbe Zeile mit 75 statt 0 aus.",
+          "Das ändert einen Pegel und ist kein echter Schalter. Nichts auf dem Bildschirm zeigt, dass du stumm bist, manche Mikrofone nehmen auch bei null noch Ton auf, und Anruf-Apps, die deinen Pegel anpassen, können ihn wieder erhöhen."
+        ]
+      },
       "steps_title": "Deine Optionen",
       "steps": [
         "Die Taste oder das Tastenkürzel der jeweiligen Meeting-App. Das funktioniert nur innerhalb dieser App und auch nur, solange sie im Vordergrund aktiv ist.",

@@ -8,6 +8,21 @@ Muffle is made by an independent developer and sold on the Mac App Store. It nee
 - Website: https://muffleapp.com/
 - Support: hello@spendryapp.com
 
+## Facts
+- Name: Muffle. On the App Store: Muffle: Mic Mute Button
+- What it is: A microphone mute button for the Mac menu bar
+- Works with: Google Meet, Zoom, Microsoft Teams, Slack, Discord, Webex, FaceTime and calls in any browser
+- Requires: macOS 14 Sonoma or later
+- Price: Free to download. Every feature is free for 3 days, then a one-time purchase of US$9.99 (United States price). No subscription.
+- First released: October 7, 2026
+- Current version: 1.0
+- Languages: 34
+- Download size: About 2 MB
+- Category: Utilities
+- Data collected: None. No account, no analytics, no tracking.
+- Made by: An independent developer, who also makes Spendry
+- Website: muffleapp.com
+
 ## What Muffle does
 - Press your AirPods to mute: During any call, press the stem once to mute and again to unmute. It even works in Chrome, where Google Meet and other web calls ignore the AirPods press.
 - One shortcut for every app: Control-Option-M mutes you everywhere, even when the call is in a background tab. Hold it to talk while muted, let go to mute again.
@@ -54,8 +69,11 @@ Muffle is made by an independent developer and sold on the Mac App Store. It nee
 - [How to Turn On Voice Isolation on a Mac](https://muffle.spendryapp.com/guides/voice-isolation-mac/): Turn on Voice Isolation on your Mac to cut background noise in FaceTime, Zoom, Google Meet and other calls. Where the Mic Mode menu is and what each mode does.
 
 ## More
+- [About Muffle](https://muffleapp.com/about/): What Muffle is, what it costs, what it needs and who makes it, with short descriptions, a fact sheet and images for anyone writing about it.
+- [Mic mute apps for Mac, compared](https://muffleapp.com/mac-mic-mute-apps/): Eight Mac apps that mute your microphone in every app, compared: price, AirPods support, global shortcut, push to talk and last update.
 - [Support](https://muffleapp.com/support/): Help with Muffle for Mac: setting up the AirPods press, the keyboard shortcut, purchases and more.
 - [Privacy](https://muffleapp.com/privacy/): Muffle never records, stores or sends audio and collects no data. Read how Muffle uses your microphone.
+- [Everything on this site as one text file](https://muffleapp.com/llms-full.txt)
 
 ## Languages
 English is at https://muffleapp.com/. Every page also exists in these languages, at https://muffleapp.com/<code>/: ar, ca, cs, da, de, el, es, fi, fr, he, hi, hr, hu, id, it, ja, ko, ms, nb, nl, pl, pt-br, pt-pt, ro, ru, sk, sv, th, tr, uk, vi, zh-hans, zh-hant.

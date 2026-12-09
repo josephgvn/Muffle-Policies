@@ -295,6 +295,14 @@
         "Trên iPhone, bạn chỉ cần nhấn vào thân AirPods để tắt tiếng cuộc gọi. Nhưng trên Mac, Google Meet chạy trong Chrome và Chrome không chuyển thao tác nhấn đó vào trang web. Bạn nhấn tai nghe, chỉ nghe thấy âm báo lỗi và Meet vẫn tiếp tục thu tiếng.",
         "Muffle khắc phục điều này cho mọi cuộc họp trên Meet. Ứng dụng sẽ trực tiếp nhận thao tác nhấn AirPods và tắt tiếng micrô trên Mac, giúp Meet hoàn toàn không thu âm dù tab đang chạy ngầm."
       ],
+      "native": {
+        "title": "Các cách tắt tiếng có sẵn của Meet",
+        "items": [
+          "Nhấn Command-D để tắt hoặc bật micrô. Phím tắt này chỉ hoạt động khi tab Meet ở trên cùng.",
+          "Giữ Dấu cách để nói khi đang tắt tiếng. Hãy bật tính năng này trước: trong Meet, mở Cài đặt, chọn Âm thanh, rồi bật nhấn để nói.",
+          "Thao tác nhấn AirPods không nằm trong số đó. Meet chạy trong trình duyệt nên không bao giờ nhận được thao tác nhấn này."
+        ]
+      },
       "steps_title": "Tắt tiếng Google Meet bằng AirPods của bạn",
       "steps": [
         "Cài đặt Muffle và cho phép truy cập micrô khi được hỏi.",
@@ -323,9 +331,17 @@
       "description": "Tắt tiếng Zoom trên Mac bằng cách nhấn AirPods hoặc phím tắt toàn hệ thống, ngay cả khi không mở cửa sổ Zoom. Dùng tốt cho ứng dụng Zoom lẫn trình duyệt.",
       "h1": "Cách tắt tiếng Zoom bằng AirPods hoặc phím tắt trên Mac",
       "intro": [
-        "Phím tắt Command-Shift-A của Zoom chỉ hoạt động khi Zoom đang là cửa sổ trên cùng. Khi bạn đang ghi chú hoặc chia sẻ màn hình khác, việc tìm lại nút tắt tiếng sẽ khiến bạn lúng túng mất vài giây.",
+        "Phím tắt Command-Shift-A của Zoom chỉ hoạt động khi Zoom đang là cửa sổ trên cùng, trừ khi bạn thay đổi một cài đặt. Khi bạn đang ghi chú hoặc chia sẻ màn hình khác, việc tìm lại nút tắt tiếng sẽ khiến bạn lúng túng mất vài giây.",
         "Muffle mang đến một cách tắt tiếng tiện lợi cho Zoom và mọi ứng dụng khác: qua AirPods, phím tắt toàn hệ thống hoặc thanh menu. Ứng dụng trực tiếp tắt tiếng micrô nên hoạt động tốt trên cả ứng dụng Zoom lẫn cuộc họp qua trình duyệt."
       ],
+      "native": {
+        "title": "Các cách tắt tiếng có sẵn của Zoom trên Mac",
+        "items": [
+          "Command-Shift-A tắt và bật tiếng của bạn khi Zoom ở trên cùng.",
+          "Zoom cũng có thể cho phím tắt này hoạt động từ các ứng dụng khác. Mở cài đặt của Zoom, chọn Phím tắt bàn phím, rồi đánh dấu vào ô bên cạnh phím tắt tắt tiếng. Phím tắt này vẫn chỉ tắt tiếng Zoom.",
+          "Giữ Dấu cách để nói khi đang tắt tiếng. Tùy chọn này nằm trong cài đặt của Zoom, ở mục Âm thanh."
+        ]
+      },
       "steps_title": "Tắt tiếng Zoom từ bất kỳ đâu",
       "steps": [
         "Cài đặt Muffle và cho phép truy cập micrô.",
@@ -361,6 +377,14 @@
         "Phím tắt Command-Shift-M của Teams chỉ dùng được khi cửa sổ Teams đang hoạt động. Trong cuộc họp, bạn thường phải xem tài liệu, duyệt web hoặc chia sẻ màn hình khác.",
         "Muffle giúp bạn tắt tiếng micrô từ bất kỳ đâu, áp dụng cho cả ứng dụng Teams lẫn Teams trên web. Hãy nhấn AirPods, dùng một phím tắt duy nhất hoặc nhấp vào thanh menu."
       ],
+      "native": {
+        "title": "Các cách tắt tiếng có sẵn của Teams trên Mac",
+        "items": [
+          "Command-Shift-M tắt và bật tiếng của bạn khi cửa sổ Teams đang hoạt động.",
+          "Giữ Option-Dấu cách để nói khi đang tắt tiếng. Hãy bật tính năng này trước: trong Teams, mở Cài đặt, chọn Quyền riêng tư, rồi bật phím tắt bàn phím để bật tiếng.",
+          "Cả hai phím tắt đều giống như vậy trong Teams trên web, miễn là tab của Teams ở trên cùng."
+        ]
+      },
       "steps_title": "Tắt tiếng Teams từ bất kỳ đâu",
       "steps": [
         "Cài đặt Muffle và cho phép truy cập micrô.",
@@ -396,6 +420,14 @@
         "Các nút điều khiển huddle của Slack nằm trong một cửa sổ nhỏ rất dễ bị che khuất sau các tài liệu làm việc, còn phím tắt tắt tiếng chỉ hoạt động khi Slack đang ở trên cùng.",
         "Muffle giúp bạn tắt tiếng micrô cho Slack và mọi ứng dụng khác chỉ bằng một phím tắt hoặc thao tác nhấn AirPods, bất kể bạn đang ở đâu trên Mac."
       ],
+      "native": {
+        "title": "Các phím tắt có sẵn của Slack cho huddle",
+        "items": [
+          "Command-Shift-Dấu cách tắt và bật tiếng của bạn trong huddle khi Slack ở trên cùng.",
+          "Command-Shift-H bắt đầu, tham gia hoặc rời khỏi một huddle.",
+          "Slack không có phím nào để giữ khi nói."
+        ]
+      },
       "steps_title": "Tắt tiếng huddle từ bất kỳ đâu",
       "steps": [
         "Cài đặt Muffle và cho phép truy cập micrô.",
@@ -431,6 +463,15 @@
         "Tính năng nhấn để nói của Discord cần thêm quyền trên Mac và không hoạt động với Discord trên trình duyệt. Nếu bạn cũng tham gia các cuộc họp trên Meet hoặc Zoom, bạn sẽ phải nhớ một phím tắt tắt tiếng riêng cho từng ứng dụng.",
         "Muffle mang đến cho bạn một phím duy nhất cho tất cả ứng dụng. Nhấn để tắt tiếng, giữ để nói chuyện hoặc nhấn vào AirPods của bạn."
       ],
+      "native": {
+        "title": "Các phím tắt tắt tiếng có sẵn của Discord trên Mac",
+        "items": [
+          "Command-Shift-M tắt và bật tiếng của bạn. Command-Shift-D tắt cả micrô của bạn lẫn âm thanh bạn nghe.",
+          "Để chọn phím riêng, hãy mở Cài đặt người dùng, vào mục gán phím (Keybinds), rồi thêm phím cho việc bật tắt tiếng, nhấn để nói hoặc nhấn để tắt tiếng.",
+          "Trước khi các phím của Discord hoạt động trong ứng dụng khác, Discord yêu cầu thêm quyền trong Cài đặt Hệ thống, ở mục Quyền riêng tư & Bảo mật.",
+          "Trong trình duyệt, các phím của Discord chỉ hoạt động khi tab của Discord ở trên cùng."
+        ]
+      },
       "steps_title": "Thiết lập tính năng nhấn để nói cho Discord",
       "steps": [
         "Cài đặt Muffle và cho phép truy cập micrô.",
@@ -485,6 +526,10 @@
         {
           "q": "Tôi có thể tắt tiếng Webex bằng AirPods không?",
           "a": "Có, hãy nhấn vào thân tai nghe trong cuộc họp. Phím tắt bàn phím hoạt động với mọi tai nghe."
+        },
+        {
+          "q": "Phím tắt tắt tiếng của Webex trên Mac là gì?",
+          "a": "Command-Shift-M tắt và bật tiếng của bạn khi Webex ở trên cùng. Phím tắt của Muffle hoạt động từ bất kỳ ứng dụng nào."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Ngày càng có nhiều cuộc họp diễn ra trên trình duyệt: Google Meet, Teams trên web, các văn phòng ảo làm việc từ xa như SoWork và Gather, Whereby, Jitsi. Mỗi nền tảng lại có nút tắt tiếng và phím tắt riêng, và chúng chỉ hoạt động khi tab đó đang mở ở phía trước.",
         "Các trình duyệt cũng bỏ qua thao tác nhấn tắt tiếng của AirPods trên Mac. Muffle sẽ tiếp nhận thao tác nhấn đó, hoặc dùng một phím tắt toàn hệ thống, để tắt tiếng micrô cho mọi tab cùng lúc."
       ],
+      "native": {
+        "title": "Những gì trình duyệt tự làm được",
+        "items": [
+          "Mỗi trang web gọi điện có phím tắt tiếng riêng, chẳng hạn Command-D trong Google Meet. Phím này chỉ hoạt động khi tab đó ở trên cùng.",
+          "Tắt tiếng một tab chỉ tắt những gì bạn nghe. Micrô của bạn vẫn bật.",
+          "macOS hiển thị một chấm màu cam trên thanh menu khi một tab đang dùng micrô của bạn, nên bạn luôn có thể kiểm tra."
+        ]
+      },
       "steps_title": "Tắt tiếng bất kỳ cuộc gọi web nào",
       "steps": [
         "Cài đặt Muffle và cho phép truy cập micrô.",
@@ -559,6 +612,18 @@
         "macOS có sẵn phím đọc chính tả nhưng không có phím tắt tiếng micrô. Mỗi ứng dụng cuộc gọi lại có một phím tắt riêng, và chúng chỉ hoạt động khi bạn đang mở cửa sổ ứng dụng đó.",
         "Muffle mang đến một phím tắt duy nhất để trực tiếp tắt tiếng micrô, tác dụng tức thì trên mọi ứng dụng. Phím tắt mặc định là Control-Option-M, và bạn có thể đổi sang tổ hợp phím tùy ý."
       ],
+      "native": {
+        "title": "Tự tạo phím tắt tắt tiếng bằng ứng dụng Phím tắt",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Mở ứng dụng Phím tắt. Trong phần cài đặt của ứng dụng, ở mục Nâng cao, hãy bật tùy chọn cho phép chạy tập lệnh.",
+          "Tạo một phím tắt mới, thêm tác vụ chạy AppleScript và thay nội dung của nó bằng tập lệnh này. Tập lệnh chuyển mức đầu vào qua lại giữa không và 75.",
+          "Mở phần chi tiết của phím tắt và thêm phím tắt bàn phím.",
+          "Cách này miễn phí và hoạt động trong mọi ứng dụng. Hạn chế: không có gì cho biết bạn đang tắt tiếng, mức cũ của bạn bị mất, và các ứng dụng cuộc gọi tự điều chỉnh mức đầu vào có thể hoàn tác."
+        ]
+      },
       "steps_title": "Tắt tiếng bằng một phím tắt",
       "steps": [
         "Cài đặt Muffle.",
@@ -670,6 +735,16 @@
         "Tính năng nhấn để nói luôn giữ bạn ở chế độ tắt tiếng cho đến khi nhấn giữ một phím. Đây là cách thuận tiện nhất để giữ yên lặng trong các cuộc họp đông người hoặc phòng ồn ào, nhưng rất ít ứng dụng hỗ trợ tính năng này, và mỗi ứng dụng lại dùng một phím khác nhau.",
         "Muffle mang tính năng nhấn để nói chuyện đến mọi ứng dụng trên Mac. Hãy chọn “Nhấn để nói chuyện” trong Cài đặt, giữ phím tắt để nói và thả ra để tắt tiếng trở lại."
       ],
+      "native": {
+        "title": "Các ứng dụng có sẵn nhấn để nói",
+        "items": [
+          "Zoom: giữ Dấu cách, sau khi bật tùy chọn này trong cài đặt âm thanh của Zoom.",
+          "Google Meet: giữ Dấu cách, sau khi bật nhấn để nói trong cài đặt âm thanh của Meet.",
+          "Microsoft Teams: giữ Option-Dấu cách, sau khi bật phím tắt bật tiếng trong cài đặt quyền riêng tư của Teams.",
+          "Discord: giữ phím bạn đã đặt trong mục gán phím.",
+          "Mỗi tính năng chỉ hoạt động trong ứng dụng của nó, và phần lớn chỉ khi ứng dụng đó ở trên cùng."
+        ]
+      },
       "steps_title": "Cách dùng tính năng nhấn để nói",
       "steps": [
         "Cài đặt Muffle.",
@@ -701,6 +776,15 @@
         "Nhiều ứng dụng cuộc gọi tự ý điều chỉnh mức đầu vào âm thanh của bạn qua tính năng tự động kiểm soát độ lợi (AGC). Bạn vừa chỉnh một mức vừa vặn trong Cài đặt Hệ thống, nhưng khi vào cuộc họp Google Meet, chỉ vài phút sau thanh trượt đã tự dịch chuyển khiến mọi người phản ánh giọng bạn quá nhỏ hoặc bị rè.",
         "Muffle giúp bạn khóa cố định mức micrô. Ngay khi bất kỳ ứng dụng nào tìm cách thay đổi, Muffle sẽ đưa âm lượng về đúng mức ban đầu ngay lập tức."
       ],
+      "native": {
+        "title": "Tắt tính năng này trong từng ứng dụng",
+        "items": [
+          "Zoom: mở Cài đặt, chọn Âm thanh, rồi tắt tự động điều chỉnh âm lượng micrô.",
+          "Microsoft Teams: mở Cài đặt, chọn Thiết bị, rồi tắt tự động điều chỉnh độ nhạy micrô.",
+          "Discord: mở Cài đặt người dùng, chọn Giọng nói & Video, rồi tắt tự động kiểm soát độ lợi.",
+          "Google Meet không có công tắc cho việc này. Ở đó, khóa mức đầu vào là cách khắc phục đơn giản."
+        ]
+      },
       "steps_title": "Khóa mức micrô của bạn",
       "steps": [
         "Cài đặt Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Bàn phím Mac không có phím tắt tiếng riêng cho micrô. Tùy từng ứng dụng và trường hợp, bạn có một vài lựa chọn, nhưng chỉ số ít trong đó là hoạt động đồng bộ ở mọi nơi."
       ],
+      "native": {
+        "title": "Tắt tiếng chỉ bằng macOS",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Mở Cài đặt Hệ thống, chọn Âm thanh, rồi chọn Đầu vào. Chọn micrô của bạn và kéo thanh trượt âm lượng đầu vào hết về bên trái.",
+          "Hoặc dán dòng này vào Terminal. Dòng lệnh này đặt mức đầu vào về không.",
+          "Để mọi người nghe thấy bạn trở lại, hãy kéo thanh trượt về chỗ cũ hoặc chạy lại dòng đó với 75 thay cho 0.",
+          "Cách này chỉ thay đổi một mức âm lượng, không phải là công tắc thực sự. Không có gì trên màn hình cho biết bạn đang tắt tiếng, một số micrô vẫn thu âm ở mức không, và các ứng dụng cuộc gọi tự điều chỉnh mức đầu vào có thể đẩy nó lên lại."
+        ]
+      },
       "steps_title": "Các lựa chọn của bạn",
       "steps": [
         "Nút bấm hoặc phím tắt riêng của ứng dụng cuộc gọi. Cách này chỉ tác dụng trong chính ứng dụng đó và bắt buộc cửa sổ ứng dụng phải đang hiển thị trên cùng.",

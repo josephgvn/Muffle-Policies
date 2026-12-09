@@ -295,6 +295,14 @@
         "iPhone-on az AirPods szárának megnyomása elnémítja a hívást. Macen a Google Meet a Chrome-ban fut, a Chrome pedig nem továbbítja ezt a megnyomást a weboldalaknak. Megnyomja, megszólal a hibajelzés, a Meet pedig továbbra is közvetíti a hangját.",
         "A Muffle minden Meet-hívásnál megoldja ezt a problémát. Maga fogadja az AirPods megnyomását, és elnémítja a Mac mikrofonját, így a Meetben teljes a csend még akkor is, ha a lap a háttérben van."
       ],
+      "native": {
+        "title": "A Meet saját némítási módjai",
+        "items": [
+          "A Command-D megnyomásával ki- vagy bekapcsolhatja a mikrofont. Csak akkor működik, ha a Meet lapja van elöl.",
+          "Némítva a Szóköz lenyomva tartásával beszélhet. Előbb kapcsolja be: a Meetben nyissa meg a Beállításokat, majd a Hang részt, és kapcsolja be a push to talk funkciót.",
+          "Az AirPods megnyomása nem tartozik közéjük. A Meet böngészőben fut, ezért a megnyomás soha nem jut el hozzá."
+        ]
+      },
       "steps_title": "A Google Meet némítása AirPods segítségével",
       "steps": [
         "Telepítse a Muffle alkalmazást, és kérésre engedélyezze a mikrofonhozzáférést.",
@@ -323,9 +331,17 @@
       "description": "Némítsa a Zoomot a Macen AirPods-megnyomással vagy globális billentyűparanccsal, akár a háttérből is. Működik az alkalmazásban és a böngészőben is.",
       "h1": "A Zoom némítása AirPods vagy billentyűparancs segítségével Macen",
       "intro": [
-        "A Zoom saját billentyűparancsa, a Command-Shift-A csak akkor működik, ha a Zoom ablaka aktív. Amikor jegyzetel vagy egy másik ablakot oszt meg, a némítás gomb keresgélése kellemetlen másodpercekbe telhet.",
+        "A Zoom saját billentyűparancsa, a Command-Shift-A csak akkor működik, ha a Zoom ablaka aktív, hacsak nem módosít egy beállítást. Amikor jegyzetel vagy egy másik ablakot oszt meg, a némítás gomb keresgélése kellemetlen másodpercekbe telhet.",
         "A Muffle egyetlen némítási lehetőséget ad a Zoomhoz és minden más alkalmazáshoz: az AirPodsot, egy globális billentyűparancsot vagy a menüsort. Magát a mikrofont némítja le, így működik a Zoom alkalmazásban és a böngészős Zoom-hívásokban is."
       ],
+      "native": {
+        "title": "A Zoom saját némítási módjai Macen",
+        "items": [
+          "A Command-Shift-A némítja Önt, és feloldja a némítást, amíg a Zoom van elöl.",
+          "A Zoom azt is lehetővé teszi, hogy ez a billentyűparancs más alkalmazásokból is működjön. Nyissa meg a Zoom beállításait, majd a billentyűparancsok részt, és jelölje be a némítás billentyűparancsa melletti négyzetet. Így is csak a Zoomot némítja.",
+          "Némítva a Szóköz lenyomva tartásával beszélhet. A beállítás a Zoom beállításaiban, a Hang részben található."
+        ]
+      },
       "steps_title": "A Zoom némítása bárhonnan",
       "steps": [
         "Telepítse a Muffle-t, és engedélyezze a mikrofonhozzáférést.",
@@ -361,6 +377,14 @@
         "A Teams billentyűparancsa, a Command-Shift-M csak akkor működik, ha a Teams ablaka aktív. Egy értekezlet közben általában máshol jár a kurzor: egy dokumentumban, a böngészőben vagy a megosztott képernyőn.",
         "A Muffle bárhonnan elnémítja a mikrofont, a Teams alkalmazásban és a webes Teamsben egyaránt. Nyomja meg az AirPodsot, üssön le egy billentyűparancsot, vagy kattintson a menüsorra."
       ],
+      "native": {
+        "title": "A Teams saját némítási módjai Macen",
+        "items": [
+          "A Command-Shift-M némítja Önt, és feloldja a némítást, amíg a Teams ablaka aktív.",
+          "Némítva az Option-Szóköz lenyomva tartásával beszélhet. Előbb kapcsolja be: a Teamsben nyissa meg a Beállításokat, majd az Adatvédelem részt, és kapcsolja be a némítás feloldására szolgáló billentyűparancsot.",
+          "Mindkét billentyűparancs ugyanaz a webes Teamsben is, amíg annak lapja van elöl."
+        ]
+      },
       "steps_title": "A Teams némítása bárhonnan",
       "steps": [
         "Telepítse a Muffle-t, és engedélyezze a mikrofonhozzáférést.",
@@ -396,6 +420,14 @@
         "A Slack huddle vezérlői egy kisméretű ablakban találhatók, amely könnyen eltűnik a munkaablakok mögött, a némítási billentyűparancs pedig csak akkor működik, ha a Slack van előtérben.",
         "A Muffle egyetlen billentyűparanccsal vagy egy AirPods-megnyomással némítja a mikrofont a Slackhez és minden más alkalmazáshoz, bárhol is jár a Macen."
       ],
+      "native": {
+        "title": "A Slack saját billentyűparancsai a huddle-ökhöz",
+        "items": [
+          "A Command-Shift-Szóköz némítja Önt egy huddle-ben, és feloldja a némítást, amíg a Slack van elöl.",
+          "A Command-Shift-H huddle-t indít, csatlakozik hozzá, vagy kilép belőle.",
+          "A Slackben nincs olyan billentyű, amelyet a beszédhez lenyomva kell tartani."
+        ]
+      },
       "steps_title": "Huddle némítása bárhonnan",
       "steps": [
         "Telepítse a Muffle-t, és engedélyezze a mikrofonhozzáférést.",
@@ -431,6 +463,15 @@
         "A Discord gombnyomásos beszéd funkciója extra engedélyeket igényel Macen, böngészős Discord esetén pedig egyáltalán nem működik. Ha közben Meet- vagy Zoom-hívásokhoz is csatlakozik, minden alkalmazáshoz külön némítási billentyűt kell megjegyeznie.",
         "A Muffle egyetlen billentyűt biztosít mindegyikhez. Koppintson rá a némításhoz, tartsa lenyomva a beszédhez, vagy nyomja meg az AirPodsot."
       ],
+      "native": {
+        "title": "A Discord saját némító billentyűparancsai Macen",
+        "items": [
+          "A Command-Shift-M némítja Önt, és feloldja a némítást. A Command-Shift-D a mikrofonját és a hallott hangot is kikapcsolja.",
+          "Ha saját billentyűket szeretne választani, nyissa meg a Felhasználói beállításokat, majd a billentyűkiosztások részt, és adjon hozzá billentyűt a némítás váltásához, a push to talk funkcióhoz vagy a lenyomva tartás idejére szóló némításhoz.",
+          "Mielőtt a billentyűi más alkalmazásokban is működnének, a Discord további engedélyt kér a Rendszerbeállítások Adatvédelem és biztonság részében.",
+          "Böngészőben a Discord billentyűi csak akkor működnek, ha a lapja van elöl."
+        ]
+      },
       "steps_title": "A gombnyomásos beszéd beállítása Discordhoz",
       "steps": [
         "Telepítse a Muffle-t, és engedélyezze a mikrofonhozzáférést.",
@@ -485,6 +526,10 @@
         {
           "q": "Elnémítható a Webex az AirPodsszal?",
           "a": "Igen, nyomja meg a szárat az értekezlet közben. A billentyűparancs bármilyen headsettel használható."
+        },
+        {
+          "q": "Mi a Webex némító billentyűparancsa Macen?",
+          "a": "A Command-Shift-M némítja Önt, és feloldja a némítást, amíg a Webex van elöl. A Muffle billentyűparancsa bármelyik alkalmazásból működik."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Egyre több hívás fut böngészőben: a Google Meet, a webes Teams, az olyan virtuális irodák, mint a SoWork és a Gather, valamint a Whereby és a Jitsi. Mindegyik saját némítási gombbal és billentyűparanccsal rendelkezik, és ezek csak akkor működnek, ha az adott lap van elöl.",
         "A böngészők figyelmen kívül hagyják az AirPods szárának megnyomását is Macen. A Muffle fogadja a megnyomást, vagy egyetlen billentyűparancsot használva az összes lapon egyszerre némítja el a mikrofont."
       ],
+      "native": {
+        "title": "Mire képes maga a böngésző",
+        "items": [
+          "Minden hívásoldalnak saját némító billentyűje van, például a Command-D a Google Meetben. Csak akkor működik, ha az adott lap van elöl.",
+          "Egy lap némítása csak azt halkítja el, amit Ön hall. A mikrofonja bekapcsolva marad.",
+          "A macOS narancssárga pontot jelenít meg a menüsorban, amíg egy lap használja a mikrofonját, így bármikor ellenőrizheti."
+        ]
+      },
       "steps_title": "Bármilyen webes hívás némítása",
       "steps": [
         "Telepítse a Muffle-t, és engedélyezze a mikrofonhozzáférést.",
@@ -559,6 +612,18 @@
         "A macOS külön billentyűvel rendelkezik a diktáláshoz, a mikrofon némításához viszont nincs beépített gomb. Minden hívásalkalmazás saját billentyűparancsot használ, amely ráadásul csak akkor működik, ha az adott ablak van elöl.",
         "A Muffle egyetlen billentyűparancsot biztosít, amely magát a mikrofont némítja le, egyszerre minden alkalmazásban. Az alapértelmezett beállítás a Control-Option-M, de bármilyen kombinációt választhat."
       ],
+      "native": {
+        "title": "Saját némító billentyűparancs készítése a Parancsok alkalmazással",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Nyissa meg a Parancsok alkalmazást. A beállításaiban, a Haladó részben kapcsolja be azt a lehetőséget, amely engedélyezi a szkriptek futtatását.",
+          "Hozzon létre egy új parancsot, adja hozzá az AppleScriptet futtató műveletet, és cserélje le a szövegét erre a szkriptre. A bemeneti szintet nulla és 75 között váltja.",
+          "Nyissa meg a parancs részleteit, és adjon hozzá billentyűparancsot.",
+          "Ingyenes, és minden alkalmazásban működik. A korlátai: semmi sem jelzi, hogy némítva van, a korábbi szint elvész, és a szintet maguktól állító hívásalkalmazások visszaállíthatják."
+        ]
+      },
       "steps_title": "Némítás egyetlen billentyűparanccsal",
       "steps": [
         "Telepítse a Muffle alkalmazást.",
@@ -670,6 +735,16 @@
         "A push-to-talk funkció némítva tartja a mikrofont, amíg le nem nyom egy billentyűt. Ez a legkényelmesebb megoldás nagy értekezleteken vagy zajos szobákban, mégis kevés alkalmazás támogatja, és mindegyik más gombot használ.",
         "A Muffle a Mac összes alkalmazásához hozzáadja a gombnyomásra beszéd funkciót. Válassza a Beállításokban a „Gombnyomásra beszéd” lehetőséget, tartsa lenyomva a billentyűparancsot a beszédhez, és engedje el az újbóli némításhoz."
       ],
+      "native": {
+        "title": "Alkalmazások saját push to talk funkcióval",
+        "items": [
+          "Zoom: tartsa lenyomva a Szóközt, miután bekapcsolta a beállítást a Zoom hangbeállításaiban.",
+          "Google Meet: tartsa lenyomva a Szóközt, miután bekapcsolta a push to talk funkciót a Meet hangbeállításaiban.",
+          "Microsoft Teams: tartsa lenyomva az Option-Szóközt, miután bekapcsolta a némítás feloldására szolgáló billentyűparancsot a Teams adatvédelmi beállításaiban.",
+          "Discord: tartsa lenyomva azt a billentyűt, amelyet a billentyűkiosztásoknál beállított.",
+          "Mindegyik csak a saját alkalmazásában működik, és a legtöbb csak akkor, ha az az alkalmazás van elöl."
+        ]
+      },
       "steps_title": "A push-to-talk használata",
       "steps": [
         "Telepítse a Muffle alkalmazást.",
@@ -701,6 +776,15 @@
         "Számos hívásalkalmazás magától módosítja a bemeneti szintet az automatikus erősítésszabályozás révén. Beállít egy jó szintet a Rendszerbeállítások menüben, csatlakozik egy Google Meet híváshoz, pár perc múlva pedig a csúszka elmozdul, és a többiek panaszkodnak, hogy halk vagy torz a hangja.",
         "A Muffle képes zárolni a mikrofonszintet. Ha bármelyik alkalmazás módosítja, a Muffle azonnal visszaállítja az eredeti értékre."
       ],
+      "native": {
+        "title": "Kapcsolja ki minden alkalmazásban",
+        "items": [
+          "Zoom: nyissa meg a Beállításokat, majd a Hang részt, és kapcsolja ki a mikrofon hangerejének automatikus beállítását.",
+          "Microsoft Teams: nyissa meg a Beállításokat, majd az Eszközök részt, és kapcsolja ki a mikrofon érzékenységének automatikus beállítását.",
+          "Discord: nyissa meg a Felhasználói beállításokat, majd a Hang és videó részt, és kapcsolja ki az automatikus erősítésszabályozást.",
+          "A Google Meetben erre nincs kapcsoló. Ott a szint zárolása az egyszerű megoldás."
+        ]
+      },
       "steps_title": "A mikrofonszint zárolása",
       "steps": [
         "Telepítse a Muffle alkalmazást.",
@@ -731,6 +815,17 @@
       "intro": [
         "A Mac billentyűzetén nincs külön gomb a mikrofon némítására. Az alkalmazástól és a helyzettől függően több lehetőség is létezik, de ezek közül csak néhány működik mindenhol."
       ],
+      "native": {
+        "title": "Némítás csak a macOS segítségével",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Nyissa meg a Rendszerbeállításokat, majd a Hang és a Bemenet részt. Válassza ki a mikrofonját, és húzza a bemeneti hangerő csúszkáját teljesen balra.",
+          "Vagy illessze be ezt a sort a Terminálba. Nullára állítja a bemeneti szintet.",
+          "Ha azt szeretné, hogy újra hallják, húzza vissza a csúszkát, vagy futtassa ugyanezt a sort úgy, hogy a 0 helyére 75 kerül.",
+          "Ez egy szintet módosít, és nem valódi kapcsoló. A képernyőn semmi sem jelzi, hogy némítva van, egyes mikrofonok nullán is felvesznek hangot, és a szintet maguktól állító hívásalkalmazások újra megemelhetik."
+        ]
+      },
       "steps_title": "A választható lehetőségek",
       "steps": [
         "A hívásalkalmazás saját gombja vagy billentyűparancsa. Ez kizárólag az adott appban működik, és csak akkor, ha az ablak van elöl.",

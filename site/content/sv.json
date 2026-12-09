@@ -295,6 +295,14 @@
         "På en iPhone stänger en tryckning på dina AirPods skaft av ett samtal. På en Mac körs Google Meet i Chrome, och Chrome skickar inte vidare den tryckningen till webbsidor. Du trycker, hör ett felljud och Meet fortsätter att sända din röst.",
         "Muffle löser detta för varje Meet-samtal. Appen tar själv emot tryckningen på dina AirPods och stänger av din Macs mikrofon, så att Meet bara hör tystnad även när fliken ligger i bakgrunden."
       ],
+      "native": {
+        "title": "Meets egna sätt att stänga av mikrofonen",
+        "items": [
+          "Tryck på Kommando-D för att stänga av eller slå på mikrofonen. Det fungerar bara när Meet-fliken ligger längst fram.",
+          "Håll ned Mellanslag för att prata när mikrofonen är avstängd. Slå på det först: öppna Inställningar i Meet, sedan Ljud, och slå på push to talk.",
+          "AirPods-tryckningen är inte ett av dem. Meet körs i webbläsaren och får därför aldrig tryckningen."
+        ]
+      },
       "steps_title": "Stäng av Google Meet med dina AirPods",
       "steps": [
         "Installera Muffle och tillåt mikrofonåtkomst när du tillfrågas.",
@@ -323,9 +331,17 @@
       "description": "Stäng av Zoom på Mac med AirPods eller ett globalt kortkommando, även i bakgrunden. Fungerar i Zoom-appen och direkt i webbläsaren.",
       "h1": "Så stänger du av Zoom med AirPods eller ett kortkommando på Mac",
       "intro": [
-        "Zooms eget kortkommando, Kommando-Skift-A, fungerar bara när Zoom är appen längst fram. När du för anteckningar eller delar ett annat fönster tar det onödiga sekunder att hitta knappen för att stänga av mikrofonen.",
+        "Zooms eget kortkommando, Kommando-Skift-A, fungerar bara när Zoom är appen längst fram, om du inte ändrar en inställning. När du för anteckningar eller delar ett annat fönster tar det onödiga sekunder att hitta knappen för att stänga av mikrofonen.",
         "Muffle ger dig en enda kontroll för att stänga av mikrofonen i Zoom och alla andra appar: dina AirPods, ett globalt kortkommando eller menyraden. Den stänger av själva mikrofonen, så den fungerar både i Zoom-appen och vid Zoom-samtal i webbläsaren."
       ],
+      "native": {
+        "title": "Zooms egna sätt att stänga av mikrofonen på Mac",
+        "items": [
+          "Kommando-Skift-A stänger av och slår på ditt ljud när Zoom ligger längst fram.",
+          "Zoom kan få kortkommandot att fungera från andra appar också. Öppna Zooms inställningar, sedan Kortkommandon, och bocka i rutan bredvid kortkommandot för att stänga av ljudet. Det stänger fortfarande bara av Zoom.",
+          "Håll ned Mellanslag för att prata när mikrofonen är avstängd. Alternativet finns i Zooms inställningar, under Ljud."
+        ]
+      },
       "steps_title": "Stäng av Zoom var du än är",
       "steps": [
         "Installera Muffle och tillåt mikrofonåtkomst.",
@@ -361,6 +377,14 @@
         "Kortkommandot i Teams, Kommando-Skift-M, fungerar bara när Teams-fönstret är aktivt. Under ett möte är du oftast någon annanstans: i ett dokument, en webbläsare eller en delad skärm.",
         "Muffle stänger av din mikrofon var du än befinner dig, både i Teams-appen och Teams på webben. Tryck på dina AirPods, tryck ett kortkommando eller klicka i menyraden."
       ],
+      "native": {
+        "title": "Teams egna sätt att stänga av mikrofonen på Mac",
+        "items": [
+          "Kommando-Skift-M stänger av och slår på ditt ljud när Teams-fönstret är aktivt.",
+          "Håll ned Alternativ-Mellanslag för att prata när mikrofonen är avstängd. Slå på det först: öppna Inställningar i Teams, sedan Sekretess, och slå på kortkommandot för att slå på ljudet.",
+          "Båda kortkommandona är desamma i Teams på webben, så länge dess flik ligger längst fram."
+        ]
+      },
       "steps_title": "Stäng av Teams var du än är",
       "steps": [
         "Installera Muffle och tillåt mikrofonåtkomst.",
@@ -396,6 +420,14 @@
         "Kontrollerna för Slack-huddle ligger i ett litet fönster som lätt försvinner bakom ditt arbete, och kortkommandot för att stänga av mikrofonen fungerar bara när Slack är aktivt.",
         "Muffle stänger av mikrofonen för Slack och alla andra appar med ett kortkommando eller en tryckning på dina AirPods, var du än är på din Mac."
       ],
+      "native": {
+        "title": "Slacks egna kortkommandon för huddles",
+        "items": [
+          "Kommando-Skift-Mellanslag stänger av och slår på ditt ljud i ett huddle när Slack ligger längst fram.",
+          "Kommando-Skift-H startar, går med i eller lämnar ett huddle.",
+          "Slack har ingen tangent som du håller ned för att prata."
+        ]
+      },
       "steps_title": "Stäng av samtalet var du än är",
       "steps": [
         "Installera Muffle och tillåt mikrofonåtkomst.",
@@ -431,6 +463,15 @@
         "Discords push to talk kräver extra behörigheter på Mac och fungerar inte för Discord i webbläsaren. Om du dessutom har möten i Google Meet eller Zoom får du olika snabbknappar i varje app.",
         "Muffle ger dig samma tangent för alla samtal. Tryck för att stänga av mikrofonen, håll intryckt för att prata eller tryck på dina AirPods."
       ],
+      "native": {
+        "title": "Discords egna kortkommandon för att stänga av mikrofonen på Mac",
+        "items": [
+          "Kommando-Skift-M stänger av och slår på ditt ljud. Kommando-Skift-D stänger av både din mikrofon och ljudet du hör.",
+          "För att välja egna tangenter öppnar du Användarinställningar, sedan avsnittet för tangentbindningar, och lägger till en tangent för att stänga av och slå på mikrofonen, för push to talk eller för att stänga av medan du håller ned.",
+          "Innan dess tangenter fungerar i andra appar ber Discord om en extra behörighet i Systeminställningar, under Integritet och säkerhet.",
+          "I en webbläsare fungerar Discords tangenter bara när dess flik ligger längst fram."
+        ]
+      },
       "steps_title": "Ställ in push to talk för Discord",
       "steps": [
         "Installera Muffle och tillåt mikrofonåtkomst.",
@@ -485,6 +526,10 @@
         {
           "q": "Kan jag stänga av mikrofonen i Webex med AirPods?",
           "a": "Ja, tryck på skaftet under mötet. Kortkommandot fungerar med alla typer av hörlurar."
+        },
+        {
+          "q": "Vilket är Webex kortkommando för att stänga av mikrofonen på Mac?",
+          "a": "Kommando-Skift-M stänger av och slår på ditt ljud när Webex ligger längst fram. Muffles kortkommando fungerar från vilken app som helst."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Allt fler möten sker i webbläsaren: Google Meet, Teams på webben, virtuella kontor som SoWork och Gather, Whereby och Jitsi. Alla har egna knappar och kortkommandon som bara fungerar när fliken ligger längst fram.",
         "Webbläsare ignorerar dessutom tryckningar på AirPods på Mac. Muffle fångar upp tryckningen eller ett globalt kortkommando och stänger av mikrofonen för alla flikar samtidigt."
       ],
+      "native": {
+        "title": "Vad webbläsaren själv kan göra",
+        "items": [
+          "Varje samtalssajt har sin egen tangent för att stänga av mikrofonen, till exempel Kommando-D i Google Meet. Den fungerar bara när den fliken ligger längst fram.",
+          "Att stänga av ljudet för en flik tystar bara det du hör. Din mikrofon är fortfarande på.",
+          "macOS visar en orange prick i menyraden medan en flik använder din mikrofon, så du kan alltid kontrollera."
+        ]
+      },
       "steps_title": "Stäng av mikrofonen i webbsamtal",
       "steps": [
         "Installera Muffle och tillåt mikrofonåtkomst.",
@@ -559,6 +612,18 @@
         "macOS har en tangent för diktering men ingen för att stänga av mikrofonen. Varje samtalsapp har ett eget kortkommando, och det fungerar bara när appen är aktiv i förgrunden.",
         "Muffle lägger till ett kortkommando som stänger av själva mikrofonen i alla appar samtidigt. Förvalet är Control-Alternativ-M, och du kan välja vilken kombination du vill."
       ],
+      "native": {
+        "title": "Gör ett eget kortkommando för att stänga av mikrofonen med appen Genvägar",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Öppna appen Genvägar. Slå på alternativet som tillåter att skript körs i appens inställningar, under Avancerat.",
+          "Skapa en ny genväg, lägg till åtgärden som kör AppleScript och ersätt dess text med det här skriptet. Det växlar ingångsnivån mellan noll och 75.",
+          "Öppna genvägens detaljer och lägg till ett kortkommando.",
+          "Det är gratis och fungerar i alla appar. Begränsningarna: inget visar att mikrofonen är avstängd, din gamla nivå går förlorad, och samtalsappar som justerar nivån kan ändra tillbaka."
+        ]
+      },
       "steps_title": "Stäng av med ett kortkommando",
       "steps": [
         "Installera Muffle.",
@@ -670,6 +735,16 @@
         "Push to talk håller mikrofonen tyst tills du håller ned en tangent. Det är det smidigaste sättet att undvika störande ljud vid distansarbete, i stora möten eller i bullriga rum. Ändå är det få appar som har funktionen, och alla använder olika tangenter.",
         "Muffle lägger till tryck för att prata i alla appar på din Mac. Välj Tryck för att prata i Inställningar, håll kortkommandot intryckt för att prata och släpp för att stänga av igen."
       ],
+      "native": {
+        "title": "Appar med egen push to talk",
+        "items": [
+          "Zoom: håll ned Mellanslag, när alternativet är påslaget i Zooms ljudinställningar.",
+          "Google Meet: håll ned Mellanslag, när push to talk är påslaget i Meets ljudinställningar.",
+          "Microsoft Teams: håll ned Alternativ-Mellanslag, när kortkommandot för att slå på ljudet är påslaget i Teams sekretessinställningar.",
+          "Discord: håll ned en tangent som du har valt under tangentbindningar.",
+          "Var och en fungerar bara i sin egen app, och de flesta bara när den appen ligger längst fram."
+        ]
+      },
       "steps_title": "Använd push to talk",
       "steps": [
         "Installera Muffle.",
@@ -701,6 +776,15 @@
         "Många samtalsappar justerar din ingångsnivå på egen hand med automatisk förstärkningskontroll. Du ställer in en bra nivå i Systeminställningar och ansluter till ett Google Meet-samtal. Några minuter senare har reglaget flyttats och andra i mötet säger att du hörs för lågt eller med distorsion.",
         "Muffle kan låsa din mikrofonnivå. Om en app ändrar den återställer Muffle den direkt."
       ],
+      "native": {
+        "title": "Stäng av det i varje app",
+        "items": [
+          "Zoom: öppna Inställningar, sedan Ljud, och stäng av automatisk justering av mikrofonvolymen.",
+          "Microsoft Teams: öppna Inställningar, sedan Enheter, och stäng av automatisk justering av mikrofonens känslighet.",
+          "Discord: öppna Användarinställningar, sedan Röst och video, och stäng av automatisk förstärkningskontroll.",
+          "Google Meet har ingen omkopplare för det här. Där är den enkla lösningen att låsa nivån."
+        ]
+      },
       "steps_title": "Lås din mikrofonnivå",
       "steps": [
         "Installera Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Det finns ingen särskild tangent för att stänga av mikrofonen på en Mac. Beroende på appen och situationen finns det några olika alternativ, men bara vissa fungerar överallt."
       ],
+      "native": {
+        "title": "Stäng av mikrofonen med enbart macOS",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Öppna Systeminställningar, sedan Ljud och Ljud in. Välj din mikrofon och dra reglaget för ingångsvolym hela vägen till vänster.",
+          "Eller klistra in den här raden i Terminal. Den sätter ingångsnivån till noll.",
+          "För att höras igen drar du tillbaka reglaget eller kör samma rad med 75 i stället för 0.",
+          "Det här ändrar en nivå och är ingen riktig strömbrytare. Inget på skärmen visar att mikrofonen är avstängd, vissa mikrofoner tar fortfarande upp ljud vid noll, och samtalsappar som justerar din nivå kan höja den igen."
+        ]
+      },
       "steps_title": "Dina alternativ",
       "steps": [
         "Samtalsappens egen knapp eller kortkommando. Det fungerar bara i just den appen, och bara när appen är aktiv i förgrunden.",

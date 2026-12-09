@@ -295,6 +295,14 @@
         "Pe un iPhone, apăsarea tijei căștilor AirPods dezactivează sunetul într-un apel. Pe Mac, Google Meet rulează în Chrome, iar Chrome nu transmite acea apăsare către paginile web. Apăsați, auziți un sunet de eroare, iar Meet continuă să vă transmită vocea.",
         "Muffle rezolvă această problemă pentru fiecare apel Meet. Aplicația preia chiar ea apăsarea căștilor AirPods și dezactivează microfonul Mac-ului, astfel încât Meet recepționează doar liniște, chiar dacă fila este în fundal."
       ],
+      "native": {
+        "title": "Modurile proprii din Meet de a dezactiva microfonul",
+        "items": [
+          "Apăsați Comandă-D pentru a opri sau porni microfonul. Funcționează doar cât timp fila Meet este în prim-plan.",
+          "Țineți apăsat Spațiu ca să vorbiți cât timp microfonul este dezactivat. Mai întâi activați opțiunea: în Meet, deschideți Setări, apoi Audio și activați push to talk.",
+          "Apăsarea pe AirPods nu se numără printre ele. Meet rulează în browser, așa că nu primește niciodată apăsarea."
+        ]
+      },
       "steps_title": "Dezactivați microfonul în Google Meet cu AirPods",
       "steps": [
         "Instalați Muffle și permiteți accesul la microfon atunci când vi se solicită.",
@@ -323,9 +331,17 @@
       "description": "Puneți Zoom pe mut pe Mac printr-o apăsare pe AirPods sau o comandă rapidă, chiar dacă fereastra nu este activă. Funcționează în aplicație și în browser.",
       "h1": "Cum dezactivați microfonul în Zoom cu AirPods sau o combinație de taste pe Mac",
       "intro": [
-        "Combinația de taste proprie din Zoom, Comandă-Shift-A, funcționează doar când Zoom se află în prim-plan. Când luați notițe sau partajați alt ecran, căutarea butonului de mut durează câteva secunde stânjenitoare.",
+        "Combinația de taste proprie din Zoom, Comandă-Shift-A, funcționează doar când Zoom se află în prim-plan, dacă nu schimbați o configurare. Când luați notițe sau partajați alt ecran, căutarea butonului de mut durează câteva secunde stânjenitoare.",
         "Muffle vă oferă un singur control de dezactivare pentru Zoom și orice altă aplicație: căștile AirPods, o combinație globală de taste sau bara de meniu. Dezactivează chiar microfonul, așadar funcționează atât în aplicația Zoom, cât și în apelurile din browser."
       ],
+      "native": {
+        "title": "Modurile proprii din Zoom de a dezactiva microfonul pe Mac",
+        "items": [
+          "Comandă-Shift-A vă dezactivează și vă reactivează microfonul cât timp Zoom este în prim-plan.",
+          "Zoom poate face ca această combinație să funcționeze și din alte aplicații. Deschideți configurările Zoom, apoi Scurtături de tastatură, și bifați caseta de lângă combinația pentru dezactivarea microfonului. Ea dezactivează în continuare doar Zoom.",
+          "Țineți apăsat Spațiu ca să vorbiți cât timp microfonul este dezactivat. Opțiunea se află în configurările Zoom, la Audio."
+        ]
+      },
       "steps_title": "Dezactivați microfonul în Zoom de oriunde",
       "steps": [
         "Instalați Muffle și permiteți accesul la microfon.",
@@ -361,6 +377,14 @@
         "Combinația Teams, Comandă-Shift-M, funcționează doar când fereastra Teams este activă. Într-o ședință aveți adesea deschis altceva: un document, un browser sau un ecran partajat.",
         "Muffle dezactivează microfonul de oriunde, în aplicația Teams și în Teams pe web. Apăsați pe AirPods, folosiți o combinație de taste sau faceți clic în bara de meniu."
       ],
+      "native": {
+        "title": "Modurile proprii din Teams de a dezactiva microfonul pe Mac",
+        "items": [
+          "Comandă-Shift-M vă dezactivează și vă reactivează microfonul cât timp fereastra Teams este activă.",
+          "Țineți apăsat Opțiune-Spațiu ca să vorbiți cât timp microfonul este dezactivat. Mai întâi activați opțiunea: în Teams, deschideți Setări, apoi Confidențialitate și activați combinația de taste pentru reactivarea microfonului.",
+          "Ambele combinații sunt aceleași în Teams pe web, cât timp fila sa este în prim-plan."
+        ]
+      },
       "steps_title": "Dezactivați Teams de oriunde",
       "steps": [
         "Instalați Muffle și permiteți accesul la microfon.",
@@ -396,6 +420,14 @@
         "Comenzile pentru Slack Huddle se află într-o fereastră mică pe care o puteți pierde ușor în spatele altor ferestre, iar comanda de mut funcționează doar când Slack este în prim-plan.",
         "Muffle dezactivează microfonul pentru Slack și orice altă aplicație printr-o singură combinație de taste sau o apăsare pe AirPods, oriunde vă aflați pe Mac."
       ],
+      "native": {
+        "title": "Combinațiile proprii din Slack pentru huddle",
+        "items": [
+          "Comandă-Shift-Spațiu vă dezactivează și vă reactivează microfonul într-un huddle cât timp Slack este în prim-plan.",
+          "Comandă-Shift-H pornește un huddle, vă adaugă la el sau îl părăsește.",
+          "Slack nu are o tastă pe care să o țineți apăsată ca să vorbiți."
+        ]
+      },
       "steps_title": "Dezactivați un apel Huddle de oriunde",
       "steps": [
         "Instalați Muffle și permiteți accesul la microfon.",
@@ -431,6 +463,15 @@
         "Funcția push to talk din Discord necesită permisiuni suplimentare pe Mac și nu funcționează în browser. Dacă participați și la apeluri pe Google Meet sau Zoom, ajungeți să aveți o tastă de dezactivare diferită pentru fiecare aplicație.",
         "Muffle vă oferă o singură tastă pentru toate. Apăsați scurt pentru a dezactiva microfonul, țineți apăsat pentru a vorbi sau apăsați pe căștile AirPods."
       ],
+      "native": {
+        "title": "Combinațiile proprii din Discord pentru dezactivarea microfonului pe Mac",
+        "items": [
+          "Comandă-Shift-M vă dezactivează și vă reactivează microfonul. Comandă-Shift-D oprește atât microfonul, cât și sunetul pe care îl auziți.",
+          "Ca să alegeți propriile taste, deschideți Setări utilizator, apoi secțiunea cu asocieri de taste, și adăugați o tastă pentru comutarea microfonului, pentru push to talk sau pentru dezactivarea microfonului cât timp țineți tasta apăsată.",
+          "Înainte ca tastele sale să funcționeze în alte aplicații, Discord cere o permisiune suplimentară în Configurări sistem, la Intimitate și securitate.",
+          "Într-un browser, tastele Discord funcționează doar cât timp fila sa este în prim-plan."
+        ]
+      },
       "steps_title": "Configurați push to talk pentru Discord",
       "steps": [
         "Instalați Muffle și permiteți accesul la microfon.",
@@ -485,6 +526,10 @@
         {
           "q": "Pot pune Webex pe mut folosind AirPods?",
           "a": "Da, apăsați tija în timpul întâlnirii. Combinația de taste funcționează cu orice căști."
+        },
+        {
+          "q": "Care este combinația de taste din Webex pentru dezactivarea microfonului pe Mac?",
+          "a": "Comandă-Shift-M vă dezactivează și vă reactivează microfonul cât timp Webex este în prim-plan. Combinația de taste Muffle funcționează din orice aplicație."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Tot mai multe apeluri și conferințe au loc în browser: Google Meet, Teams pe web, birouri virtuale precum SoWork și Gather, Whereby sau Jitsi. Fiecare are propriul buton și comandă rapidă de dezactivare, care funcționează doar când fila respectivă este în prim-plan.",
         "De asemenea, browserele ignoră apăsarea pe AirPods pentru dezactivare pe Mac. Muffle preia apăsarea sau combinația globală de taste și oprește microfonul pentru toate filele simultan."
       ],
+      "native": {
+        "title": "Ce poate face browserul singur",
+        "items": [
+          "Fiecare site de apeluri are propria tastă pentru dezactivarea microfonului, de exemplu Comandă-D în Google Meet. Ea funcționează doar cât timp fila respectivă este în prim-plan.",
+          "Dezactivarea sunetului unei file oprește doar ceea ce auziți dumneavoastră. Microfonul rămâne pornit.",
+          "macOS afișează un punct portocaliu în bara de meniu cât timp o filă vă folosește microfonul, așa că puteți verifica oricând."
+        ]
+      },
       "steps_title": "Dezactivați orice apel web",
       "steps": [
         "Instalați Muffle și permiteți accesul la microfon.",
@@ -559,6 +612,18 @@
         "macOS are o tastă pentru dictare, dar niciuna pentru dezactivarea microfonului. Fiecare aplicație de apeluri are propria scurtătură, iar aceasta funcționează doar când aplicația este în prim-plan.",
         "Muffle adaugă o combinație de taste care dezactivează chiar microfonul, în toate aplicațiile deodată. Combinația implicită este Control-Opțiune-M și puteți alege orice combinație doriți."
       ],
+      "native": {
+        "title": "Creați propria combinație pentru dezactivarea microfonului cu aplicația Scurtături",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Deschideți aplicația Scurtături. În configurările ei, la Avansat, activați opțiunea care permite rularea scripturilor.",
+          "Creați o scurtătură nouă, adăugați acțiunea care rulează AppleScript și înlocuiți textul ei cu acest script. El comută nivelul de intrare între zero și 75.",
+          "Deschideți detaliile scurtăturii și adăugați o scurtătură de tastatură.",
+          "Este gratuit și funcționează în orice aplicație. Limitele: nimic nu arată că microfonul este dezactivat, nivelul vechi se pierde, iar aplicațiile de apeluri care ajustează nivelul pot anula modificarea."
+        ]
+      },
       "steps_title": "Dezactivare cu o singură combinație de taste",
       "steps": [
         "Instalați Muffle.",
@@ -670,6 +735,16 @@
         "Funcția push to talk vă ține pe mut până când apăsați o tastă. Este cel mai simplu mod de a păstra liniștea în conferințe mari sau spații zgomotoase, însă doar câteva aplicații o au și fiecare folosește o tastă diferită.",
         "Muffle adaugă funcția de apăsare pentru a vorbi în fiecare aplicație de pe Mac. Alegeți „Apăsați pentru a vorbi” în Configurări, țineți apăsată combinația de taste ca să vorbiți și eliberați pentru a dezactiva din nou."
       ],
+      "native": {
+        "title": "Aplicații cu propriul push to talk",
+        "items": [
+          "Zoom: țineți apăsat Spațiu, după ce activați opțiunea în configurările audio din Zoom.",
+          "Google Meet: țineți apăsat Spațiu, după ce activați push to talk în configurările audio din Meet.",
+          "Microsoft Teams: țineți apăsat Opțiune-Spațiu, după ce activați combinația pentru reactivarea microfonului în configurările de confidențialitate din Teams.",
+          "Discord: țineți apăsată o tastă pe care ați setat-o la asocierile de taste.",
+          "Fiecare funcționează doar în propria aplicație, iar cele mai multe doar cât timp aplicația respectivă este în prim-plan."
+        ]
+      },
       "steps_title": "Cum folosiți push to talk",
       "steps": [
         "Instalați Muffle.",
@@ -701,6 +776,15 @@
         "Multe aplicații de apeluri ajustează automat nivelul de intrare printr-o funcție numită control automat al amplificării. Setați un nivel bun în Configurări sistem, intrați într-o întâlnire Google Meet, iar câteva minute mai târziu glisorul s-a mutat și colegii vă spun că vă auziți prea încet sau distorsionat.",
         "Muffle poate bloca nivelul microfonului. Când o aplicație îl modifică, Muffle îl readuce instantaneu la loc."
       ],
+      "native": {
+        "title": "Dezactivați funcția în fiecare aplicație",
+        "items": [
+          "Zoom: deschideți Setări, apoi Audio, și dezactivați ajustarea automată a volumului microfonului.",
+          "Microsoft Teams: deschideți Setări, apoi Dispozitive, și dezactivați ajustarea automată a sensibilității microfonului.",
+          "Discord: deschideți Setări utilizator, apoi Voce și video, și dezactivați controlul automat al amplificării.",
+          "Google Meet nu are un comutator pentru asta. Acolo, soluția simplă este blocarea nivelului."
+        ]
+      },
       "steps_title": "Blocați nivelul microfonului",
       "steps": [
         "Instalați Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Pe tastatura unui Mac nu există o tastă dedicată pentru mut. În funcție de aplicație și de situație, aveți la dispoziție câteva opțiuni, dar numai unele funcționează peste tot."
       ],
+      "native": {
+        "title": "Dezactivarea microfonului doar cu macOS",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Deschideți Configurări sistem, apoi Sunet, apoi Intrare. Alegeți microfonul și trageți glisorul pentru volumul de intrare complet spre stânga.",
+          "Sau lipiți această linie în Terminal. Ea setează nivelul de intrare la zero.",
+          "Ca să fiți auzit din nou, trageți glisorul înapoi sau rulați aceeași linie cu 75 în loc de 0.",
+          "Astfel se schimbă un nivel, iar acesta nu este un comutator adevărat. Nimic de pe ecran nu arată că microfonul este dezactivat, unele microfoane captează sunet chiar și la zero, iar aplicațiile de apeluri care vă ajustează nivelul îl pot mări din nou."
+        ]
+      },
       "steps_title": "Opțiunile disponibile",
       "steps": [
         "Butonul sau scurtătura proprie a aplicației de apel. Funcționează doar în acea aplicație și numai când este în prim-plan.",

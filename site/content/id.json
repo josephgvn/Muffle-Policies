@@ -295,6 +295,14 @@
         "Di iPhone, menekan batang AirPods membisukan panggilan. Di Mac, Google Meet berjalan di Chrome, dan Chrome tidak meneruskan tekanan itu ke halaman web. Anda menekan batang, mendengar nada kesalahan, dan Meet tetap mengirimkan suara Anda.",
         "Muffle memperbaiki masalah ini untuk setiap panggilan rapat Meet. Muffle menerima tekanan AirPods secara langsung dan membisukan mikrofon Mac Anda, sehingga Meet hanya menerima keheningan meskipun tab berada di latar belakang."
       ],
+      "native": {
+        "title": "Cara bawaan Meet untuk membisukan",
+        "items": [
+          "Tekan Command-D untuk mematikan atau menyalakan mikrofon. Pintasan ini hanya berfungsi saat tab Meet berada di depan.",
+          "Tahan Spasi untuk berbicara saat dibisukan. Aktifkan dulu: di Meet, buka Pengaturan, lalu Audio, lalu aktifkan push to talk.",
+          "Tekanan AirPods tidak termasuk di antaranya. Meet berjalan di browser, jadi tidak pernah menerima tekanan itu."
+        ]
+      },
       "steps_title": "Bisukan Google Meet dengan AirPods Anda",
       "steps": [
         "Instal Muffle dan izinkan akses mikrofon saat diminta.",
@@ -323,9 +331,17 @@
       "description": "Bisukan mikrofon Zoom di Mac dengan AirPods atau pintasan global, bahkan saat jendela Zoom tidak aktif. Berfungsi di app Zoom dan di browser.",
       "h1": "Cara membisukan Zoom dengan AirPods atau pintasan di Mac",
       "intro": [
-        "Pintasan bawaan Zoom, Command-Shift-A, hanya berfungsi saat app Zoom berada di depan. Saat Anda membuat catatan atau membagikan jendela lain, mencari tombol bisukan menghabiskan waktu beberapa detik yang canggung.",
+        "Pintasan bawaan Zoom, Command-Shift-A, hanya berfungsi saat app Zoom berada di depan, kecuali Anda mengubah satu pengaturan. Saat Anda membuat catatan atau membagikan jendela lain, mencari tombol bisukan menghabiskan waktu beberapa detik yang canggung.",
         "Muffle memberi Anda satu kontrol bisukan untuk Zoom dan semua app lainnya: AirPods Anda, pintasan global, atau bilah menu. Muffle membisukan mikrofon itu sendiri, sehingga berfungsi di app Zoom dan panggilan video call Zoom di browser."
       ],
+      "native": {
+        "title": "Cara bawaan Zoom untuk membisukan di Mac",
+        "items": [
+          "Command-Shift-A membisukan dan membunyikan Anda saat Zoom berada di depan.",
+          "Zoom juga bisa membuat pintasan itu berfungsi dari app lain. Buka pengaturan Zoom, lalu Pintasan Keyboard, dan centang kotak di samping pintasan bisukan. Pintasan itu tetap hanya membisukan Zoom.",
+          "Tahan Spasi untuk berbicara saat dibisukan. Pilihannya ada di pengaturan Zoom, di bagian Audio."
+        ]
+      },
       "steps_title": "Bisukan Zoom dari mana saja",
       "steps": [
         "Instal Muffle dan izinkan akses mikrofon.",
@@ -361,6 +377,14 @@
         "Pintasan Teams, Command-Shift-M, hanya berfungsi saat jendela Teams sedang aktif. Di tengah rapat konferensi Anda biasanya membuka hal lain: dokumen, browser, atau layar yang dibagikan.",
         "Muffle membisukan mikrofon Anda dari mana saja, baik di app Teams maupun Teams di web. Cukup tekan AirPods Anda, tekan satu pintasan, atau klik bilah menu."
       ],
+      "native": {
+        "title": "Cara bawaan Teams untuk membisukan di Mac",
+        "items": [
+          "Command-Shift-M membisukan dan membunyikan Anda saat jendela Teams aktif.",
+          "Tahan Option-Spasi untuk berbicara saat dibisukan. Aktifkan dulu: di Teams, buka Pengaturan, lalu Privasi, lalu aktifkan pintasan keyboard untuk membunyikan.",
+          "Kedua pintasan itu sama di Teams di web, selama tabnya berada di depan."
+        ]
+      },
       "steps_title": "Bisukan Teams dari mana saja",
       "steps": [
         "Instal Muffle dan izinkan akses mikrofon.",
@@ -396,6 +420,14 @@
         "Kontrol huddle Slack berada di jendela kecil yang mudah tertutup oleh jendela kerja lain, dan pintasan bisukannya hanya berfungsi saat Slack berada di paling depan.",
         "Muffle membisukan mikrofon Anda untuk Slack dan app lainnya dengan satu pintasan atau menekan headphone AirPods, di mana pun jendela Anda berada di Mac."
       ],
+      "native": {
+        "title": "Pintasan bawaan Slack untuk huddle",
+        "items": [
+          "Command-Shift-Spasi membisukan dan membunyikan Anda di huddle saat Slack berada di depan.",
+          "Command-Shift-H memulai, bergabung ke, atau meninggalkan huddle.",
+          "Slack tidak punya tombol yang ditahan untuk berbicara."
+        ]
+      },
       "steps_title": "Bisukan huddle dari mana saja",
       "steps": [
         "Instal Muffle dan izinkan akses mikrofon.",
@@ -431,6 +463,15 @@
         "Push to talk di Discord memerlukan izin tambahan di Mac dan tidak berfungsi untuk Discord di browser. Jika Anda juga bergabung ke panggilan Meet atau Zoom, Anda akhirnya memakai tombol bisukan yang berbeda untuk setiap app.",
         "Muffle memberi Anda satu tombol untuk semuanya. Ketuk untuk membisukan, tahan untuk berbicara, atau tekan AirPods Anda."
       ],
+      "native": {
+        "title": "Pintasan bisukan bawaan Discord di Mac",
+        "items": [
+          "Command-Shift-M membisukan dan membunyikan Anda. Command-Shift-D mematikan mik Anda sekaligus suara yang Anda dengar.",
+          "Untuk memilih tombol sendiri, buka Pengaturan Pengguna, lalu bagian pintasan tombol (Keybinds), dan tambahkan tombol untuk bisukan, push to talk, atau bisukan selama ditahan.",
+          "Sebelum tombolnya berfungsi di app lain, Discord meminta izin tambahan di Pengaturan Sistem, di bagian Privasi & Keamanan.",
+          "Di browser, tombol Discord hanya berfungsi saat tabnya berada di depan."
+        ]
+      },
       "steps_title": "Atur push to talk untuk Discord",
       "steps": [
         "Instal Muffle dan izinkan akses mikrofon.",
@@ -485,6 +526,10 @@
         {
           "q": "Bisakah saya membisukan Webex dengan AirPods?",
           "a": "Bisa, tekan batangnya selama rapat. Pintasan keyboard berfungsi dengan headphone apa pun."
+        },
+        {
+          "q": "Apa pintasan bisukan Webex di Mac?",
+          "a": "Command-Shift-M membisukan dan membunyikan Anda saat Webex berada di depan. Pintasan Muffle berfungsi dari app mana pun."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Makin banyak panggilan berjalan di browser: Google Meet, Teams di web, kantor virtual seperti SoWork dan Gather, Whereby, Jitsi. Masing-masing memiliki tombol dan pintasan bisukan sendiri, dan itu hanya berfungsi saat tab tersebut berada di depan.",
         "Browser juga mengabaikan tekanan bisukan AirPods di Mac. Muffle menerima tekanan tersebut, atau satu pintasan global, lalu membisukan mikrofon untuk setiap tab sekaligus."
       ],
+      "native": {
+        "title": "Yang bisa dilakukan browser sendiri",
+        "items": [
+          "Setiap situs panggilan punya tombol bisukan sendiri, misalnya Command-D di Google Meet. Tombol itu hanya berfungsi saat tab tersebut berada di depan.",
+          "Membisukan tab hanya mematikan apa yang Anda dengar. Mikrofon Anda tetap menyala.",
+          "macOS menampilkan titik oranye di bar menu selama sebuah tab memakai mikrofon Anda, jadi Anda selalu bisa memeriksanya."
+        ]
+      },
       "steps_title": "Bisukan panggilan web apa pun",
       "steps": [
         "Instal Muffle dan izinkan akses mikrofon.",
@@ -559,6 +612,18 @@
         "macOS memiliki tombol untuk dikte, tetapi tidak ada tombol untuk membisukan mik Anda. Setiap app panggilan memiliki pintasannya sendiri, dan itu hanya berfungsi saat app tersebut sedang aktif di depan.",
         "Muffle menambahkan satu pintasan yang membisukan mikrofon itu sendiri, di semua app sekaligus. Default-nya adalah Control-Option-M, dan Anda bisa memilih kombinasi apa pun."
       ],
+      "native": {
+        "title": "Buat pintasan bisukan sendiri dengan app Pintasan",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Buka app Pintasan. Di pengaturannya, di bagian Lanjutan, aktifkan pilihan yang mengizinkan skrip dijalankan.",
+          "Buat pintasan baru, tambahkan tindakan yang menjalankan AppleScript, dan ganti teksnya dengan skrip ini. Skrip ini mengganti tingkat input antara nol dan 75.",
+          "Buka detail pintasan dan tambahkan pintasan keyboard.",
+          "Cara ini gratis dan berfungsi di semua app. Batasannya: tidak ada yang menunjukkan Anda dibisukan, tingkat lama Anda hilang, dan app panggilan yang menyesuaikan tingkat bisa membatalkannya."
+        ]
+      },
       "steps_title": "Bisukan dengan satu pintasan",
       "steps": [
         "Pasang Muffle.",
@@ -670,6 +735,16 @@
         "Push to talk membuat Anda tetap dibisukan sampai Anda menahan tombol. Ini cara termudah untuk tetap hening dalam rapat besar atau ruangan bising, tetapi hanya sedikit app yang memilikinya, dan masing-masing menggunakan tombol berbeda.",
         "Muffle menambahkan push to talk ke setiap app di Mac Anda. Pilih Tekan untuk berbicara di Pengaturan, tahan pintasan untuk bicara, dan lepaskan untuk membisukan lagi."
       ],
+      "native": {
+        "title": "App dengan push to talk bawaan",
+        "items": [
+          "Zoom: tahan Spasi, setelah pilihannya diaktifkan di pengaturan audio Zoom.",
+          "Google Meet: tahan Spasi, setelah push to talk diaktifkan di pengaturan audio Meet.",
+          "Microsoft Teams: tahan Option-Spasi, setelah pintasan untuk membunyikan diaktifkan di pengaturan privasi Teams.",
+          "Discord: tahan tombol yang Anda atur di bagian pintasan tombol.",
+          "Masing-masing hanya berfungsi di app-nya sendiri, dan sebagian besar hanya saat app itu berada di depan."
+        ]
+      },
       "steps_title": "Gunakan push to talk",
       "steps": [
         "Pasang Muffle.",
@@ -701,6 +776,15 @@
         "Banyak app panggilan menyesuaikan level input secara otomatis melalui fitur automatic gain control. Anda sudah mengatur tingkat yang pas di Pengaturan Sistem, bergabung ke panggilan Google Meet, dan beberapa menit kemudian penggeser bergeser sendiri hingga suara Anda terdengar kecil atau pecah.",
         "Muffle dapat mengunci tingkat mikrofon Anda. Saat ada app yang mengubahnya, Muffle langsung mengembalikannya seperti semula."
       ],
+      "native": {
+        "title": "Matikan di setiap app",
+        "items": [
+          "Zoom: buka Pengaturan, lalu Audio, dan matikan penyesuaian otomatis volume mikrofon.",
+          "Microsoft Teams: buka Pengaturan, lalu Perangkat, dan matikan penyesuaian otomatis sensitivitas mik.",
+          "Discord: buka Pengaturan Pengguna, lalu Suara & Video, dan matikan automatic gain control.",
+          "Google Meet tidak punya sakelar untuk ini. Di sana, mengunci tingkat adalah solusi yang sederhana."
+        ]
+      },
       "steps_title": "Kunci tingkat mik Anda",
       "steps": [
         "Pasang Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Tidak ada tombol khusus untuk membisukan mikrofon di Mac. Tergantung app dan situasinya, Anda memiliki beberapa pilihan, dan hanya sebagian yang berfungsi di mana saja."
       ],
+      "native": {
+        "title": "Membisukan dengan macOS saja",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Buka Pengaturan Sistem, lalu Bunyi, lalu Input. Pilih mikrofon Anda dan geser volume input sampai habis ke kiri.",
+          "Atau tempel baris ini ke Terminal. Baris ini mengatur tingkat input ke nol.",
+          "Agar terdengar lagi, geser kembali penggesernya, atau jalankan baris yang sama dengan 75 sebagai pengganti 0.",
+          "Cara ini mengubah tingkat dan bukan sakelar sungguhan. Tidak ada apa pun di layar yang menunjukkan Anda dibisukan, beberapa mikrofon masih menangkap suara di angka nol, dan app panggilan yang menyesuaikan tingkat Anda bisa menaikkannya lagi."
+        ]
+      },
       "steps_title": "Pilihan Anda",
       "steps": [
         "Tombol atau pintasan bawaan app panggilan. Ini hanya berfungsi di app tersebut, dan hanya saat app tersebut berada di depan.",

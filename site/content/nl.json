@@ -295,6 +295,14 @@
         "Op een iPhone dempt een druk op het steeltje van je AirPods het gesprek. Op een Mac draait Google Meet in Chrome, en Chrome geeft die druk niet door aan webpagina's. Je drukt, hoort een fouttoon en Meet blijft je stem uitzenden.",
         "Muffle lost dit op voor elk Meet-gesprek. Het vangt de druk op je AirPods zelf op en dempt de microfoon van je Mac, zodat Meet stilte hoort, zelfs wanneer het tabblad op de achtergrond staat."
       ],
+      "native": {
+        "title": "De eigen manieren van Meet om te dempen",
+        "items": [
+          "Druk op Command-D om je microfoon uit of aan te zetten. Dat werkt alleen zolang het Meet-tabblad op de voorgrond staat.",
+          "Houd de Spatiebalk ingedrukt om te praten terwijl je gedempt bent. Zet het eerst aan: open in Meet de Instellingen, dan Audio, en schakel push to talk in.",
+          "De AirPods-druk hoort daar niet bij. Meet draait in de browser en krijgt de druk dus nooit binnen."
+        ]
+      },
       "steps_title": "Google Meet dempen met je AirPods",
       "steps": [
         "Installeer Muffle en geef microfoontoegang wanneer daarom wordt gevraagd.",
@@ -323,9 +331,17 @@
       "description": "Demp Zoom op je Mac met je AirPods of één globale sneltoets, ook als Zoom op de achtergrond staat. Werkt in de Zoom-app en in de browser.",
       "h1": "Zoom dempen met AirPods of een sneltoets op een Mac",
       "intro": [
-        "Zooms eigen sneltoets, Command-Shift-A, werkt alleen wanneer Zoom het actieve venster is. Als je aantekeningen maakt of een ander venster deelt, kost het zoeken naar de dempknop een paar onhandige seconden.",
+        "Zooms eigen sneltoets, Command-Shift-A, werkt alleen wanneer Zoom het actieve venster is, tenzij je een instelling wijzigt. Als je aantekeningen maakt of een ander venster deelt, kost het zoeken naar de dempknop een paar onhandige seconden.",
         "Muffle geeft je één dempbediening voor Zoom en elke andere app: je AirPods, een globale sneltoets of de menubalk. Het dempt de microfoon zelf, dus het werkt in de Zoom-app en bij Zoom-gesprekken in de browser."
       ],
+      "native": {
+        "title": "De eigen manieren van Zoom om te dempen op een Mac",
+        "items": [
+          "Command-Shift-A dempt je en zet je geluid weer aan zolang Zoom op de voorgrond staat.",
+          "Zoom kan die sneltoets ook vanuit andere apps laten werken. Open de instellingen van Zoom, dan Sneltoetsen, en vink het vakje naast de sneltoets voor dempen aan. Hij dempt nog steeds alleen Zoom.",
+          "Houd de Spatiebalk ingedrukt om te praten terwijl je gedempt bent. De optie staat in de instellingen van Zoom, onder Audio."
+        ]
+      },
       "steps_title": "Zoom overal dempen",
       "steps": [
         "Installeer Muffle en geef microfoontoegang.",
@@ -361,6 +377,14 @@
         "De Teams-sneltoets, Command-Shift-M, werkt alleen wanneer het Teams-venster actief is. Tijdens een vergadering ben je meestal ergens anders bezig: in een document, een browser of op een gedeeld scherm.",
         "Muffle dempt je microfoon vanuit elke app, zowel in de Teams-app als in Teams op het web. Druk op je AirPods, gebruik één sneltoets of klik in de menubalk."
       ],
+      "native": {
+        "title": "De eigen manieren van Teams om te dempen op een Mac",
+        "items": [
+          "Command-Shift-M dempt je en zet je geluid weer aan zolang het Teams-venster actief is.",
+          "Houd Option-Spatiebalk ingedrukt om te praten terwijl je gedempt bent. Zet het eerst aan: open in Teams de Instellingen, dan Privacy, en schakel de sneltoets voor dempen opheffen in.",
+          "Beide sneltoetsen zijn hetzelfde in Teams op het web, zolang het tabblad op de voorgrond staat."
+        ]
+      },
       "steps_title": "Teams overal dempen",
       "steps": [
         "Installeer Muffle en geef microfoontoegang.",
@@ -396,6 +420,14 @@
         "De knoppen van een Slack Huddle zitten in een klein venster dat snel achter je werk verdwijnt, en de dempsneltoets van Slack werkt alleen wanneer Slack op de voorgrond staat.",
         "Muffle dempt je microfoon voor Slack en elke andere app met één sneltoets of een druk op je AirPods, waar je ook bent op je Mac."
       ],
+      "native": {
+        "title": "De eigen sneltoetsen van Slack voor huddles",
+        "items": [
+          "Command-Shift-Spatiebalk dempt je in een huddle en zet je geluid weer aan zolang Slack op de voorgrond staat.",
+          "Command-Shift-H start een huddle, neemt eraan deel of verlaat hem.",
+          "Slack heeft geen toets die je ingedrukt houdt om te praten."
+        ]
+      },
       "steps_title": "Een huddle overal dempen",
       "steps": [
         "Installeer Muffle en geef microfoontoegang.",
@@ -431,6 +463,15 @@
         "Push-to-talk in Discord vereist extra bevoegdheden op een Mac en werkt niet voor Discord in de browser. Als je ook deelneemt aan Meet- of Zoom-gesprekken, heb je voor elke app weer een andere sneltoets nodig.",
         "Muffle geeft je één toets voor al je apps. Tik erop om te dempen, houd ingedrukt om te praten, of druk op je AirPods."
       ],
+      "native": {
+        "title": "De eigen sneltoetsen van Discord om te dempen op een Mac",
+        "items": [
+          "Command-Shift-M dempt je en zet je geluid weer aan. Command-Shift-D zet zowel je microfoon als het geluid dat je hoort uit.",
+          "Wil je eigen toetsen kiezen, open dan de Gebruikersinstellingen, vervolgens het onderdeel met toetskoppelingen, en voeg een toets toe voor dempen aan en uit, voor push to talk of voor dempen zolang je de toets ingedrukt houdt.",
+          "Voordat de toetsen in andere apps werken, vraagt Discord om een extra toestemming in Systeeminstellingen, onder Privacy en beveiliging.",
+          "In een browser werken de toetsen van Discord alleen zolang het tabblad op de voorgrond staat."
+        ]
+      },
       "steps_title": "Push-to-talk instellen voor Discord",
       "steps": [
         "Installeer Muffle en kies Toegang toestaan voor de microfoon.",
@@ -485,6 +526,10 @@
         {
           "q": "Kan ik Webex dempen met AirPods?",
           "a": "Ja, druk tijdens de vergadering op het steeltje. De sneltoets op het toetsenbord werkt met elke koptelefoon."
+        },
+        {
+          "q": "Wat is de sneltoets van Webex om te dempen op een Mac?",
+          "a": "Command-Shift-M dempt je en zet je geluid weer aan zolang Webex op de voorgrond staat. De sneltoets van Muffle werkt vanuit elke app."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Steeds meer gesprekken vinden plaats in de browser: Google Meet, Teams op het web, virtuele kantoren zoals SoWork en Gather, Whereby of Jitsi. Elk platform heeft zijn eigen knoppen en sneltoetsen, die alleen werken als dat tabblad actief is.",
         "Browsers negeren bovendien de AirPods-druk op een Mac. Muffle herkent deze druk, of één universele sneltoets, en dempt de microfoon meteen voor alle tabbladen tegelijk."
       ],
+      "native": {
+        "title": "Wat de browser zelf kan",
+        "items": [
+          "Elke belsite heeft zijn eigen toets om te dempen, zoals Command-D in Google Meet. Die werkt alleen zolang dat tabblad op de voorgrond staat.",
+          "Een tabblad dempen zet alleen uit wat jij hoort. Je microfoon blijft aan.",
+          "macOS toont een oranje stip in de menubalk zolang een tabblad je microfoon gebruikt, zodat je het altijd kunt controleren."
+        ]
+      },
       "steps_title": "Elk webgesprek dempen",
       "steps": [
         "Installeer Muffle en kies Toegang toestaan voor de microfoon.",
@@ -559,6 +612,18 @@
         "macOS heeft een toets voor dicteren, maar geen om je mic te dempen. Elke bel-app heeft een eigen sneltoets, en die werkt alleen zolang die app actief is.",
         "Muffle voegt één sneltoets toe die de microfoon zelf dempt, in elke app tegelijk. De standaard is Control-Option-M, en je kunt elke combinatie kiezen."
       ],
+      "native": {
+        "title": "Maak je eigen sneltoets om te dempen met de app Opdrachten",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Open de app Opdrachten. Schakel in de instellingen van de app, onder Geavanceerd, de optie in die het uitvoeren van scripts toestaat.",
+          "Maak een nieuwe opdracht, voeg de taak toe die AppleScript uitvoert en vervang de tekst door dit script. Het wisselt het invoerniveau tussen nul en 75.",
+          "Open de details van de opdracht en voeg een toetscombinatie toe.",
+          "Het is gratis en werkt in elke app. De beperkingen: niets laat zien dat je gedempt bent, je oude niveau gaat verloren, en bel-apps die het niveau aanpassen kunnen het terugdraaien."
+        ]
+      },
       "steps_title": "Dempen met één sneltoets",
       "steps": [
         "Installeer Muffle.",
@@ -670,6 +735,16 @@
         "Push-to-talk houdt je gedempt totdat je een toets ingedrukt houdt. Het is de eenvoudigste manier om stil te blijven in grote vergaderingen of drukke ruimtes, maar slechts enkele apps bieden het en elk gebruikt een andere toets.",
         "Muffle voegt push to talk toe aan elke app op je Mac. Kies 'Push to talk' in de instellingen, houd de sneltoets ingedrukt om te praten en laat los om weer te dempen."
       ],
+      "native": {
+        "title": "Apps met hun eigen push to talk",
+        "items": [
+          "Zoom: houd de Spatiebalk ingedrukt, zodra de optie aanstaat in de audio-instellingen van Zoom.",
+          "Google Meet: houd de Spatiebalk ingedrukt, zodra push to talk aanstaat in de audio-instellingen van Meet.",
+          "Microsoft Teams: houd Option-Spatiebalk ingedrukt, zodra de sneltoets voor dempen opheffen aanstaat in de privacy-instellingen van Teams.",
+          "Discord: houd een toets ingedrukt die je bij de toetskoppelingen hebt ingesteld.",
+          "Elk ervan werkt alleen in de eigen app, en de meeste alleen zolang die app op de voorgrond staat."
+        ]
+      },
       "steps_title": "Push-to-talk gebruiken",
       "steps": [
         "Installeer Muffle.",
@@ -701,6 +776,15 @@
         "Veel bel-apps passen je invoerniveau automatisch aan met automatische volumeregeling. Je stelt een goed niveau in via Systeeminstellingen, start een gesprek in Google Meet, en enkele minuten later is de schuifknop verplaatst en klink je zacht of vervormd.",
         "Muffle kan je microfoonniveau vergrendelen. Zodra een app dit aanpast, zet Muffle het direct weer terug."
       ],
+      "native": {
+        "title": "Zet het uit in elke app",
+        "items": [
+          "Zoom: open Instellingen, dan Audio, en schakel het automatisch aanpassen van het microfoonvolume uit.",
+          "Microsoft Teams: open Instellingen, dan Apparaten, en schakel het automatisch aanpassen van de microfoongevoeligheid uit.",
+          "Discord: open de Gebruikersinstellingen, dan Spraak en video, en schakel de automatische volumeregeling uit.",
+          "Google Meet heeft hier geen schakelaar voor. Daar is het niveau vergrendelen de eenvoudige oplossing."
+        ]
+      },
       "steps_title": "Vergrendel je microfoonniveau",
       "steps": [
         "Installeer Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Er is geen demptoets voor de microfoon op een Mac. Afhankelijk van de app en het moment heb je een paar opties, en slechts enkele werken overal."
       ],
+      "native": {
+        "title": "Dempen met alleen macOS",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Open Systeeminstellingen, dan Geluid, dan Invoer. Kies je microfoon en sleep de schuifknop voor het invoervolume helemaal naar links.",
+          "Of plak deze regel in Terminal. Die zet het invoerniveau op nul.",
+          "Om weer gehoord te worden sleep je de schuifknop terug, of voer je dezelfde regel uit met 75 in plaats van 0.",
+          "Dit verandert een niveau en is geen echte schakelaar. Niets op het scherm laat zien dat je gedempt bent, sommige microfoons vangen bij nul nog steeds geluid op, en bel-apps die je niveau aanpassen kunnen het weer verhogen."
+        ]
+      },
       "steps_title": "Je opties",
       "steps": [
         "De eigen knop of sneltoets van de bel-app. Deze werkt alleen in die app en alleen wanneer die actief is.",

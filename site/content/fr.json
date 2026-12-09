@@ -295,6 +295,14 @@
         "Sur un iPhone, un appui sur la tige des AirPods coupe le son d'un appel. Sur un Mac, Google Meet fonctionne dans Chrome, et Chrome ne transmet pas cet appui aux pages web. Vous appuyez, vous entendez un signal sonore d'erreur, et Meet continue d'émettre votre voix.",
         "Muffle résout ce problème pour chaque réunion Meet. L'application intercepte elle-même l'appui AirPods et coupe le micro de votre Mac, garantissant le silence dans Meet même lorsque l'onglet est en arrière-plan."
       ],
+      "native": {
+        "title": "Les moyens de Meet pour couper le micro",
+        "items": [
+          "Appuyez sur Commande-D pour couper ou réactiver votre micro. Cela ne fonctionne que si l'onglet Meet est au premier plan.",
+          "Maintenez Espace pour parler en sourdine. Activez d'abord l'option : dans Meet, ouvrez Paramètres, puis Audio, puis activez le push to talk.",
+          "L'appui AirPods n'en fait pas partie. Meet s'exécute dans le navigateur et ne reçoit donc jamais cet appui."
+        ]
+      },
       "steps_title": "Couper le micro dans Google Meet avec vos AirPods",
       "steps": [
         "Installez Muffle et autorisez l'accès au micro lorsque le système vous le demande.",
@@ -323,9 +331,17 @@
       "description": "Mettez Zoom en sourdine sur Mac avec vos AirPods ou un raccourci global, même en arrière-plan. Fonctionne dans l'app Zoom et sur le navigateur web.",
       "h1": "Comment couper le micro Zoom avec des AirPods ou un raccourci sur Mac",
       "intro": [
-        "Le raccourci clavier de Zoom, Commande-Maj-A, ne fonctionne que lorsque Zoom est au premier plan. Si vous prenez des notes ou partagez une autre fenêtre, retrouver le bouton pour couper le son fait perdre de précieuses secondes.",
+        "Le raccourci clavier de Zoom, Commande-Maj-A, ne fonctionne que lorsque Zoom est au premier plan, sauf si vous modifiez un réglage. Si vous prenez des notes ou partagez une autre fenêtre, retrouver le bouton pour couper le son vous fait perdre quelques secondes gênantes.",
         "Muffle vous offre une commande unique pour couper le son dans Zoom et toutes vos autres apps : vos AirPods, un raccourci global ou la barre des menus. Il coupe le micro au niveau matériel, aussi bien dans l'application Zoom que dans les réunions Zoom sur le web."
       ],
+      "native": {
+        "title": "Les moyens de Zoom pour couper le micro sur Mac",
+        "items": [
+          "Commande-Maj-A coupe et réactive votre micro tant que Zoom est au premier plan.",
+          "Zoom peut aussi rendre ce raccourci utilisable depuis d'autres apps. Ouvrez les réglages de Zoom, puis Raccourcis clavier, et cochez la case à côté du raccourci pour couper le micro. Il ne coupe toujours que Zoom.",
+          "Maintenez Espace pour parler en sourdine. L'option se trouve dans les réglages de Zoom, sous Audio."
+        ]
+      },
       "steps_title": "Couper le micro dans Zoom depuis n'importe où",
       "steps": [
         "Installez Muffle et autorisez l'accès au micro.",
@@ -361,6 +377,14 @@
         "Le raccourci de Teams, Commande-Maj-M, fonctionne uniquement lorsque la fenêtre de Teams est active. Durant un appel vidéo, vous consultez souvent autre chose : un document, un navigateur ou un écran partagé.",
         "Muffle coupe votre micro depuis n'importe où, dans l'application Teams comme sur Teams en ligne. Appuyez sur vos AirPods, utilisez un raccourci clavier ou cliquez dans la barre des menus."
       ],
+      "native": {
+        "title": "Les moyens de Teams pour couper le micro sur Mac",
+        "items": [
+          "Commande-Maj-M coupe et réactive votre micro tant que la fenêtre de Teams est active.",
+          "Maintenez Option-Espace pour parler en sourdine. Activez d'abord l'option : dans Teams, ouvrez Paramètres, puis Confidentialité, puis activez le raccourci clavier pour réactiver le micro.",
+          "Les deux raccourcis sont les mêmes dans Teams sur le web, tant que son onglet est au premier plan."
+        ]
+      },
       "steps_title": "Couper le micro dans Teams depuis n'importe où",
       "steps": [
         "Installez Muffle et autorisez l'accès au micro.",
@@ -396,6 +420,14 @@
         "Les commandes de huddle dans Slack se trouvent dans une petite fenêtre flottante facile à égarer derrière votre travail, et son raccourci ne répond que lorsque Slack est au premier plan.",
         "Muffle coupe votre micro pour Slack et tous vos autres logiciels avec un seul raccourci ou un appui AirPods, où que vous soyez sur votre Mac."
       ],
+      "native": {
+        "title": "Les raccourcis de Slack pour les huddles",
+        "items": [
+          "Commande-Maj-Espace coupe et réactive votre micro dans un huddle tant que Slack est au premier plan.",
+          "Commande-Maj-H démarre un huddle, le rejoint ou le quitte.",
+          "Slack n'a pas de touche à maintenir pour parler."
+        ]
+      },
       "steps_title": "Couper le micro d'un huddle depuis n'importe où",
       "steps": [
         "Installez Muffle et autorisez l'accès au micro.",
@@ -431,6 +463,15 @@
         "Le push to talk de Discord demande des autorisations supplémentaires sur Mac et ne fonctionne pas pour Discord dans le navigateur. Si vous participez aussi à des réunions sur Meet ou Zoom, vous devez mémoriser une touche différente pour chaque app.",
         "Muffle vous offre un raccourci unique pour toutes vos conversations. Appuyez pour couper le micro, maintenez pour parler, ou appuyez sur vos AirPods."
       ],
+      "native": {
+        "title": "Les raccourcis de Discord pour couper le micro sur Mac",
+        "items": [
+          "Commande-Maj-M coupe et réactive votre micro. Commande-Maj-D vous rend sourd, ce qui coupe à la fois votre micro et votre son.",
+          "Pour choisir vos propres touches, ouvrez Paramètres utilisateur, puis Raccourcis clavier, et ajoutez un raccourci pour couper le micro, pour le push to talk ou pour le push to mute.",
+          "Avant que ses touches fonctionnent dans d'autres apps, Discord demande une autorisation supplémentaire dans Réglages Système, sous Confidentialité et sécurité.",
+          "Dans un navigateur, les touches de Discord ne fonctionnent que si son onglet est au premier plan."
+        ]
+      },
       "steps_title": "Configurer le push to talk pour Discord",
       "steps": [
         "Installez Muffle et choisissez Autoriser l'accès au micro.",
@@ -485,6 +526,10 @@
         {
           "q": "Puis-je couper Webex avec mes AirPods ?",
           "a": "Oui, appuyez sur la tige pendant la réunion. Le raccourci clavier fonctionne également avec n'importe quel casque."
+        },
+        {
+          "q": "Quel est le raccourci de Webex pour couper le micro sur Mac ?",
+          "a": "Commande-Maj-M coupe et réactive votre micro tant que Webex est au premier plan. Le raccourci de Muffle fonctionne depuis n'importe quelle app."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "De plus en plus d'appels vidéo se déroulent dans un navigateur : Google Meet, Teams sur le web, bureaux virtuels comme SoWork ou Gather, Whereby, Jitsi. Chacun dispose de ses propres commandes, actives seulement si l'onglet reste affiché.",
         "De plus, les navigateurs ignorent l'appui sur la tige des AirPods sur Mac. Muffle intercepte ce geste ou utilise un raccourci global pour couper le micro sur tous vos onglets à la fois."
       ],
+      "native": {
+        "title": "Ce que le navigateur sait faire seul",
+        "items": [
+          "Chaque site d'appel a sa propre touche pour couper le micro, comme Commande-D dans Google Meet. Elle ne fonctionne que si cet onglet est au premier plan.",
+          "Couper le son d'un onglet ne coupe que ce que vous entendez. Votre micro reste allumé.",
+          "macOS affiche un point orange dans la barre des menus tant qu'un onglet utilise votre micro, ce qui vous permet de vérifier à tout moment."
+        ]
+      },
       "steps_title": "Gérer la sourdine de n'importe quel appel web",
       "steps": [
         "Installez Muffle et choisissez Autoriser l'accès au micro.",
@@ -559,6 +612,18 @@
         "macOS propose une touche pour la dictée mais aucune pour couper votre micro. Chaque app d'appel a son propre raccourci, et chacun ne fonctionne que si l'app est au premier plan.",
         "Muffle ajoute un raccourci unique qui coupe directement le micro, dans toutes les apps à la fois. Le raccourci par défaut est Contrôle-Option-M, et vous pouvez choisir la combinaison de votre choix."
       ],
+      "native": {
+        "title": "Créez votre propre raccourci pour couper le micro avec l'app Raccourcis",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Ouvrez l'app Raccourcis. Dans ses réglages, sous Avancé, activez l'option qui autorise l'exécution de scripts.",
+          "Créez un raccourci, ajoutez l'action qui exécute un script AppleScript et remplacez son texte par ce script. Il fait basculer le niveau d'entrée entre zéro et 75.",
+          "Ouvrez les détails du raccourci et ajoutez-y un raccourci clavier.",
+          "C'est gratuit et cela fonctionne dans toutes les apps. Les limites : rien n'indique que votre micro est coupé, votre ancien niveau est perdu, et les apps d'appel qui ajustent le niveau peuvent l'annuler."
+        ]
+      },
       "steps_title": "Couper le micro avec un seul raccourci",
       "steps": [
         "Installez Muffle.",
@@ -670,6 +735,16 @@
         "Le push-to-talk vous laisse en sourdine jusqu'à ce que vous mainteniez une touche. C'est le moyen le plus simple de garder le silence lors de grandes réunions ou dans des pièces bruyantes, pourtant peu d'apps le proposent, et chacune utilise une touche différente.",
         "Muffle ajoute la fonction maintenir pour parler à toutes les apps sur votre Mac. Choisissez Maintenir pour parler dans les Réglages, maintenez le raccourci pour parler, et relâchez pour couper à nouveau le son."
       ],
+      "native": {
+        "title": "Les apps qui ont leur propre push to talk",
+        "items": [
+          "Zoom : maintenez Espace, une fois l'option activée dans les réglages audio de Zoom.",
+          "Google Meet : maintenez Espace, une fois le push to talk activé dans les réglages audio de Meet.",
+          "Microsoft Teams : maintenez Option-Espace, une fois le raccourci pour réactiver le micro activé dans les réglages de confidentialité de Teams.",
+          "Discord : maintenez une touche que vous avez définie dans Raccourcis clavier.",
+          "Chacun ne fonctionne que dans sa propre app, et la plupart seulement tant que cette app est au premier plan."
+        ]
+      },
       "steps_title": "Utiliser le push-to-talk",
       "steps": [
         "Installez Muffle.",
@@ -701,6 +776,15 @@
         "De nombreuses apps d'appel ajustent automatiquement votre niveau d'entrée grâce au contrôle automatique du gain. Vous réglez un niveau optimal dans Réglages Système, vous rejoignez une réunion Google Meet, et quelques minutes plus tard le curseur a bougé et vos collègues vous disent que votre son est faible ou déformé.",
         "Muffle peut verrouiller le niveau de votre micro. Si une app le modifie, Muffle le remet immédiatement en place."
       ],
+      "native": {
+        "title": "Désactivez-le dans chaque app",
+        "items": [
+          "Zoom : ouvrez Paramètres, puis Audio, et désactivez l'ajustement automatique du volume du micro.",
+          "Microsoft Teams : ouvrez Paramètres, puis Périphériques, et désactivez l'ajustement automatique de la sensibilité du micro.",
+          "Discord : ouvrez Paramètres utilisateur, puis Voix et vidéo, et désactivez le contrôle automatique du gain.",
+          "Google Meet n'a pas d'interrupteur pour cela. Là, verrouiller le niveau est la solution simple."
+        ]
+      },
       "steps_title": "Verrouiller le niveau de votre micro",
       "steps": [
         "Installez Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Il n'existe aucune touche dédiée pour couper le micro sur Mac. Selon l'app et la situation, plusieurs options existent, mais seules certaines fonctionnent partout."
       ],
+      "native": {
+        "title": "Couper le micro avec macOS seul",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Ouvrez Réglages Système, puis Son, puis Entrée. Choisissez votre micro et faites glisser le curseur Volume d'entrée complètement à gauche.",
+          "Ou collez cette ligne dans Terminal. Elle met le niveau d'entrée à zéro.",
+          "Pour qu'on vous entende de nouveau, ramenez le curseur ou exécutez la même ligne avec 75 à la place de 0.",
+          "Cela modifie un niveau et n'est pas un véritable interrupteur. Rien à l'écran n'indique que votre micro est coupé, certains micros captent encore du son à zéro, et les apps d'appel qui ajustent votre niveau peuvent le remonter."
+        ]
+      },
       "steps_title": "Vos options",
       "steps": [
         "Le bouton ou le raccourci intégré à l'app d'appel. Il fonctionne uniquement dans cette app, et seulement lorsqu'elle est au premier plan.",

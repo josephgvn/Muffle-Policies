@@ -295,6 +295,14 @@
         "iPhonessa AirPods-kuulokkeiden varren painallus mykistää puhelun. Macilla Google Meet toimii useimmiten Chromessa, eikä Chrome välitä tätä painallusta verkkosivuille. Kun painat vartta, kuulet vain virheäänen ja puheesi kuuluu edelleen Meet-kokouksessa.",
         "Muffle korjaa tämän ongelman jokaiseen Meet-puheluun. Se ottaa AirPodsin painalluksen vastaan ja mykistää Macin mikrofonin, joten Meet vastaanottaa pelkkää hiljaisuutta myös silloin, kun välilehti on taustalla."
       ],
+      "native": {
+        "title": "Meetin omat mykistystavat",
+        "items": [
+          "Paina Komento-D, kun haluat sulkea tai avata mikrofonin. Se toimii vain, kun Meet-välilehti on päällimmäisenä.",
+          "Puhu mykistettynä pitämällä Välilyönti painettuna. Ota se ensin käyttöön: avaa Meetissä Asetukset, sitten Ääni ja laita push to talk päälle.",
+          "AirPodsin painallus ei kuulu niihin. Meet toimii selaimessa, joten painallus ei koskaan päädy sille."
+        ]
+      },
       "steps_title": "Mykistä Google Meet AirPods-kuulokkeillasi",
       "steps": [
         "Asenna Muffle ja salli mikrofonin käyttöoikeus kysyttäessä.",
@@ -323,9 +331,17 @@
       "description": "Mykistä Zoom Macilla AirPodsia painamalla tai yhdellä pikanäppäimellä, vaikka ikkuna ei olisi aktiivinen. Toimii Zoom-sovelluksessa ja selaimessa.",
       "h1": "Miten mykistää Zoom AirPodsilla tai pikanäppäimellä Macilla",
       "intro": [
-        "Zoomin oma pikanäppäin Komento-Vaihto-A toimii vain, kun Zoom on aktiivisena päällimmäisenä. Kun teet muistiinpanoja tai jaat toista ikkunaa, mykistyspainikkeen etsiminen vie aina useita kiusallisia sekunteja.",
+        "Zoomin oma pikanäppäin Komento-Vaihto-A toimii vain, kun Zoom on aktiivisena päällimmäisenä, ellet muuta yhtä asetusta. Kun teet muistiinpanoja tai jaat toista ikkunaa, mykistyspainikkeen etsiminen vie aina useita kiusallisia sekunteja.",
         "Muffle tarjoaa yhden yhteisen mykistyksen Zoomille ja kaikille muille sovelluksille: AirPodsin kautta, yleisellä pikanäppäimellä tai valikkoriviltä. Se mykistää itse laitteistomikrofonin, joten se toimii niin Zoom-sovelluksessa kuin selaimen kautta käytettävissä Zoom-puheluissa."
       ],
+      "native": {
+        "title": "Zoomin omat mykistystavat Macilla",
+        "items": [
+          "Komento-Vaihto-A mykistää sinut ja poistaa mykistyksen, kun Zoom on päällimmäisenä.",
+          "Zoom saa tämän pikanäppäimen toimimaan myös muista sovelluksista. Avaa Zoomin asetukset, sitten näppäinoikotiet, ja valitse mykistyksen pikanäppäimen vieressä oleva ruutu. Se mykistää silti vain Zoomin.",
+          "Puhu mykistettynä pitämällä Välilyönti painettuna. Asetus on Zoomin asetuksissa kohdassa Ääni."
+        ]
+      },
       "steps_title": "Mykistä Zoom mistä tahansa",
       "steps": [
         "Asenna Muffle ja salli mikrofonin käyttöoikeus.",
@@ -361,6 +377,14 @@
         "Teamsin oma pikanäppäin Komento-Vaihto-M toimii ainoastaan silloin, kun Teams-ikkuna on aktiivinen. Kokouksen aikana käytät usein jotain muuta: dokumenttia, selainta tai jaettua näyttöä.",
         "Muffle mykistää mikrofonisi kaikkialta, niin Teams-työpöytäsovelluksessa kuin Teamsin selainversiossa. Paina vain AirPods-kuulokkeitasi, käytä yhtä pikanäppäintä tai napsauta valikkoriviä."
       ],
+      "native": {
+        "title": "Teamsin omat mykistystavat Macilla",
+        "items": [
+          "Komento-Vaihto-M mykistää sinut ja poistaa mykistyksen, kun Teams-ikkuna on aktiivinen.",
+          "Puhu mykistettynä pitämällä Option-Välilyönti painettuna. Ota se ensin käyttöön: avaa Teamsissa Asetukset, sitten Tietosuoja ja laita mykistyksen poistamisen pikanäppäin päälle.",
+          "Molemmat pikanäppäimet ovat samat Teamsin selainversiossa, kunhan sen välilehti on päällimmäisenä."
+        ]
+      },
       "steps_title": "Mykistä Teams mistä tahansa",
       "steps": [
         "Asenna Muffle ja salli mikrofonin käyttöoikeus.",
@@ -396,6 +420,14 @@
         "Slackin huddle-säätimet sijaitsevat pienessä ikkunassa, joka hukkuu helposti muiden ikkunoiden taakse, ja sen oma mykistysnäppäin toimii vain Slackin ollessa päällimmäisenä.",
         "Muffle mykistää mikrofonisi Slackille ja kaikille muille ohjelmille yhdellä pikanäppäimellä tai AirPods-painalluksella riippumatta siitä, mitä teet Macillasi."
       ],
+      "native": {
+        "title": "Slackin omat pikanäppäimet huddleihin",
+        "items": [
+          "Komento-Vaihto-Välilyönti mykistää sinut huddlessa ja poistaa mykistyksen, kun Slack on päällimmäisenä.",
+          "Komento-Vaihto-H aloittaa huddlen, liittää sinut siihen tai poistuu siitä.",
+          "Slackissa ei ole näppäintä, jota pidetään painettuna puhumista varten."
+        ]
+      },
       "steps_title": "Mykistä huddle mistä tahansa",
       "steps": [
         "Asenna Muffle ja salli mikrofonin käyttöoikeus.",
@@ -431,6 +463,15 @@
         "Discordin push-to-talk vaatii Macilla erillisiä käyttöoikeuksia eikä toimi selaimessa. Jos osallistut myös Meet- tai Zoom-puheluihin, joudut muistamaan eri mykistysnäppäimen jokaiselle sovellukselle.",
         "Muffle antaa yhden näppäimen niille kaikille. Napauta mykistääksesi, pidä painettuna puhuaksesi tai paina AirPods-kuulokkeitasi."
       ],
+      "native": {
+        "title": "Discordin omat mykistyksen pikanäppäimet Macilla",
+        "items": [
+          "Komento-Vaihto-M mykistää sinut ja poistaa mykistyksen. Komento-Vaihto-D sulkee sekä mikrofonisi että äänen, jonka kuulet.",
+          "Jos haluat valita omat näppäimet, avaa Käyttäjäasetukset, sitten pikanäppäinten osio, ja lisää näppäin mykistyksen vaihtamiseen, push to talkiin tai mykistykseen näppäintä pitämällä.",
+          "Ennen kuin sen näppäimet toimivat muissa sovelluksissa, Discord pyytää lisälupaa Järjestelmäasetusten kohdassa Tietosuoja ja suojaus.",
+          "Selaimessa Discordin näppäimet toimivat vain, kun sen välilehti on päällimmäisenä."
+        ]
+      },
       "steps_title": "Ota push-to-talk käyttöön Discordissa",
       "steps": [
         "Asenna Muffle ja salli mikrofonin käyttöoikeus.",
@@ -485,6 +526,10 @@
         {
           "q": "Voiko Webexin mykistää AirPods-kuulokkeilla?",
           "a": "Kyllä, paina vartta kokouksen aikana. Pikanäppäin toimii minkä tahansa kuulokkeiden kanssa."
+        },
+        {
+          "q": "Mikä on Webexin mykistyksen pikanäppäin Macilla?",
+          "a": "Komento-Vaihto-M mykistää sinut ja poistaa mykistyksen, kun Webex on päällimmäisenä. Mufflen pikanäppäin toimii mistä tahansa sovelluksesta."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Yhä useampi videopuhelu käydään selaimessa: Google Meet, Teamsin selainversio, SoWorkin ja Gatherin kaltaiset virtuaalitoimistot, Whereby ja Jitsi. Jokaisella on oma mykistyspainike ja pikanäppäin, jotka toimivat vain kyseisen välilehden ollessa etualalla.",
         "Selaimet myös jättävät huomiotta AirPods-kuulokkeiden mykistyspainalluksen Macilla. Muffle tunnistaa painalluksen tai yhteisen pikanäppäimen ja mykistää mikrofonin kaikilta välilehdiltä kerralla."
       ],
+      "native": {
+        "title": "Mihin selain itse pystyy",
+        "items": [
+          "Jokaisella puhelusivustolla on oma mykistysnäppäimensä, esimerkiksi Komento-D Google Meetissä. Se toimii vain, kun kyseinen välilehti on päällimmäisenä.",
+          "Välilehden mykistäminen hiljentää vain sen, mitä sinä kuulet. Mikrofonisi pysyy päällä.",
+          "macOS näyttää valikkorivillä oranssin pisteen, kun välilehti käyttää mikrofoniasi, joten voit aina tarkistaa tilanteen."
+        ]
+      },
       "steps_title": "Mykistä mikä tahansa selainpuhelu",
       "steps": [
         "Asenna Muffle ja salli mikrofonin käyttöoikeus.",
@@ -559,6 +612,18 @@
         "macOS sisältää näppäimen sanelulle mutta ei mikrofonin mykistykselle. Jokaisella puhelusovelluksella on oma pikanäppäimensä, ja kukin toimii vain silloin, kun kyseinen sovellus on aktiivisena.",
         "Muffle tuo yhden pikanäppäimen, joka mykistää itse mikrofonin kaikissa sovelluksissa kerralla. Oletus on Control-Option-M, ja voit valita minkä tahansa yhdistelmän."
       ],
+      "native": {
+        "title": "Tee oma mykistyksen pikanäppäin Pikakomennot-sovelluksella",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Avaa Pikakomennot-sovellus. Laita sen asetusten lisävalinnoissa päälle valinta, joka sallii skriptien suorittamisen.",
+          "Luo uusi pikakomento, lisää AppleScriptin suorittava toiminto ja korvaa sen teksti tällä skriptillä. Se vaihtaa sisääntulotasoa nollan ja 75:n välillä.",
+          "Avaa pikakomennon tiedot ja lisää sille näppäinoikotie.",
+          "Se on ilmainen ja toimii kaikissa sovelluksissa. Rajoitukset: mikään ei kerro, että olet mykistettynä, vanha tasosi katoaa, ja tasoa säätävät puhelusovellukset voivat kumota muutoksen."
+        ]
+      },
       "steps_title": "Mykistä yhdellä pikanäppäimellä",
       "steps": [
         "Asenna Muffle.",
@@ -670,6 +735,16 @@
         "Push to talk pitää sinut mykistettynä, kunnes pidät näppäintä painettuna. Se on helpoin tapa pysyä hiljaa suurissa kokouksissa tai meluisissa tiloissa, mutta vain harvoissa sovelluksissa on tämä toiminto, ja jokainen käyttää eri näppäintä.",
         "Muffle tuo push to talk -toiminnon Macin jokaiseen sovellukseen. Valitse Asetuksista ”Paina puhuaksesi”, pidä pikanäppäintä painettuna puhuaksesi ja vapauta se mykistääksesi itsesi uudelleen."
       ],
+      "native": {
+        "title": "Sovellukset, joissa on oma push to talk",
+        "items": [
+          "Zoom: pidä Välilyönti painettuna, kun asetus on otettu käyttöön Zoomin ääniasetuksissa.",
+          "Google Meet: pidä Välilyönti painettuna, kun push to talk on otettu käyttöön Meetin ääniasetuksissa.",
+          "Microsoft Teams: pidä Option-Välilyönti painettuna, kun mykistyksen poistamisen pikanäppäin on otettu käyttöön Teamsin tietosuoja-asetuksissa.",
+          "Discord: pidä painettuna näppäintä, jonka olet määrittänyt pikanäppäinten osiossa.",
+          "Jokainen toimii vain omassa sovelluksessaan, ja useimmat vain silloin, kun sovellus on päällimmäisenä."
+        ]
+      },
       "steps_title": "Näin käytät push to talk -toimintoa",
       "steps": [
         "Asenna Muffle.",
@@ -701,6 +776,15 @@
         "Monet puhelusovellukset säätävät sisääntulotasoa itsestään automaattisen vahvistuksensäätimen avulla. Asetat hyvän tason Järjestelmäasetuksissa, liityt Google Meet -puheluun, ja muutamaa minuuttia myöhemmin liukusäädin on siirtynyt ja muut sanovat äänesi kuuluvan liian hiljaa tai säröytyvän.",
         "Muffle voi lukita mikrofonin tason. Kun jokin sovellus muuttaa sitä, Muffle palauttaa sen heti ennalleen."
       ],
+      "native": {
+        "title": "Poista se käytöstä jokaisessa sovelluksessa",
+        "items": [
+          "Zoom: avaa Asetukset, sitten Ääni ja poista käytöstä mikrofonin äänenvoimakkuuden automaattinen säätö.",
+          "Microsoft Teams: avaa Asetukset, sitten Laitteet ja poista käytöstä mikrofonin herkkyyden automaattinen säätö.",
+          "Discord: avaa Käyttäjäasetukset, sitten Ääni ja video ja poista käytöstä automaattinen vahvistuksensäätö.",
+          "Google Meetissä ei ole tälle kytkintä. Siellä yksinkertaisin ratkaisu on lukita taso."
+        ]
+      },
       "steps_title": "Lukitse mikrofonin taso",
       "steps": [
         "Asenna Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Macissa ei ole erillistä näppäintä mikrofonin mykistämiseen. Sovelluksesta ja tilanteesta riippuen käytettävissä on muutama vaihtoehto, joista vain osa toimii kaikkialla."
       ],
+      "native": {
+        "title": "Mykistys pelkällä macOS:llä",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Avaa Järjestelmäasetukset, sitten Ääni ja Äänen sisääntulo. Valitse mikrofonisi ja vedä sisääntulon äänenvoimakkuuden liukusäädin kokonaan vasemmalle.",
+          "Tai liitä tämä rivi Terminaaliin. Se asettaa sisääntulotason nollaan.",
+          "Kun haluat kuulua taas, vedä liukusäädin takaisin tai suorita sama rivi niin, että 0:n tilalla on 75.",
+          "Tämä muuttaa tasoa eikä ole oikea kytkin. Mikään näytöllä ei kerro, että olet mykistettynä, jotkin mikrofonit poimivat ääntä nollatasollakin, ja tasoasi säätävät puhelusovellukset voivat nostaa sen uudelleen."
+        ]
+      },
       "steps_title": "Vaihtoehdot",
       "steps": [
         "Puhelusovelluksen oma painike tai pikanäppäin. Se toimii vain kyseisessä sovelluksessa ja vain silloin, kun sovellus on aktiivisena.",

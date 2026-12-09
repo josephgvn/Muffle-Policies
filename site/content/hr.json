@@ -295,6 +295,14 @@
         "Na iPhoneu pritisak na stapku slušalica AirPods utišava poziv. Na Macu se Google Meet pokreće u Chromeu, a Chrome taj pritisak ne prenosi web-stranicama. Pritisnete, čujete zvuk pogreške, a Meet nastavlja prenositi vaš glas.",
         "Muffle to rješava za svaki Meet poziv. Sam prima pritisak na AirPods i utišava mikrofon Maca, pa Meet prima samo tišinu čak i kada je kartica u pozadini."
       ],
+      "native": {
+        "title": "Meetovi vlastiti načini utišavanja",
+        "items": [
+          "Pritisnite Command-D da biste isključili ili uključili mikrofon. Radi samo dok je kartica Meeta u prvom planu.",
+          "Držite Razmaknicu da biste govorili dok ste utišani. Najprije to uključite: u Meetu otvorite Postavke, zatim Zvuk i uključite push to talk.",
+          "Pritisak na AirPods nije jedan od njih. Meet radi u pregledniku pa taj pritisak nikada ne dobije."
+        ]
+      },
       "steps_title": "Utišajte Google Meet uz AirPods",
       "steps": [
         "Instalirajte Muffle i dopustite pristup mikrofonu kada se zatraži.",
@@ -323,9 +331,17 @@
       "description": "Utišajte Zoom na Macu pritiskom na AirPods ili globalnim prečacem, čak i kada prozor nije aktivan. Radi u aplikaciji Zoom i u pregledniku.",
       "h1": "Kako utišati Zoom uz AirPods ili tipkovni prečac na Macu",
       "intro": [
-        "Zoomov vlastiti tipkovni prečac, Command-Shift-A, radi samo dok je prozor Zooma u prvom planu. Kada pišete bilješke ili dijelite drugi prozor, traženje gumba za utišavanje oduzima dragocjeno vrijeme.",
+        "Zoomov vlastiti tipkovni prečac, Command-Shift-A, radi samo dok je prozor Zooma u prvom planu, osim ako ne promijenite jednu postavku. Kada pišete bilješke ili dijelite drugi prozor, traženje gumba za utišavanje oduzima dragocjeno vrijeme.",
         "Muffle vam pruža jedno upravljanje utišavanjem za Zoom i sve druge aplikacije: vaše slušalice AirPods, globalni tipkovni prečac ili traka s izbornicima. Utišava sam mikrofon, pa radi u aplikaciji Zoom i u pozivima putem preglednika."
       ],
+      "native": {
+        "title": "Zoomovi vlastiti načini utišavanja na Macu",
+        "items": [
+          "Command-Shift-A utišava vas i ponovno uključuje zvuk dok je Zoom u prvom planu.",
+          "Zoom može omogućiti da taj prečac radi i iz drugih aplikacija. Otvorite postavke Zooma, zatim Tipkovne prečace, i označite kućicu pokraj prečaca za utišavanje. On i dalje utišava samo Zoom.",
+          "Držite Razmaknicu da biste govorili dok ste utišani. Ta se opcija nalazi u postavkama Zooma, pod Zvuk."
+        ]
+      },
       "steps_title": "Utišajte Zoom s bilo kojeg mjesta",
       "steps": [
         "Instalirajte Muffle i dopustite pristup mikrofonu.",
@@ -361,6 +377,14 @@
         "Prečac za Teams, Command-Shift-M, radi samo kada je prozor aplikacije Teams aktivan. Tijekom sastanka obično radite u drugom programu: u dokumentu, pregledniku ili na dijeljenom zaslonu.",
         "Muffle utišava mikrofon odakle god želite, u aplikaciji Teams i na webu. Pritisnite AirPods, upotrijebite tipkovni prečac ili kliknite traku s izbornicima."
       ],
+      "native": {
+        "title": "Teamsovi vlastiti načini utišavanja na Macu",
+        "items": [
+          "Command-Shift-M utišava vas i ponovno uključuje zvuk dok je prozor Teamsa aktivan.",
+          "Držite Option-Razmaknica da biste govorili dok ste utišani. Najprije to uključite: u Teamsu otvorite Postavke, zatim Privatnost i uključite tipkovni prečac za uključivanje zvuka.",
+          "Oba su prečaca ista u Teamsu na webu, sve dok je njegova kartica u prvom planu."
+        ]
+      },
       "steps_title": "Utišajte Teams s bilo kojeg mjesta",
       "steps": [
         "Instalirajte Muffle i dopustite pristup mikrofonu.",
@@ -396,6 +420,14 @@
         "Kontrole za Slack Huddle nalaze se u malom prozoru koji se lako izgubi iza vašeg rada, a prečac za utišavanje radi samo dok je Slack u prvom planu.",
         "Muffle utišava mikrofon za Slack i svaku drugu aplikaciju jednim prečacem ili pritiskom na AirPods, gdje god se nalazili na Macu."
       ],
+      "native": {
+        "title": "Slackovi vlastiti prečaci za huddle",
+        "items": [
+          "Command-Shift-Razmaknica utišava vas u huddleu i ponovno uključuje zvuk dok je Slack u prvom planu.",
+          "Command-Shift-H pokreće huddle, pridružuje vas njemu ili ga napušta.",
+          "Slack nema tipku koju držite da biste govorili."
+        ]
+      },
       "steps_title": "Utišajte Huddle s bilo kojeg mjesta",
       "steps": [
         "Instalirajte Muffle i dopustite pristup mikrofonu.",
@@ -431,6 +463,15 @@
         "Discordov push to talk zahtijeva dodatna dopuštenja na Macu i ne radi za Discord u pregledniku. Ako sudjelujete i u pozivima na platformama Meet ili Zoom, na kraju imate drukčiju tipku za utišavanje u svakoj aplikaciji.",
         "Muffle vam nudi jednu tipku za sve njih. Dodirnite je da biste utišali mikrofon, držite je pritisnutom za govor ili pritisnite AirPods."
       ],
+      "native": {
+        "title": "Discordovi vlastiti prečaci za utišavanje na Macu",
+        "items": [
+          "Command-Shift-M utišava vas i ponovno uključuje zvuk. Command-Shift-D isključuje i vaš mikrofon i zvuk koji čujete.",
+          "Da biste odabrali vlastite tipke, otvorite Korisničke postavke, zatim odjeljak s prečacima tipki, i dodajte tipku za uključivanje i isključivanje utišavanja, za push to talk ili za utišavanje dok tipku držite.",
+          "Prije nego što njegove tipke prorade u drugim aplikacijama, Discord traži dodatno dopuštenje u Postavkama sustava, pod Privatnost i sigurnost.",
+          "U pregledniku Discordove tipke rade samo dok je njegova kartica u prvom planu."
+        ]
+      },
       "steps_title": "Postavite push to talk za Discord",
       "steps": [
         "Instalirajte Muffle i dopustite pristup mikrofonu.",
@@ -485,6 +526,10 @@
         {
           "q": "Mogu li utišati Webex putem AirPods slušalica?",
           "a": "Da, pritisnite stapku tijekom sastanka. Tipkovni prečac radi s bilo kojim modelom slušalica."
+        },
+        {
+          "q": "Koji je Webexov prečac za utišavanje na Macu?",
+          "a": "Command-Shift-M utišava vas i ponovno uključuje zvuk dok je Webex u prvom planu. Prečac aplikacije Muffle radi iz bilo koje aplikacije."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Sve više poziva odvija se u pregledniku: Google Meet, Teams na webu, virtualni uredi poput SoWork i Gather, Whereby ili Jitsi. Svaki servis ima svoj gumb i prečac, a oni rade samo dok je ta kartica u prvom planu.",
         "Preglednici također ignoriraju pritisak na AirPods za utišavanje na Macu. Muffle preuzima taj pritisak ili jedan globalni tipkovni prečac te utišava mikrofon za sve kartice odjednom."
       ],
+      "native": {
+        "title": "Što može sam preglednik",
+        "items": [
+          "Svaka stranica za pozive ima vlastitu tipku za utišavanje, na primjer Command-D u Google Meetu. Radi samo dok je ta kartica u prvom planu.",
+          "Utišavanje kartice isključuje samo ono što vi čujete. Vaš mikrofon ostaje uključen.",
+          "macOS prikazuje narančastu točku u traci izbornika dok kartica koristi vaš mikrofon pa to uvijek možete provjeriti."
+        ]
+      },
       "steps_title": "Utišajte bilo koji web poziv",
       "steps": [
         "Instalirajte Muffle i dopustite pristup mikrofonu.",
@@ -559,6 +612,18 @@
         "macOS ima tipku za diktiranje, ali nema za utišavanje mikrofona. Svaka aplikacija za pozive ima vlastiti prečac koji radi samo dok je ta aplikacija u prvom planu.",
         "Muffle dodaje jedan prečac koji isključuje sam mikrofon, u svim aplikacijama odjednom. Zadani prečac je Control-Option-M, a možete odabrati bilo koju kombinaciju."
       ],
+      "native": {
+        "title": "Napravite vlastiti prečac za utišavanje u aplikaciji Prečaci",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Otvorite aplikaciju Prečaci. U njezinim postavkama, pod Napredno, uključite opciju koja dopušta pokretanje skripti.",
+          "Izradite novi prečac, dodajte radnju koja pokreće AppleScript i zamijenite njezin tekst ovom skriptom. Ona prebacuje ulaznu razinu između nule i 75.",
+          "Otvorite detalje prečaca i dodajte mu tipkovni prečac.",
+          "Besplatno je i radi u svakoj aplikaciji. Ograničenja: ništa ne pokazuje da ste utišani, vaša se stara razina gubi, a aplikacije za pozive koje same prilagođavaju razinu mogu to poništiti."
+        ]
+      },
       "steps_title": "Utišajte uz jedan prečac",
       "steps": [
         "Instalirajte Muffle.",
@@ -670,6 +735,16 @@
         "Push to talk drži mikrofon utišanim sve dok držite tipku. To je najlakši način da ostanete tihi na velikim sastancima ili u bučnim prostorijama, no rijetke aplikacije to nude i svaka rabi drukčiju tipku.",
         "Muffle dodaje funkciju pritiska za govor u svaku aplikaciju na Macu. Odaberite „Pritisni za govor” u postavkama, držite prečac dok govorite i otpustite ga za ponovno utišavanje."
       ],
+      "native": {
+        "title": "Aplikacije s vlastitim push to talkom",
+        "items": [
+          "Zoom: držite Razmaknicu, nakon što tu opciju uključite u Zoomovim postavkama zvuka.",
+          "Google Meet: držite Razmaknicu, nakon što push to talk uključite u Meetovim postavkama zvuka.",
+          "Microsoft Teams: držite Option-Razmaknica, nakon što prečac za uključivanje zvuka uključite u postavkama privatnosti Teamsa.",
+          "Discord: držite tipku koju ste postavili u odjeljku s prečacima tipki.",
+          "Svaka radi samo u vlastitoj aplikaciji, a većina samo dok je ta aplikacija u prvom planu."
+        ]
+      },
       "steps_title": "Upotrijebite push to talk",
       "steps": [
         "Instalirajte Muffle.",
@@ -701,6 +776,15 @@
         "Mnoge aplikacije za pozive same prilagođavaju ulaznu razinu mikrofona putem automatske kontrole pojačanja. Postavite dobru razinu u Postavkama sustava, uđete u poziv u usluzi Google Meet, a nekoliko minuta kasnije klizač se pomakne i sugovornici kažu da se slabo čujete.",
         "Muffle može zaključati razinu mikrofona. Kada je bilo koja aplikacija promijeni, Muffle je odmah vraća natrag."
       ],
+      "native": {
+        "title": "Isključite to u svakoj aplikaciji",
+        "items": [
+          "Zoom: otvorite Postavke, zatim Zvuk, i isključite automatsko prilagođavanje glasnoće mikrofona.",
+          "Microsoft Teams: otvorite Postavke, zatim Uređaji, i isključite automatsko prilagođavanje osjetljivosti mikrofona.",
+          "Discord: otvorite Korisničke postavke, zatim Glas i video, i isključite automatsku kontrolu pojačanja.",
+          "Google Meet nema prekidač za to. Ondje je jednostavno rješenje zaključati razinu."
+        ]
+      },
       "steps_title": "Zaključajte razinu mikrofona",
       "steps": [
         "Instalirajte Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Na Macu ne postoji ugrađena tipka za utišavanje mikrofona. Ovisno o aplikaciji i trenutku imate nekoliko opcija, a samo neke od njih rade posvuda."
       ],
+      "native": {
+        "title": "Utišavanje samo pomoću macOS-a",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Otvorite Postavke sustava, zatim Zvuk pa Ulaz. Odaberite svoj mikrofon i povucite kliznik ulazne glasnoće skroz ulijevo.",
+          "Ili zalijepite ovaj redak u Terminal. On postavlja ulaznu razinu na nulu.",
+          "Da bi vas se ponovno čulo, vratite kliznik ili pokrenite isti redak sa 75 umjesto 0.",
+          "Ovo mijenja razinu i nije pravi prekidač. Ništa na zaslonu ne pokazuje da ste utišani, neki mikrofoni hvataju zvuk i na nuli, a aplikacije za pozive koje same prilagođavaju razinu mogu je ponovno povisiti."
+        ]
+      },
       "steps_title": "Vaše opcije",
       "steps": [
         "Gumb ili prečac u samoj aplikaciji za pozive. Radi samo u toj aplikaciji i samo dok je ona u prvom planu.",

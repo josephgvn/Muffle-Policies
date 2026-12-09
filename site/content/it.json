@@ -295,6 +295,14 @@
         "Su iPhone, premere lo stelo degli AirPods disattiva l'audio in chiamata. Su Mac, Google Meet funziona in Chrome, e Chrome non trasmette questo gesto alle pagine web. Premi, senti un suono di errore e Meet continua a trasmettere la tua voce.",
         "Muffle risolve questo problema per ogni riunione su Meet. Riceve direttamente la pressione degli AirPods e disattiva il microfono del tuo Mac, così Meet riceve solo silenzio anche se la scheda è in secondo piano."
       ],
+      "native": {
+        "title": "I modi di Meet per disattivare il microfono",
+        "items": [
+          "Premi Comando-D per spegnere o riaccendere il microfono. Funziona solo se la scheda di Meet è in primo piano.",
+          "Tieni premuto Spazio per parlare da muto. Prima attivalo: in Meet apri Impostazioni, poi Audio e attiva il push to talk.",
+          "La pressione degli AirPods non è tra questi. Meet funziona nel browser, quindi non riceve mai la pressione."
+        ]
+      },
       "steps_title": "Disattiva Google Meet con i tuoi AirPods",
       "steps": [
         "Installa Muffle e consenti l'accesso al microfono quando richiesto.",
@@ -323,9 +331,17 @@
       "description": "Disattiva il microfono su Zoom da Mac con gli AirPods o una scorciatoia globale, anche se la finestra non è attiva. Funziona sia nell'app che nel browser.",
       "h1": "Come disattivare Zoom con gli AirPods o una scorciatoia su Mac",
       "intro": [
-        "La scorciatoia di Zoom, Comando-Maiuscole-A, funziona solo quando Zoom è in primo piano. Se stai prendendo appunti o condividendo un'altra finestra, cercare il pulsante del microfono ti fa perdere secondi preziosi.",
+        "La scorciatoia di Zoom, Comando-Maiuscole-A, funziona solo quando Zoom è in primo piano, a meno che tu non cambi un'impostazione. Se stai prendendo appunti o condividendo un'altra finestra, cercare il pulsante del microfono ti fa perdere secondi preziosi.",
         "Muffle ti offre un unico controllo per disattivare Zoom e qualsiasi altra app: i tuoi AirPods, una scorciatoia globale o la barra dei menu. Disattiva direttamente il microfono, funzionando sia nell'app Zoom che nelle videochiamate via browser."
       ],
+      "native": {
+        "title": "I modi di Zoom per disattivare il microfono su Mac",
+        "items": [
+          "Comando-Maiuscole-A attiva e disattiva il tuo audio mentre Zoom è in primo piano.",
+          "Zoom può far funzionare questa scorciatoia anche dalle altre app. Apri le impostazioni di Zoom, poi Scorciatoie da tastiera, e spunta la casella accanto alla scorciatoia per il muto. Continua comunque a silenziare solo Zoom.",
+          "Tieni premuto Spazio per parlare da muto. L'opzione si trova nelle impostazioni di Zoom, in Audio."
+        ]
+      },
       "steps_title": "Disattiva Zoom da qualsiasi schermata",
       "steps": [
         "Installa Muffle e consenti l'accesso al microfono.",
@@ -361,6 +377,14 @@
         "La scorciatoia di Teams, Comando-Maiuscole-M, funziona solo se la finestra di Teams è attiva. Durante una riunione spesso ti trovi altrove: su un documento, nel browser o su uno schermo condiviso.",
         "Muffle disattiva il microfono da qualsiasi posizione, sia nell'app Teams sia in Teams sul web. Premi i tuoi AirPods, premi una scorciatoia o fai clic sulla barra dei menu."
       ],
+      "native": {
+        "title": "I modi di Teams per disattivare il microfono su Mac",
+        "items": [
+          "Comando-Maiuscole-M attiva e disattiva il tuo audio mentre la finestra di Teams è attiva.",
+          "Tieni premuto Opzione-Spazio per parlare da muto. Prima attivalo: in Teams apri Impostazioni, poi Privacy e attiva la scorciatoia da tastiera per riattivare l'audio.",
+          "Le due scorciatoie sono le stesse in Teams sul web, purché la sua scheda sia in primo piano."
+        ]
+      },
       "steps_title": "Disattiva Teams da qualsiasi schermata",
       "steps": [
         "Installa Muffle e consenti l'accesso al microfono.",
@@ -396,6 +420,14 @@
         "I controlli delle riunioni rapide su Slack si trovano in una finestrella che si perde facilmente dietro al lavoro, e la sua scorciatoia di disattivazione funziona solo se Slack è in primo piano.",
         "Muffle disattiva il microfono per Slack e qualsiasi altra app con una scorciatoia o una pressione degli AirPods, ovunque ti trovi sul tuo Mac."
       ],
+      "native": {
+        "title": "Le scorciatoie di Slack per le riunioni rapide",
+        "items": [
+          "Comando-Maiuscole-Spazio attiva e disattiva il tuo audio in una riunione rapida mentre Slack è in primo piano.",
+          "Comando-Maiuscole-H avvia una riunione rapida, ti fa entrare o ti fa uscire.",
+          "Slack non ha un tasto da tenere premuto per parlare."
+        ]
+      },
       "steps_title": "Disattiva la riunione rapida da qualsiasi schermata",
       "steps": [
         "Installa Muffle e consenti l'accesso al microfono.",
@@ -431,6 +463,15 @@
         "Su Mac, il push to talk di Discord richiede permessi speciali e non funziona se usi Discord nel browser. Se poi partecipi a chiamate su Meet o Zoom, finisci per avere un tasto diverso per ogni app.",
         "Muffle ti offre un unico tasto per tutte le app. Premilo per disattivare il microfono, tienilo premuto per parlare oppure usa la pressione degli AirPods."
       ],
+      "native": {
+        "title": "Le scorciatoie di Discord per il muto su Mac",
+        "items": [
+          "Comando-Maiuscole-M attiva e disattiva il tuo audio. Comando-Maiuscole-D spegne sia il tuo microfono sia l'audio che senti.",
+          "Per scegliere i tuoi tasti, apri Impostazioni utente, poi la sezione con le associazioni dei tasti, e aggiungi un tasto per attivare e disattivare il muto, per il push to talk o per il muto a pressione.",
+          "Prima che i suoi tasti funzionino nelle altre app, Discord chiede un permesso in più in Impostazioni di Sistema, in Privacy e sicurezza.",
+          "In un browser, i tasti di Discord funzionano solo se la sua scheda è in primo piano."
+        ]
+      },
       "steps_title": "Configura il push to talk per Discord",
       "steps": [
         "Installa Muffle e consenti l'accesso al microfono.",
@@ -485,6 +526,10 @@
         {
           "q": "Posso disattivare Webex con gli AirPods?",
           "a": "Sì, premi lo stelo durante la videochiamata. La scorciatoia da tastiera funziona con qualsiasi modello di cuffie."
+        },
+        {
+          "q": "Qual è la scorciatoia di Webex per il muto su Mac?",
+          "a": "Comando-Maiuscole-M attiva e disattiva il tuo audio mentre Webex è in primo piano. La scorciatoia di Muffle funziona da qualsiasi app."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Sempre più chiamate si svolgono nel browser: Google Meet, Teams sul web, uffici virtuali come SoWork e Gather, Whereby, Jitsi. Ognuno ha il proprio pulsante e la propria scorciatoia, che funzionano solo quando la scheda è in primo piano.",
         "Inoltre, i browser su Mac ignorano la pressione degli AirPods per disattivare l'audio. Muffle rileva quella pressione, o una scorciatoia globale, e disattiva il microfono per ogni scheda contemporaneamente."
       ],
+      "native": {
+        "title": "Che cosa sa fare il browser da solo",
+        "items": [
+          "Ogni sito di chiamate ha il suo tasto per il muto, come Comando-D in Google Meet. Funziona solo se quella scheda è in primo piano.",
+          "Silenziare una scheda spegne solo quello che senti tu. Il tuo microfono resta acceso.",
+          "macOS mostra un pallino arancione nella barra dei menu mentre una scheda usa il tuo microfono, così puoi sempre controllare."
+        ]
+      },
       "steps_title": "Disattiva qualsiasi chiamata web",
       "steps": [
         "Installa Muffle e consenti l'accesso al microfono.",
@@ -559,6 +612,18 @@
         "macOS ha un tasto per la dettatura, ma nessuno per disattivare il microfono. Ogni app per chiamate ha la propria scorciatoia, che funziona solo se l'app è in primo piano.",
         "Muffle aggiunge un'unica scorciatoia che disattiva direttamente il microfono, in tutte le app contemporaneamente. La combinazione predefinita è Control-Opzione-M, ma puoi scegliere quella che preferisci."
       ],
+      "native": {
+        "title": "Crea la tua scorciatoia per il muto con l'app Comandi Rapidi",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Apri l'app Comandi Rapidi. Nelle sue impostazioni, in Avanzate, attiva l'opzione che consente di eseguire script.",
+          "Crea un nuovo comando rapido, aggiungi l'azione che esegue AppleScript e sostituisci il suo testo con questo script. Fa passare il livello di ingresso da zero a 75 e viceversa.",
+          "Apri i dettagli del comando rapido e aggiungi un'abbreviazione da tastiera.",
+          "È gratis e funziona in ogni app. I limiti: niente indica che il microfono è disattivato, il livello precedente va perso e le app per chiamate che regolano il livello possono annullare tutto."
+        ]
+      },
       "steps_title": "Disattiva con una scorciatoia",
       "steps": [
         "Installa Muffle.",
@@ -670,6 +735,16 @@
         "Il push to talk ti tiene muto finché non premi un tasto. È il modo più comodo per non fare rumore in riunione o in stanze rumorose, ma poche app lo offrono e ognuna usa un tasto diverso.",
         "Muffle aggiunge la funzione premi per parlare a ogni app sul Mac. Scegli \"Premi per parlare\" nelle impostazioni, tieni premuta la scorciatoia per parlare e rilasciala per tornare muto."
       ],
+      "native": {
+        "title": "Le app che hanno un loro push to talk",
+        "items": [
+          "Zoom: tieni premuto Spazio, dopo aver attivato l'opzione nelle impostazioni audio di Zoom.",
+          "Google Meet: tieni premuto Spazio, dopo aver attivato il push to talk nelle impostazioni audio di Meet.",
+          "Microsoft Teams: tieni premuto Opzione-Spazio, dopo aver attivato la scorciatoia per riattivare l'audio nelle impostazioni sulla privacy di Teams.",
+          "Discord: tieni premuto un tasto che hai impostato nelle associazioni dei tasti.",
+          "Ognuno funziona solo nella propria app, e quasi tutti solo mentre quell'app è in primo piano."
+        ]
+      },
       "steps_title": "Come usare il push to talk",
       "steps": [
         "Installa Muffle.",
@@ -701,6 +776,15 @@
         "Molte app per chiamate regolano da sole il livello di ingresso con il controllo automatico del guadagno. Imposti un buon volume in Impostazioni di Sistema, entri in una videochiamata su Google Meet e pochi minuti dopo il cursore si è spostato, facendoti risultare troppo basso o distorto.",
         "Muffle può bloccare il livello del microfono. Se un'app lo modifica, Muffle lo ripristina all'istante."
       ],
+      "native": {
+        "title": "Disattivalo in ogni app",
+        "items": [
+          "Zoom: apri Impostazioni, poi Audio, e disattiva la regolazione automatica del volume del microfono.",
+          "Microsoft Teams: apri Impostazioni, poi Dispositivi, e disattiva la regolazione automatica della sensibilità del microfono.",
+          "Discord: apri Impostazioni utente, poi Voce e video, e disattiva il controllo automatico del guadagno.",
+          "Google Meet non ha un interruttore per questo. Lì la soluzione semplice è bloccare il livello."
+        ]
+      },
       "steps_title": "Blocca il livello del microfono",
       "steps": [
         "Installa Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Sul Mac non c'è un tasto per disattivare il microfono. In base all'app e alla situazione hai diverse opzioni, ma solo alcune funzionano ovunque."
       ],
+      "native": {
+        "title": "Disattivare il microfono solo con macOS",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Apri Impostazioni di Sistema, poi Suono, poi Ingresso. Scegli il tuo microfono e trascina il volume di ingresso tutto a sinistra.",
+          "Oppure incolla questa riga nel Terminale. Porta il livello di ingresso a zero.",
+          "Per farti sentire di nuovo, riporta indietro il cursore oppure esegui la stessa riga con 75 al posto di 0.",
+          "Così cambi un livello, e non è un vero interruttore. Niente sullo schermo indica che il microfono è disattivato, alcuni microfoni captano ancora suoni a zero e le app per chiamate che regolano il livello possono alzarlo di nuovo."
+        ]
+      },
       "steps_title": "Le opzioni disponibili",
       "steps": [
         "Il pulsante o la scorciatoia dell'app di chiamata. Funziona solo in quell'app e solo finché resta in primo piano.",

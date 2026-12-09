@@ -295,6 +295,14 @@
         "Na iPhone stlačením stopky AirPods hovor stlmíte. Na Macu však Google Meet beží v prehliadači Chrome a ten toto stlačenie webovým stránkam neodovzdáva. Vy stlačíte stopku, zaznie chybový tón a Meet váš hlas vysiela ďalej.",
         "Muffle to rieši pre každý hovor cez Meet. Sám zachytí stlačenie AirPods a stlmí mikrofón Macu, takže Meet nezachytí žiadny zvuk, aj keď je karta na pozadí."
       ],
+      "native": {
+        "title": "Vlastné spôsoby stlmenia v Meete",
+        "items": [
+          "Stlačením Command-D mikrofón vypnete alebo zapnete. Funguje to iba vtedy, keď je karta s Meetom v popredí.",
+          "Ak chcete počas stlmenia hovoriť, podržte Medzerník. Najprv túto funkciu zapnite: v Meete otvorte Nastavenia, potom Zvuk a zapnite push to talk.",
+          "Stlačenie AirPods medzi ne nepatrí. Meet beží v prehliadači, takže sa k nemu stlačenie nikdy nedostane."
+        ]
+      },
       "steps_title": "Stlmenie Google Meet cez AirPods",
       "steps": [
         "Nainštalujte Muffle a po vyzvaní povoľte prístup k mikrofónu.",
@@ -323,9 +331,17 @@
       "description": "Stlmte Zoom na Macu stlačením AirPods alebo globálnou skratkou, aj keď nie je v popredí. Funguje v aplikácii Zoom aj v prehliadači.",
       "h1": "Ako stlmiť Zoom cez AirPods alebo klávesovú skratku na Macu",
       "intro": [
-        "Vlastná skratka Zoomu Command-Shift-A funguje iba vtedy, keď je Zoom aktívnym oknom v popredí. Keď si robíte poznámky alebo zdieľate iné okno, hľadanie tlačidla na stlmenie vás stojí cenné sekundy.",
+        "Vlastná skratka Zoomu Command-Shift-A funguje iba vtedy, keď je Zoom aktívnym oknom v popredí, pokiaľ nezmeníte jedno nastavenie. Keď si robíte poznámky alebo zdieľate iné okno, hľadanie tlačidla na stlmenie vás stojí cenné sekundy.",
         "Muffle vám dáva jedno ovládanie stlmenia pre Zoom aj každú ďalšiu aplikáciu: cez AirPods, globálnu klávesovú skratku alebo lištu s ponukami. Vypína priamo mikrofón, takže funguje v aplikácii Zoom aj pri hovoroch v prehliadači."
       ],
+      "native": {
+        "title": "Vlastné spôsoby stlmenia v Zoome na Macu",
+        "items": [
+          "Command-Shift-A vás stlmí a znova zapne, keď je Zoom v popredí.",
+          "Zoom dokáže túto skratku sprístupniť aj z iných aplikácií. Otvorte nastavenia Zoomu, potom Klávesové skratky, a začiarknite políčko vedľa skratky na stlmenie. Aj tak stlmí iba Zoom.",
+          "Ak chcete počas stlmenia hovoriť, podržte Medzerník. Táto možnosť je v nastaveniach Zoomu v časti Zvuk."
+        ]
+      },
       "steps_title": "Stlmenie Zoomu odkiaľkoľvek",
       "steps": [
         "Nainštalujte Muffle a povoľte prístup k mikrofónu.",
@@ -361,6 +377,14 @@
         "Klávesová skratka aplikácie Teams Command-Shift-M funguje len vtedy, keď je okno Teams aktívne. Počas stretnutia však zvyčajne pracujete inde: v dokumente, prehliadači alebo na zdieľanej obrazovke.",
         "Muffle stlmí mikrofón odkiaľkoľvek, či už používate aplikáciu Teams alebo Teams na webe. Stačí stlačiť AirPods, použiť skratku alebo kliknúť na lištu s ponukami."
       ],
+      "native": {
+        "title": "Vlastné spôsoby stlmenia v Teams na Macu",
+        "items": [
+          "Command-Shift-M vás stlmí a znova zapne, keď je okno Teams aktívne.",
+          "Ak chcete počas stlmenia hovoriť, podržte Option-Medzerník. Najprv túto funkciu zapnite: v Teams otvorte Nastavenia, potom Súkromie a zapnite klávesovú skratku na zrušenie stlmenia.",
+          "Obe skratky sú rovnaké aj v Teams na webe, pokiaľ je jeho karta v popredí."
+        ]
+      },
       "steps_title": "Stlmenie aplikácie Teams odkiaľkoľvek",
       "steps": [
         "Nainštalujte Muffle a povoľte prístup k mikrofónu.",
@@ -396,6 +420,14 @@
         "Ovládacie prvky pre Slack huddle sú v malom okne, ktoré sa ľahko stratí za inými aplikáciami, a skratka na stlmenie funguje len vtedy, keď je Slack v popredí.",
         "Muffle stlmí mikrofón pre Slack aj každú ďalšiu aplikáciu jedinou skratkou alebo stlačením AirPods, nech už na Macu pracujete kdekoľvek."
       ],
+      "native": {
+        "title": "Vlastné skratky Slacku pre huddle",
+        "items": [
+          "Command-Shift-Medzerník vás v huddle stlmí a znova zapne, keď je Slack v popredí.",
+          "Command-Shift-H huddle spustí, pripojí vás k nemu alebo ho opustí.",
+          "Slack nemá kláves, ktorý by ste pri hovorení držali."
+        ]
+      },
       "steps_title": "Stlmenie hovoru huddle odkiaľkoľvek",
       "steps": [
         "Nainštalujte Muffle a povoľte prístup k mikrofónu.",
@@ -431,6 +463,15 @@
         "Funkcia push to talk v aplikácii Discord vyžaduje na Macu dodatočné oprávnenia a v prehliadači nefunguje. Ak sa navyše pripájate na hovory cez Google Meet alebo Zoom, pre každú aplikáciu musíte používať inú klávesovú skratku.",
         "Muffle vám dá jednu skratku pre všetky. Ťuknutím mikrofón stlmíte, podržaním hovoríte, alebo jednoducho stlačte svoje AirPods."
       ],
+      "native": {
+        "title": "Vlastné skratky Discordu na stlmenie na Macu",
+        "items": [
+          "Command-Shift-M vás stlmí a znova zapne. Command-Shift-D vypne váš mikrofón aj zvuk, ktorý počujete.",
+          "Ak si chcete vybrať vlastné klávesy, otvorte Používateľské nastavenia, potom časť s klávesovými skratkami, a pridajte kláves na prepnutie stlmenia, na push to talk alebo na stlmenie počas držania.",
+          "Skôr než jeho klávesy začnú fungovať v iných aplikáciách, Discord požiada o ďalšie povolenie v Systémových nastaveniach v časti Súkromie a bezpečnosť.",
+          "V prehliadači fungujú klávesy Discordu iba vtedy, keď je jeho karta v popredí."
+        ]
+      },
       "steps_title": "Nastavenie push to talk pre Discord",
       "steps": [
         "Nainštalujte Muffle a povoľte prístup k mikrofónu.",
@@ -485,6 +526,10 @@
         {
           "q": "Dá sa Webex stlmiť cez AirPods?",
           "a": "Áno, počas stretnutia stačí stlačiť stopku. Klávesová skratka funguje s ľubovoľným headsetom."
+        },
+        {
+          "q": "Aká je skratka Webexu na stlmenie na Macu?",
+          "a": "Command-Shift-M vás stlmí a znova zapne, keď je Webex v popredí. Skratka Muffle funguje z akejkoľvek aplikácie."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Čoraz viac hovorov prebieha v prehliadači: Google Meet, webový Microsoft Teams, virtuálne kancelárie ako SoWork a Gather, Whereby či Jitsi. Každá služba má vlastné tlačidlo a skratku, ktoré fungujú len vtedy, keď máte otvorenú danú kartu.",
         "Prehliadače navyše na Macu ignorujú stlačenie AirPods na stlmenie. Muffle toto stlačenie zachytí, prípadne použijete globálnu skratku, a mikrofón sa stlmí pre všetky karty naraz."
       ],
+      "native": {
+        "title": "Čo dokáže samotný prehliadač",
+        "items": [
+          "Každá stránka na hovory má vlastný kláves na stlmenie, napríklad Command-D v Google Meet. Funguje iba vtedy, keď je daná karta v popredí.",
+          "Stlmenie karty vypne iba to, čo počujete vy. Váš mikrofón zostáva zapnutý.",
+          "macOS zobrazuje v lište ponúk oranžovú bodku, kým karta používa váš mikrofón, takže si to môžete kedykoľvek overiť."
+        ]
+      },
       "steps_title": "Stlmenie ľubovoľného webového hovoru",
       "steps": [
         "Nainštalujte Muffle a povoľte prístup k mikrofónu.",
@@ -559,6 +612,18 @@
         "macOS má kláves na diktovanie, no žiadny na stlmenie mikrofónu. Každá aplikácia na hovory má vlastnú skratku, ktorá funguje len vtedy, keď máte dané okno v popredí.",
         "Muffle pridáva jednu klávesovú skratku, ktorá vypína priamo mikrofón vo všetkých aplikáciách naraz. Predvolená skratka je Control-Option-M a môžete si vybrať ľubovoľnú kombináciu."
       ],
+      "native": {
+        "title": "Vlastná skratka na stlmenie v aplikácii Skratky",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Otvorte aplikáciu Skratky. V jej nastaveniach v časti Rozšírené zapnite možnosť, ktorá povoľuje spúšťanie skriptov.",
+          "Vytvorte novú skratku, pridajte akciu, ktorá spúšťa AppleScript, a nahraďte jej text týmto skriptom. Prepína vstupnú úroveň medzi nulou a 75.",
+          "Otvorte podrobnosti skratky a pridajte k nej klávesovú skratku.",
+          "Je to zadarmo a funguje to v každej aplikácii. Obmedzenia: nič neukazuje, že ste stlmení, vaša pôvodná úroveň sa stratí a aplikácie na hovory, ktoré úroveň samy upravujú, to môžu vrátiť späť."
+        ]
+      },
       "steps_title": "Stlmenie jednou skratkou",
       "steps": [
         "Nainštalujte si Muffle.",
@@ -670,6 +735,16 @@
         "Funkcia push to talk vás necháva stlmených, kým nepodržíte kláves. Je to najjednoduchší spôsob, ako nevydávať nežiaduce zvuky na veľkých stretnutiach alebo v hlučných miestnostiach, no podporuje ju len málo aplikácií a každá používa iný kláves.",
         "Muffle pridáva funkciu push to talk do každej aplikácie na Macu. V Nastaveniach vyberte „Stlačením hovoriť“, podržaním skratky hovorte a jej uvoľnením sa znova stlmíte."
       ],
+      "native": {
+        "title": "Aplikácie s vlastným push to talk",
+        "items": [
+          "Zoom: podržte Medzerník, keď túto možnosť zapnete v nastaveniach zvuku Zoomu.",
+          "Google Meet: podržte Medzerník, keď push to talk zapnete v nastaveniach zvuku Meetu.",
+          "Microsoft Teams: podržte Option-Medzerník, keď skratku na zrušenie stlmenia zapnete v nastaveniach súkromia Teams.",
+          "Discord: podržte kláves, ktorý ste si nastavili v časti s klávesovými skratkami.",
+          "Každá funguje iba vo vlastnej aplikácii a väčšina iba vtedy, keď je táto aplikácia v popredí."
+        ]
+      },
       "steps_title": "Ako používať push to talk",
       "steps": [
         "Nainštalujte si Muffle.",
@@ -701,6 +776,15 @@
         "Mnohé aplikácie na hovory samovoľne upravujú vstupnú úroveň pomocou automatického vyrovnávania hlasitosti. Nastavíte si optimálnu úroveň v Systémových nastaveniach, pripojíte sa na hovor v Google Meet a o pár minút je posuvník posunutý a ostatní vás počujú príliš potichu alebo skreslene.",
         "Muffle dokáže úroveň mikrofónu uzamknúť. Ak ju akákoľvek aplikácia zmení, Muffle ju okamžite vráti späť."
       ],
+      "native": {
+        "title": "Vypnite to v každej aplikácii",
+        "items": [
+          "Zoom: otvorte Nastavenia, potom Zvuk a vypnite automatickú úpravu hlasitosti mikrofónu.",
+          "Microsoft Teams: otvorte Nastavenia, potom Zariadenia a vypnite automatickú úpravu citlivosti mikrofónu.",
+          "Discord: otvorte Používateľské nastavenia, potom Hlas a video a vypnite automatické riadenie zosilnenia.",
+          "Google Meet na to žiadny prepínač nemá. Tam je najjednoduchším riešením úroveň uzamknúť."
+        ]
+      },
       "steps_title": "Uzamknutie úrovne mikrofónu",
       "steps": [
         "Nainštalujte si Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Na Macu neexistuje vyhradený kláves na stlmenie mikrofónu. V závislosti od aplikácie a situácie máte niekoľko možností, no len niektoré z nich fungujú všade."
       ],
+      "native": {
+        "title": "Stlmenie iba pomocou macOS",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Otvorte Systémové nastavenia, potom Zvuk a Vstup. Vyberte svoj mikrofón a potiahnite posuvník vstupnej hlasitosti úplne doľava.",
+          "Alebo vložte tento riadok do Terminálu. Nastaví vstupnú úroveň na nulu.",
+          "Aby vás bolo znova počuť, potiahnite posuvník späť alebo spustite ten istý riadok so 75 namiesto 0.",
+          "Tým sa mení úroveň a nejde o skutočný vypínač. Na obrazovke nič neukazuje, že ste stlmení, niektoré mikrofóny zachytia zvuk aj na nule a aplikácie na hovory, ktoré úroveň samy upravujú, ju môžu znova zvýšiť."
+        ]
+      },
       "steps_title": "Vaše možnosti",
       "steps": [
         "Tlačidlo alebo skratka priamo v aplikácii na hovor. Funguje len v danej aplikácii a iba vtedy, keď je jej okno v popredí.",

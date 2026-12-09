@@ -4,12 +4,18 @@
     python3 site/check_content.py de      (or several: de fr it)
 
 Errors: missing or extra keys, different list lengths, changed guide slugs, em/en dashes.
+A language may leave out what build.py shows only once it is translated: the "native" part of a guide and the
+pages listed in build.EXTRA_PAGES. When it has them, they must match English like everything else.
 Warnings: page titles over 65 characters, descriptions over 160.
 """
 import json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 EN = json.load(open(os.path.join(HERE, "content", "en.json")))
+sys.path.insert(0, HERE)
+import build  # noqa: E402
+OPTIONAL = set(build.OWN_ONLY) | {key for key, _ in build.EXTRA_PAGES}
+SAME = {"code", "code_after", "ordered", "url", "by"}  # never translated
 
 
 def walk(en, tr, path, errors):
@@ -18,7 +24,11 @@ def walk(en, tr, path, errors):
             errors.append(f"{path}: expected an object"); return
         for key in en:
             if key not in tr:
-                errors.append(f"{path}.{key}: missing")
+                if key not in OPTIONAL and key not in SAME:
+                    errors.append(f"{path}.{key}: missing")
+            elif key in SAME:
+                if tr[key] != en[key]:
+                    errors.append(f"{path}.{key}: must stay as in English")
             else:
                 walk(en[key], tr[key], f"{path}.{key}", errors)
         for key in tr:

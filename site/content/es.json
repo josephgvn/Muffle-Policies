@@ -295,6 +295,14 @@
         "En un iPhone, pulsar la varilla de los AirPods silencia la llamada. En el Mac, Google Meet se ejecuta en Chrome, y Chrome no traslada esa pulsación a las páginas web. Pulsas, oyes un sonido de error y Meet sigue transmitiendo tu voz.",
         "Muffle soluciona esto en cada llamada de Meet. Recibe la pulsación de los AirPods directamente y silencia el micrófono de tu Mac, para que en Meet solo haya silencio aunque la pestaña esté en segundo plano."
       ],
+      "native": {
+        "title": "Las formas propias de Meet para silenciar",
+        "items": [
+          "Pulsa Comando-D para apagar o encender el micrófono. Solo funciona mientras la pestaña de Meet está en primer plano.",
+          "Mantén pulsado Espacio para hablar estando silenciado. Actívalo primero: en Meet, abre Configuración, luego Audio y activa Pulsar para hablar.",
+          "La pulsación de los AirPods no es una de ellas. Meet se ejecuta en el navegador, así que nunca recibe la pulsación."
+        ]
+      },
       "steps_title": "Silencia Google Meet con tus AirPods",
       "steps": [
         "Instala Muffle y permite el acceso al micrófono cuando te lo pida.",
@@ -323,9 +331,17 @@
       "description": "Silencia Zoom en tu Mac pulsando los AirPods o con un atajo global, aunque Zoom no esté en primer plano. Válido para la app y reuniones en el navegador.",
       "h1": "Cómo silenciar Zoom con los AirPods o un atajo en el Mac",
       "intro": [
-        "El atajo propio de Zoom, Comando-Mayúsculas-A, solo funciona mientras Zoom es la app en primer plano. Cuando estás tomando notas o compartiendo otra ventana, buscar el botón para silenciar te hace perder unos segundos incómodos.",
+        "El atajo propio de Zoom, Comando-Mayúsculas-A, solo funciona mientras Zoom es la app en primer plano, a menos que cambies un ajuste. Cuando estás tomando notas o compartiendo otra ventana, buscar el botón para silenciar te hace perder unos segundos incómodos.",
         "Muffle te ofrece un único control para silenciar Zoom y cualquier otra app: tus AirPods, un atajo global o la barra de menús. Silencia el micrófono directamente, por lo que funciona tanto en la app de Zoom como en videollamadas desde el navegador."
       ],
+      "native": {
+        "title": "Las formas propias de Zoom para silenciar en el Mac",
+        "items": [
+          "Comando-Mayúsculas-A te silencia y te vuelve a activar mientras Zoom está en primer plano.",
+          "Zoom puede hacer que ese atajo funcione también desde otras apps. Abre los ajustes de Zoom, luego Atajos de teclado, y marca la casilla junto al atajo para silenciar. Aun así, solo silencia Zoom.",
+          "Mantén pulsado Espacio para hablar estando silenciado. La opción está en los ajustes de Zoom, en Audio."
+        ]
+      },
       "steps_title": "Silencia Zoom desde cualquier lugar",
       "steps": [
         "Instala Muffle y permite el acceso al micrófono.",
@@ -361,6 +377,14 @@
         "El atajo de Teams, Comando-Mayúsculas-M, solo funciona cuando la ventana de Teams está activa. En una reunión sueles estar en otra parte: un documento, el navegador o una pantalla compartida.",
         "Muffle silencia tu micrófono desde cualquier lugar, tanto en la app de Teams como en Teams web. Pulsa tus AirPods, pulsa un solo atajo o haz clic en la barra de menús."
       ],
+      "native": {
+        "title": "Las formas propias de Teams para silenciar en el Mac",
+        "items": [
+          "Comando-Mayúsculas-M te silencia y te vuelve a activar mientras la ventana de Teams está activa.",
+          "Mantén pulsado Opción-Espacio para hablar estando silenciado. Actívalo primero: en Teams, abre Configuración, luego Privacidad y activa el atajo de teclado para reactivar el audio.",
+          "Los dos atajos son los mismos en Teams en la web, siempre que su pestaña esté en primer plano."
+        ]
+      },
       "steps_title": "Silencia Teams desde cualquier lugar",
       "steps": [
         "Instala Muffle y permite el acceso al micrófono.",
@@ -396,6 +420,14 @@
         "Los controles de los huddles de Slack se quedan en una ventana pequeña fácil de perder entre tus documentos, y su atajo para silenciar solo funciona cuando Slack está en primer plano.",
         "Muffle silencia tu micrófono en Slack y en cualquier otra app con un solo atajo o una pulsación de tus AirPods, estés donde estés en tu Mac."
       ],
+      "native": {
+        "title": "Los atajos propios de Slack para los huddles",
+        "items": [
+          "Comando-Mayúsculas-Espacio te silencia y te vuelve a activar en un huddle mientras Slack está en primer plano.",
+          "Comando-Mayúsculas-H inicia un huddle, te une a él o lo abandona.",
+          "Slack no tiene ninguna tecla que se mantenga pulsada para hablar."
+        ]
+      },
       "steps_title": "Silencia una llamada desde cualquier lugar",
       "steps": [
         "Instala Muffle y permite el acceso al micrófono.",
@@ -431,6 +463,15 @@
         "La función de pulsar para hablar de Discord necesita permisos adicionales en el Mac y no funciona en el navegador. Si además te unes a llamadas de Google Meet o Zoom, acabas con una tecla distinta para silenciar cada app.",
         "Muffle te ofrece una sola tecla para todas ellas. Tócala para silenciar, mantenla pulsada para hablar o pulsa tus AirPods."
       ],
+      "native": {
+        "title": "Los atajos propios de Discord para silenciar en el Mac",
+        "items": [
+          "Comando-Mayúsculas-M te silencia y te vuelve a activar. Comando-Mayúsculas-D te ensordece, lo que apaga tanto tu micrófono como tu sonido.",
+          "Para elegir tus propias teclas, abre Ajustes de usuario, luego Atajos de teclado, y añade un atajo para silenciar, para pulsar para hablar o para pulsar para silenciar.",
+          "Antes de que sus teclas funcionen en otras apps, Discord pide un permiso adicional en Ajustes del Sistema, en Privacidad y seguridad.",
+          "En un navegador, las teclas de Discord solo funcionan mientras su pestaña está en primer plano."
+        ]
+      },
       "steps_title": "Configurar pulsar para hablar en Discord",
       "steps": [
         "Instala Muffle y permite el acceso al micrófono.",
@@ -485,6 +526,10 @@
         {
           "q": "¿Puedo silenciar Webex con los AirPods?",
           "a": "Sí, pulsa la varilla durante la reunión. El atajo de teclado funciona con cualquier modelo de auriculares."
+        },
+        {
+          "q": "¿Cuál es el atajo de Webex para silenciar en el Mac?",
+          "a": "Comando-Mayúsculas-M te silencia y te vuelve a activar mientras Webex está en primer plano. El atajo de Muffle funciona desde cualquier app."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Cada vez se hacen más videollamadas en el navegador: Google Meet, Teams en la web, oficinas virtuales como SoWork y Gather, Whereby o Jitsi. Cada una tiene su propio botón y atajo para silenciar, y solo funcionan si esa pestaña está en primer plano.",
         "Los navegadores también ignoran la pulsación para silenciar de los AirPods en el Mac. Muffle aprovecha esa pulsación, o un único atajo global, y silencia el micrófono para todas las pestañas a la vez."
       ],
+      "native": {
+        "title": "Lo que el navegador puede hacer por sí solo",
+        "items": [
+          "Cada sitio de llamadas tiene su propia tecla para silenciar, como Comando-D en Google Meet. Solo funciona mientras esa pestaña está en primer plano.",
+          "Silenciar una pestaña solo apaga lo que tú oyes. Tu micrófono sigue encendido.",
+          "macOS muestra un punto naranja en la barra de menús mientras una pestaña usa tu micrófono, así que siempre puedes comprobarlo."
+        ]
+      },
       "steps_title": "Silenciar cualquier llamada web",
       "steps": [
         "Instala Muffle y permite el acceso al micrófono.",
@@ -559,6 +612,18 @@
         "macOS incluye una tecla para dictado, pero ninguna para silenciar el micro. Cada app de videollamadas tiene su propio atajo y solo funciona cuando la ventana está en primer plano.",
         "Muffle añade un atajo que silencia el micrófono directamente, en todas las apps a la vez. Por omisión es Control-Opción-M, pero puedes elegir cualquier combinación."
       ],
+      "native": {
+        "title": "Crea tu propio atajo para silenciar con la app Atajos",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Abre la app Atajos. En sus ajustes, en Avanzado, activa la opción que permite ejecutar scripts.",
+          "Crea un atajo nuevo, añade la acción que ejecuta AppleScript y sustituye su texto por este script. Cambia el nivel de entrada entre cero y 75.",
+          "Abre los detalles del atajo y añádele un atajo de teclado.",
+          "Es gratis y funciona en todas las apps. Los límites: nada indica que estás silenciado, tu nivel anterior se pierde y las apps de llamadas que ajustan el nivel pueden deshacerlo."
+        ]
+      },
       "steps_title": "Silencia con un solo atajo",
       "steps": [
         "Instala Muffle.",
@@ -670,6 +735,16 @@
         "La función de pulsar para hablar te mantiene silenciado hasta que mantienes pulsada una tecla. Es la forma más cómoda de evitar ruidos en reuniones de teletrabajo, pero muy pocas apps la ofrecen y cada una usa una tecla diferente.",
         "Muffle añade la función de pulsar para hablar a cualquier app de tu Mac. Elige «Pulsar para hablar» en Ajustes, mantén pulsado el atajo para hablar y suéltalo para volver a silenciar."
       ],
+      "native": {
+        "title": "Apps que tienen su propio pulsar para hablar",
+        "items": [
+          "Zoom: mantén pulsado Espacio, una vez activada la opción en los ajustes de audio de Zoom.",
+          "Google Meet: mantén pulsado Espacio, una vez activado Pulsar para hablar en los ajustes de audio de Meet.",
+          "Microsoft Teams: mantén pulsado Opción-Espacio, una vez activado el atajo para reactivar el audio en los ajustes de privacidad de Teams.",
+          "Discord: mantén pulsada una tecla que hayas definido en Atajos de teclado.",
+          "Cada uno funciona solo en su propia app, y la mayoría solo mientras esa app está en primer plano."
+        ]
+      },
       "steps_title": "Cómo usar pulsar para hablar",
       "steps": [
         "Instala Muffle.",
@@ -701,6 +776,15 @@
         "Muchas apps de llamadas ajustan el volumen de entrada por su cuenta mediante el control automático de ganancia. Ajustas un buen nivel en Ajustes del Sistema, entras en una llamada de Google Meet y, a los pocos minutos, el control se ha movido y te dicen que se te oye bajo o distorsionado.",
         "Muffle te permite bloquear el nivel del micrófono. En cuanto una app intenta modificarlo, Muffle lo devuelve al instante a su posición."
       ],
+      "native": {
+        "title": "Desactívalo en cada app",
+        "items": [
+          "Zoom: abre Configuración, luego Audio, y desactiva el ajuste automático del volumen del micrófono.",
+          "Microsoft Teams: abre Configuración, luego Dispositivos, y desactiva el ajuste automático de la sensibilidad del micrófono.",
+          "Discord: abre Ajustes de usuario, luego Voz y vídeo, y desactiva el control automático de ganancia.",
+          "Google Meet no tiene un interruptor para esto. Ahí, bloquear el nivel es la solución sencilla."
+        ]
+      },
       "steps_title": "Bloquea el nivel del micrófono",
       "steps": [
         "Instala Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "No hay ninguna tecla para silenciar el micrófono en el teclado del Mac. Según la app y la situación dispones de varias alternativas, pero solo algunas funcionan en todas partes."
       ],
+      "native": {
+        "title": "Silenciar solo con macOS",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Abre Ajustes del Sistema, luego Sonido y luego Entrada. Elige tu micrófono y arrastra Volumen de entrada del todo hacia la izquierda.",
+          "O pega esta línea en Terminal. Pone el nivel de entrada a cero.",
+          "Para que te vuelvan a oír, arrastra el regulador de nuevo o ejecuta la misma línea con 75 en lugar de 0.",
+          "Esto cambia un nivel y no es un interruptor de verdad. Nada en la pantalla indica que estás silenciado, algunos micrófonos siguen captando sonido a cero y las apps de llamadas que ajustan tu nivel pueden volver a subirlo."
+        ]
+      },
       "steps_title": "Tus opciones",
       "steps": [
         "El botón o atajo de la propia app de videollamada. Solo funciona dentro de esa app y únicamente mientras su ventana esté en primer plano.",

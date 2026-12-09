@@ -96,8 +96,22 @@ LANGS = {
 e = html.escape
 
 
+# Parts of a guide that a language shows only once it has its own translation, never as English text.
+OWN_ONLY = ("native",)
+# Pages that exist only in the languages that have their own text for them: (key in the content file, path).
+EXTRA_PAGES = (("compare", "mac-mic-mute-apps/"), ("about", "about/"))
+# path -> the languages that page exists in. Pages that are not listed exist in every language. load_content() fills it.
+PAGE_LANGS = {}
+
+
 def prefix(lang):
     return "" if lang == "en" else lang.lower() + "/"
+
+
+def page_languages(path, languages):
+    """The languages the page at this path exists in."""
+    only = PAGE_LANGS.get(path)
+    return languages if only is None else [code for code in languages if code in only]
 
 
 def merge(base, over):
@@ -108,7 +122,15 @@ def merge(base, over):
             out[key] = merge(out[key], value)
         elif isinstance(value, list) and key == "guides" and isinstance(out.get(key), list):
             by_slug = {g["slug"]: g for g in value if isinstance(g, dict) and "slug" in g}
-            out[key] = [merge(g, by_slug.get(g["slug"], {})) for g in out[key]]
+            guides = []
+            for g in out[key]:
+                own = by_slug.get(g["slug"], {})
+                merged = merge(g, own)
+                for part in OWN_ONLY:
+                    if part in merged and part not in own:
+                        del merged[part]
+                guides.append(merged)
+            out[key] = guides
         else:
             out[key] = value
     return out
@@ -116,13 +138,16 @@ def merge(base, over):
 
 def load_content():
     english = json.load(open(os.path.join(SITE, "content", "en.json")))
-    content = {}
+    content, own_keys = {}, {}
     for lang in LANGS:
         path = os.path.join(SITE, "content", f"{lang}.json")
         if lang == "en":
-            content[lang] = english
+            content[lang], own_keys[lang] = english, set(english)
         elif os.path.exists(path):
-            content[lang] = merge(english, json.load(open(path)))
+            own = json.load(open(path))
+            content[lang], own_keys[lang] = merge(english, own), set(own)
+    for key, path in EXTRA_PAGES:
+        PAGE_LANGS[path] = [lang for lang in content if key in own_keys[lang]]
     return content
 
 
@@ -255,15 +280,16 @@ def page(lang, c, path, title, description, body, jsonld, languages, not_found=F
     name, og_locale, direction = LANGS[lang]
     full = prefix(lang) + path
     base = base_for(path)
+    here = page_languages(path, languages)
     rel = f"{TARGETS[TARGET][0]}/" if not_found else "../" * full.count("/")
     url = f"{base}/{full}"
     alternates = "\n".join(
-        f'<link rel="alternate" hreflang="{code}" href="{base}/{prefix(code)}{path}">' for code in languages
+        f'<link rel="alternate" hreflang="{code}" href="{base}/{prefix(code)}{path}">' for code in here
     ) + f'\n<link rel="alternate" hreflang="x-default" href="{base}/{path}">'
     robots = "noindex" if not_found else "index, follow, max-image-preview:large, max-snippet:-1"
     head_links = "" if not_found else f'<link rel="canonical" href="{url}">\n{alternates}'
     og_alternates = "\n".join(
-        f'<meta property="og:locale:alternate" content="{LANGS[code][1]}">' for code in languages if code != lang
+        f'<meta property="og:locale:alternate" content="{LANGS[code][1]}">' for code in here if code != lang
     )
     og_image = f"{base}/{image(lang, 'og', 'png')}"
     home = f"{rel}{prefix(lang)}"
@@ -274,10 +300,13 @@ def page(lang, c, path, title, description, body, jsonld, languages, not_found=F
     spendry_links = "".join(f'<li><a href="{spendry[url]}">{e(spendry[text])}</a></li>'
                             for text, url in (("label", "home"), ("debt", "debt_url"), ("cc", "cc_url")))
     current = ' aria-current="page"'
+    # A language that doesn't have this page gets a link to its home page instead.
     lang_links = "\n".join(
-        f'<a href="{rel}{prefix(code)}{"" if not_found else path}" hreflang="{code}" lang="{code}"{current if code == lang else ""}>{e(LANGS[code][0])}</a>'
+        f'<a href="{rel}{prefix(code)}{"" if not_found or code not in here else path}" hreflang="{code}" lang="{code}"{current if code == lang else ""}>{e(LANGS[code][0])}</a>'
         for code in languages
     )
+    extra_links = "".join(f'<li><a href="{home}{extra}">{e(c[key]["nav"])}</a></li>'
+                          for key, extra in EXTRA_PAGES if lang in PAGE_LANGS.get(extra, ()))
     ld = "\n".join(f'<script type="application/ld+json">{json.dumps(item, ensure_ascii=False)}</script>' for item in jsonld)
     store_banner = f'<meta name="apple-itunes-app" content="app-id={app_store_id()}">\n' if app_store_id() else ""
     analytics = (
@@ -344,7 +373,7 @@ def page(lang, c, path, title, description, body, jsonld, languages, not_found=F
 {body.replace("{REL}", rel).replace("{HOME}", home)}
 <footer><div class="wrap">
 <div class="cols">
-<div><h4>{e(c['footer']['product'])}</h4><ul><li><a href="{home}">{e(c['nav']['home'])}</a></li><li><a href="{home}guides/">{e(c['footer']['guides'])}</a></li><li><a href="{home}support/">{e(c['footer']['support'])}</a></li><li><a href="{home}privacy/">{e(c['footer']['privacy'])}</a></li><li><a href="mailto:{SUPPORT_EMAIL}">{e(c['footer']['contact'])}</a></li></ul></div>
+<div><h4>{e(c['footer']['product'])}</h4><ul><li><a href="{home}">{e(c['nav']['home'])}</a></li><li><a href="{home}guides/">{e(c['footer']['guides'])}</a></li>{extra_links}<li><a href="{home}support/">{e(c['footer']['support'])}</a></li><li><a href="{home}privacy/">{e(c['footer']['privacy'])}</a></li><li><a href="mailto:{SUPPORT_EMAIL}">{e(c['footer']['contact'])}</a></li></ul></div>
 <div><h4>{e(c['footer']['guides'])}</h4><ul>{guides_links}</ul></div>
 <div><h4>Spendry</h4><ul>{spendry_links}</ul></div>
 <div class="wide"><h4>{e(c['footer']['language'])}</h4><div class="langs">{lang_links}</div></div>
@@ -358,9 +387,17 @@ def page(lang, c, path, title, description, body, jsonld, languages, not_found=F
     return html.replace(f'href="{e(APP_STORE_URL)}"', f'href="{e(store_link(path))}"')
 
 
+# The same three things are named on every page, so search engines and AI assistants read them as one.
+APP_ID, ORG_ID, SITE_ID = NEW_BASE + "/#app", NEW_BASE + "/#organization", NEW_BASE + "/#website"
+# Update these two when a new version is on the App Store (and the version rows in content/en.json, under "about").
+VERSION = "1.0"
+RELEASED = "2026-10-07"
+
+
 def organization_ld():
-    return {"@type": "Organization", "name": "Muffle", "url": NEW_BASE + "/",
-            "logo": {"@type": "ImageObject", "url": f"{NEW_BASE}/assets/icon-180.png"}, "email": SUPPORT_EMAIL}
+    return {"@type": "Organization", "@id": ORG_ID, "name": "Muffle", "url": NEW_BASE + "/",
+            "logo": {"@type": "ImageObject", "url": f"{NEW_BASE}/assets/icon-180.png"}, "email": SUPPORT_EMAIL,
+            "sameAs": [APP_STORE_URL]}
 
 
 def app_ld(lang, c, url):
@@ -370,7 +407,9 @@ def app_ld(lang, c, url):
     data = {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
+        "@id": APP_ID,
         "name": "Muffle",
+        "alternateName": "Muffle: Mic Mute Button",
         "operatingSystem": "macOS 14 or later",
         "applicationCategory": "UtilitiesApplication",
         "applicationSubCategory": "Productivity",
@@ -381,18 +420,34 @@ def app_ld(lang, c, url):
         "featureList": [f["title"] for f in c["features"]["items"]],
         "inLanguage": lang,
         "softwareRequirements": "macOS 14 Sonoma or later",
-        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+        "softwareVersion": VERSION,
+        "datePublished": RELEASED,
+        # Free to download and to try; one payment unlocks it. Both are true, so both are stated.
+        "offers": [
+            {"@type": "Offer", "name": "Free trial", "price": "0", "priceCurrency": "USD",
+             "description": "Free to download. Every feature is free for 3 days.",
+             "availability": "https://schema.org/InStock", "url": APP_STORE_URL},
+            {"@type": "Offer", "name": "One-time purchase", "price": PRICE_US.replace("US$", ""), "priceCurrency": "USD",
+             "description": "Unlocks Muffle for good after the trial. No subscription. United States price; "
+                            "the App Store shows the price in other currencies.",
+             "availability": "https://schema.org/InStock", "url": APP_STORE_URL},
+        ],
+        "isAccessibleForFree": False,
+        "author": organization_ld(),
         "publisher": organization_ld(),
+        "isPartOf": {"@id": SITE_ID},
     }
     if APP_STORE_URL:
-        data["downloadUrl"] = APP_STORE_URL
+        data["downloadUrl"] = data["installUrl"] = APP_STORE_URL
+        data["sameAs"] = [APP_STORE_URL]
     return data
 
 
 def website_ld(lang, c):
     # Google takes the site name from this, on the home page at the root. Every language points at the same site.
-    return {"@context": "https://schema.org", "@type": "WebSite", "name": "Muffle", "alternateName": ["Muffle for Mac", "Muffle Mic Mute"],
-            "url": f"{NEW_BASE}/", "description": c["meta"]["home_description"], "publisher": organization_ld()}
+    return {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE_ID, "name": "Muffle",
+            "alternateName": ["Muffle for Mac", "Muffle Mic Mute"], "url": f"{NEW_BASE}/", "inLanguage": lang,
+            "description": c["meta"]["home_description"], "publisher": organization_ld(), "about": {"@id": APP_ID}}
 
 
 FILM_DATE = "2026-10-01T12:00:00+03:00"
@@ -681,6 +736,58 @@ def guide_table(g):
             f'<tbody>{rows}</tbody></table></div>\n<p class="keys-note reveal">{e(t["note"])}</p>')
 
 
+def guide_native(g):
+    """What the call app or macOS can do by itself: a heading and a list (numbered when it is a recipe), with an
+    optional script to copy under one of the items. A language shows it once it has its own translation."""
+    n = g.get("native")
+    if not n:
+        return ""
+
+    def code(i):
+        if n.get("code") and n.get("code_after") == i + 1:
+            return f'<pre class="code" dir="ltr"><code>{e(n["code"])}</code></pre>'
+        return ""
+
+    if n.get("ordered"):
+        rows = "".join(f'<li class="reveal"><span class="step-num">{i + 1}</span><div><p>{e(t)}</p>{code(i)}</div></li>'
+                       for i, t in enumerate(n["items"]))
+        body = f'<ol class="how-steps compact">{rows}</ol>'
+    else:
+        rows = "".join(f'<li class="reveal">{e(t)}{code(i)}</li>' for i, t in enumerate(n["items"]))
+        body = f'<ul class="tips">{rows}</ul>'
+    return f'<h2 class="reveal">{e(n["title"])}</h2>\n{body}'
+
+
+# The guides to offer under each guide, closest topic first. A guide without an entry gets the next ones in the list.
+RELATED = {
+    "mute-google-meet-with-airpods": ["mute-browser-calls", "airpods-mute-not-working-on-mac", "mute-shortcuts-mac", "airpods-sound-quality-mac-calls"],
+    "mute-zoom-with-airpods": ["mute-shortcuts-mac", "push-to-talk-on-mac", "airpods-mute-not-working-on-mac", "stop-apps-changing-mic-volume"],
+    "mute-microsoft-teams-with-airpods": ["mute-shortcuts-mac", "push-to-talk-on-mac", "airpods-mute-not-working-on-mac", "youre-muted-reminder"],
+    "mute-slack-huddles": ["mute-shortcuts-mac", "mute-discord-on-mac", "youre-muted-reminder", "mute-microphone-keyboard-shortcut-mac"],
+    "mute-discord-on-mac": ["push-to-talk-on-mac", "mute-shortcuts-mac", "stop-apps-changing-mic-volume", "mute-microphone-keyboard-shortcut-mac"],
+    "mute-webex-on-mac": ["mute-zoom-with-airpods", "mute-microsoft-teams-with-airpods", "mute-microphone-keyboard-shortcut-mac", "youre-muted-reminder"],
+    "mute-browser-calls": ["mute-google-meet-with-airpods", "airpods-mute-not-working-on-mac", "mute-microphone-on-mac", "voice-isolation-mac"],
+    "airpods-mute-not-working-on-mac": ["mute-google-meet-with-airpods", "airpods-sound-quality-mac-calls", "mute-browser-calls", "mute-microphone-on-mac"],
+    "mute-microphone-keyboard-shortcut-mac": ["mute-shortcuts-mac", "push-to-talk-on-mac", "mute-microphone-on-mac", "mute-discord-on-mac"],
+    "mute-shortcuts-mac": ["mute-microphone-keyboard-shortcut-mac", "push-to-talk-on-mac", "mute-zoom-with-airpods", "mute-microsoft-teams-with-airpods"],
+    "push-to-talk-on-mac": ["mute-discord-on-mac", "mute-microphone-keyboard-shortcut-mac", "mute-shortcuts-mac", "mute-zoom-with-airpods"],
+    "stop-apps-changing-mic-volume": ["airpods-sound-quality-mac-calls", "voice-isolation-mac", "mute-microphone-on-mac", "mute-discord-on-mac"],
+    "mute-microphone-on-mac": ["mute-microphone-keyboard-shortcut-mac", "mute-shortcuts-mac", "airpods-mute-not-working-on-mac", "youre-muted-reminder"],
+    "youre-muted-reminder": ["mute-microphone-on-mac", "mute-microphone-keyboard-shortcut-mac", "mute-google-meet-with-airpods", "voice-isolation-mac"],
+    "airpods-sound-quality-mac-calls": ["voice-isolation-mac", "airpods-mute-not-working-on-mac", "stop-apps-changing-mic-volume", "mute-google-meet-with-airpods"],
+    "voice-isolation-mac": ["airpods-sound-quality-mac-calls", "stop-apps-changing-mic-volume", "youre-muted-reminder", "mute-microphone-on-mac"],
+}
+
+
+def related_guides(c, g):
+    """Four more guides: the ones picked for this guide, then the next ones in the list."""
+    by_slug = {o["slug"]: o for o in c["guides"]}
+    picked = [by_slug[slug] for slug in RELATED.get(g["slug"], []) if slug in by_slug and slug != g["slug"]]
+    others = [o for o in c["guides"] if o["slug"] != g["slug"] and o not in picked]
+    start = c["guides"].index(g) % len(others)
+    return (picked + others[start:] + others[:start])[:4]
+
+
 def guide_page(lang, c, g, languages):
     labels = c["guide_labels"]
     gbase = base_for(f"guides/{g['slug']}/")
@@ -688,9 +795,7 @@ def guide_page(lang, c, g, languages):
     intro = "\n".join(f'<p class="reveal">{e(p)}</p>' for p in g["intro"])
     steps = "".join(f'<li class="reveal"><span class="step-num">{i + 1}</span><p>{e(s)}</p></li>' for i, s in enumerate(g["steps"]))
     tips = "".join(f'<li class="reveal">{e(t)}</li>' for t in g["tips"])
-    others = [o for o in c["guides"] if o["slug"] != g["slug"]]
-    start = c["guides"].index(g) % len(others)
-    related = (others[start:] + others[:start])[:4]
+    related = related_guides(c, g)
     visual = GUIDE_IMAGE.get(g["slug"], "ui-panel-live")
     body = f"""<main class="article">
 <header class="article-head wrap narrow">
@@ -700,6 +805,7 @@ def guide_page(lang, c, g, languages):
 <div class="wrap narrow prose">
 {intro}
 {guide_table(g)}
+{guide_native(g)}
 <aside class="cta-box reveal"><img src="{{REL}}assets/icon-64.png?v={ASSET_VERSION}" alt="" width="44" height="44"><strong>{e(labels['try'])}</strong>{download_button(c, lang=lang)}</aside>
 <h2 class="reveal">{e(g['steps_title'])}</h2>
 <ol class="how-steps compact">{steps}</ol>
@@ -721,7 +827,8 @@ def guide_page(lang, c, g, languages):
             "@context": "https://schema.org", "@type": "TechArticle", "headline": g["h1"], "description": g["description"],
             "inLanguage": lang, "url": url, "mainEntityOfPage": url, "image": image_url,
             "dateModified": BUILD_DATE, "author": organization_ld(), "publisher": organization_ld(),
-            "about": {"@type": "SoftwareApplication", "name": "Muffle", "operatingSystem": "macOS"},
+            "about": {"@type": "SoftwareApplication", "@id": APP_ID, "name": "Muffle", "operatingSystem": "macOS"},
+            "isPartOf": {"@id": SITE_ID},
         },
         {
             "@context": "https://schema.org", "@type": "HowTo", "name": g["h1"], "description": g["description"],
@@ -773,6 +880,133 @@ def privacy_page(lang, c, languages, path="privacy/"):
     return page(lang, c, path, p["title"], p["description"], body, [], languages)
 
 
+def crumbs_ld(lang, name, url):
+    return {
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Muffle", "item": f"{base_for('')}/{prefix(lang)}"},
+            {"@type": "ListItem", "position": 2, "name": name, "item": url},
+        ],
+    }
+
+
+def compare_page(lang, c, languages):
+    """Mic mute apps for Mac, side by side. Every fact comes from the apps' own Mac App Store pages (see the page's
+    date); the text and the table live in the content file under "compare"."""
+    p = c["compare"]
+    path = "mac-mic-mute-apps/"
+    url = f"{base_for(path)}/{prefix(lang)}{path}"
+    t = p["table"]
+    head = "".join(f'<th scope="col">{e(cell)}</th>' for cell in t["head"])
+    rows = "".join(f'<tr><th scope="row">{e(row[0])}</th>' + "".join(f"<td>{e(cell)}</td>" for cell in row[1:]) + "</tr>"
+                   for row in t["rows"])
+    intro = "\n".join(f'<p class="reveal">{e(x)}</p>' for x in p["intro"])
+    choose = "".join(f'<li class="reveal">{e(x)}</li>' for x in p["choose"])
+    differ = "".join(f'<li class="reveal">{e(x)}</li>' for x in p["muffle"])
+
+    def app(a):
+        by = f' <span class="muted">{e(a["by"])}</span>' if a.get("by") else ""
+        link = (f' <a href="{e(a["url"])}" rel="noopener">{e(p["store_link"])}</a>' if a.get("url")
+                else f' <a href="{e(APP_STORE_URL)}">{e(p["store_link"])}</a>')
+        return f'<h3 class="reveal">{e(a["name"])}{by}</h3>\n<p class="reveal">{e(a["text"])}{link}</p>'
+
+    apps = "\n".join(app(a) for a in p["apps"])
+    body = f"""<main class="article">
+<header class="article-head wrap narrow">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{HOME}}">Muffle</a><span>›</span>{e(p['nav'])}</nav>
+<h1 class="headline reveal">{e(p['h1'])}</h1>
+<p class="muted reveal">{e(p['updated'])}</p>
+</header>
+<div class="wrap narrow prose flush">
+{intro}
+<h2 class="reveal">{e(t['title'])}</h2>
+</div>
+<div class="wrap">
+<div class="keys wide reveal" role="region" aria-label="{e(t['title'])}" tabindex="0"><table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>
+<p class="keys-note reveal">{e(t['note'])}</p>
+</div>
+<div class="wrap narrow prose">
+<h2 class="reveal">{e(p['choose_title'])}</h2>
+<ul class="tips">{choose}</ul>
+<h2 class="reveal">{e(p['muffle_title'])}</h2>
+<ul class="tips">{differ}</ul>
+<aside class="cta-box reveal"><img src="{{REL}}assets/icon-64.png?v={ASSET_VERSION}" alt="" width="44" height="44"><strong>{e(c['guide_labels']['try'])}</strong>{download_button(c, lang=lang)}</aside>
+<h2 class="reveal">{e(p['apps_title'])}</h2>
+{apps}
+<h2 class="reveal">{e(c['guide_labels']['faq'])}</h2>
+{faq_html(p['faq'])}
+</div>
+</main>"""
+    listed = [
+        {"@type": "ListItem", "position": i + 1,
+         "item": {"@type": "SoftwareApplication", "name": a["name"], "operatingSystem": "macOS",
+                  "applicationCategory": "UtilitiesApplication", "url": a["url"] or APP_STORE_URL}
+                 | ({"@id": APP_ID} if not a["url"] else {})}
+        for i, a in enumerate(p["apps"])
+    ]
+    ld = [
+        {"@context": "https://schema.org", "@type": "Article", "headline": p["h1"], "description": p["description"],
+         "inLanguage": lang, "url": url, "mainEntityOfPage": url, "image": f"{base_for(path)}/{image(lang, 'og', 'png')}",
+         "dateModified": BUILD_DATE, "author": organization_ld(), "publisher": organization_ld(), "isPartOf": {"@id": SITE_ID}},
+        {"@context": "https://schema.org", "@type": "ItemList", "name": p["h1"], "numberOfItems": len(listed),
+         "itemListElement": listed},
+        faq_ld(p["faq"]),
+        crumbs_ld(lang, p["nav"], url),
+    ]
+    return page(lang, c, path, p["title"], p["description"], body, ld, languages)
+
+
+def about_page(lang, c, languages):
+    """The fact sheet: what Muffle is, the facts people and AI assistants ask for, and images for the press."""
+    p = c["about"]
+    path = "about/"
+    url = f"{base_for(path)}/{prefix(lang)}{path}"
+    facts = "".join(f'<tr><th scope="row">{e(k)}</th><td>{e(v)}</td></tr>' for k, v in p["facts"])
+    facts += f'<tr><th scope="row">{e(p["store_label"])}</th><td><a href="{e(APP_STORE_URL)}">apps.apple.com</a></td></tr>'
+    facts += f'<tr><th scope="row">{e(p["contact_label"])}</th><td><a href="mailto:{SUPPORT_EMAIL}">{SUPPORT_EMAIL}</a></td></tr>'
+
+    def sections(items):
+        return "\n".join(f'<h2 class="reveal">{e(sec["h"])}</h2>' + "".join(f'<p class="reveal">{e(x)}</p>' for x in sec["p"])
+                         for sec in items)
+
+    features = "".join(f'<li class="reveal"><strong>{e(f["title"])}.</strong> {e(f["text"])}</li>' for f in c["features"]["items"])
+    files = ["assets/icon-180.png", image(lang, "og", "png"), image(lang, "ui-panel-live-light"),
+             image(lang, "ui-panel-live-dark"), image(lang, "ui-settings-general-light")]
+    press = "".join(f'<li><a href="{{REL}}{f}">{e(label)}</a></li>' for label, f in zip(p["press_files"], files))
+    more = (f'<li><a href="{{HOME}}guides/">{e(p["more_guides"])}</a></li>'
+            + (f'<li><a href="{{HOME}}mac-mic-mute-apps/">{e(p["more_compare"])}</a></li>'
+               if lang in PAGE_LANGS.get("mac-mic-mute-apps/", ()) else ""))
+    body = f"""<main class="article">
+<header class="article-head wrap narrow">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{HOME}}">Muffle</a><span>›</span>{e(p['nav'])}</nav>
+<h1 class="headline reveal">{e(p['h1'])}</h1>
+<p class="lead reveal">{e(p['lead'])}</p>
+</header>
+<div class="wrap narrow prose">
+<h2 class="reveal">{e(p['facts_title'])}</h2>
+<div class="keys facts reveal" role="region" aria-label="{e(p['facts_title'])}" tabindex="0"><table><tbody>{facts}</tbody></table></div>
+<aside class="cta-box reveal"><img src="{{REL}}assets/icon-64.png?v={ASSET_VERSION}" alt="" width="44" height="44"><strong>{e(c['guide_labels']['try'])}</strong>{download_button(c, lang=lang)}</aside>
+{sections(p['sections'])}
+<h2 class="reveal">{e(p['features_title'])}</h2>
+<ul class="tips">{features}</ul>
+{sections(p['after'])}
+<h2 class="reveal">{e(p['press_title'])}</h2>
+<p class="reveal">{e(p['press_text'])}</p>
+<ul class="tips">{press}</ul>
+<h2 class="reveal">{e(p['more_title'])}</h2>
+<ul class="tips">{more}</ul>
+</div>
+</main>"""
+    ld = [
+        {"@context": "https://schema.org", "@type": "AboutPage", "name": p["title"], "description": p["description"],
+         "url": url, "inLanguage": lang, "dateModified": BUILD_DATE, "isPartOf": {"@id": SITE_ID},
+         "about": {"@id": APP_ID}, "mainEntity": {"@id": APP_ID}, "publisher": organization_ld()},
+        app_ld(lang, c, f"{NEW_BASE}/{prefix(lang)}"),
+        crumbs_ld(lang, p["nav"], url),
+    ]
+    return page(lang, c, path, p["title"], p["description"], body, ld, languages)
+
+
 def llms_txt(c, languages):
     """A plain summary of the site for AI assistants and their crawlers (llmstxt.org): what Muffle is, the facts
     people ask about, and where each guide lives. English only; every page links to its other languages itself."""
@@ -780,6 +1014,7 @@ def llms_txt(c, languages):
     features = "\n".join(f"- {f['title']}: {f['text']}" for f in c["features"]["items"])
     faq = "\n".join(f"- {item['q']} {item['a']}" for item in c["faq"]["items"])
     codes = ", ".join(prefix(code).rstrip("/") for code in languages if code != "en")
+    facts = "\n".join(f"- {k}: {v}" for k, v in c["about"]["facts"])
     return f"""# Muffle
 
 > Muffle is a menu bar app for Mac that mutes your microphone in every app with a press of your AirPods or one keyboard shortcut. It turns the microphone itself off, so Google Meet, Zoom, Microsoft Teams, Slack, Discord and calls in any browser tab all hear silence.
@@ -789,6 +1024,9 @@ Muffle is made by an independent developer and sold on the Mac App Store. It nee
 - Mac App Store: {APP_STORE_URL}
 - Website: {NEW_BASE}/
 - Support: {SUPPORT_EMAIL}
+
+## Facts
+{facts}
 
 ## What Muffle does
 {features}
@@ -800,12 +1038,68 @@ Muffle is made by an independent developer and sold on the Mac App Store. It nee
 {guides}
 
 ## More
+- [About Muffle]({NEW_BASE}/about/): {c['about']['description']}
+- [Mic mute apps for Mac, compared]({NEW_BASE}/mac-mic-mute-apps/): {c['compare']['description']}
 - [Support]({base_for('support/')}/support/): {c['support']['description']}
 - [Privacy]({base_for('privacy/')}/privacy/): {c['privacy_page']['description']}
+- [Everything on this site as one text file]({NEW_BASE}/llms-full.txt)
 
 ## Languages
 English is at {NEW_BASE}/. Every page also exists in these languages, at {NEW_BASE}/<code>/: {codes}.
 """
+
+
+def llms_full_txt(c):
+    """Everything the English site says, as one Markdown file for AI assistants: the facts, every guide in full,
+    the comparison of mic mute apps, support and privacy."""
+    a, cmp = c["about"], c["compare"]
+
+    def table(head, rows):
+        return "\n".join(["| " + " | ".join(head) + " |", "|" + " --- |" * len(head)] + ["| " + " | ".join(r) + " |" for r in rows])
+
+    out = [f"# Muffle\n\n> {a['lead']}\n",
+           f"Source: {NEW_BASE}/ (the short version of this file is {NEW_BASE}/llms.txt). Last updated {BUILD_DATE}.\n",
+           f"## {a['facts_title']}\n" + "\n".join(f"- {k}: {v}" for k, v in a["facts"])
+           + f"\n- {a['store_label']}: {APP_STORE_URL}\n- {a['contact_label']}: {SUPPORT_EMAIL}\n"]
+    for sec in a["sections"] + a["after"]:
+        out.append(f"## {sec['h']}\n" + "\n\n".join(sec["p"]) + "\n")
+    out.append(f"## {a['features_title']}\n" + "\n".join(f"- {f['title']}: {f['text']}" for f in c["features"]["items"]) + "\n")
+    out.append(f"## {c['faq']['title']}\n" + "\n\n".join(f"### {i['q']}\n{i['a']}" for i in c["faq"]["items"]) + "\n")
+    out.append(f"# {cmp['h1']}\n\nPage: {NEW_BASE}/mac-mic-mute-apps/\n\n{cmp['updated']}\n\n" + "\n\n".join(cmp["intro"]) + "\n\n"
+               + table(cmp["table"]["head"], cmp["table"]["rows"]) + f"\n\n{cmp['table']['note']}\n\n"
+               + f"## {cmp['choose_title']}\n" + "\n".join(f"- {x}" for x in cmp["choose"]) + "\n\n"
+               + f"## {cmp['muffle_title']}\n" + "\n".join(f"- {x}" for x in cmp["muffle"]) + "\n\n"
+               + f"## {cmp['apps_title']}\n" + "\n".join(f"- {x['name']}{' (' + x['by'] + ')' if x['by'] else ''}: {x['text']}" for x in cmp["apps"]) + "\n\n"
+               + "\n\n".join(f"### {i['q']}\n{i['a']}" for i in cmp["faq"]) + "\n")
+    out.append("# Guides\n")
+    for g in c["guides"]:
+        part = [f"## {g['h1']}\n\nPage: {base_for('guides/')}/guides/{g['slug']}/\n\n" + "\n\n".join(g["intro"])]
+        if g.get("table"):
+            part.append(f"### {g['table']['title']}\n" + table(g["table"]["head"], g["table"]["rows"]) + f"\n\n{g['table']['note']}")
+        if g.get("native"):
+            n = g["native"]
+            lines = []
+            for i, item in enumerate(n["items"]):
+                lines.append(f"- {item}")
+                if n.get("code") and n.get("code_after") == i + 1:
+                    lines.append("\n```\n" + n["code"] + "\n```\n")
+            part.append(f"### {n['title']}\n" + "\n".join(lines))
+        part.append(f"### {g['steps_title']}\n" + "\n".join(f"{i + 1}. {step}" for i, step in enumerate(g["steps"])))
+        part.append("\n".join(f"- {tip}" for tip in g["tips"]))
+        part.append("\n\n".join(f"**{i['q']}** {i['a']}" for i in g["faq"]))
+        out.append("\n\n".join(part) + "\n")
+    s = c["support"]
+    out.append(f"# {s['h1']}\n\n" + "\n\n".join(f"## {sec['h']}\n" + "\n".join(f"- {i}" for i in sec["items"]) for sec in s["sections"])
+               + f"\n\n{s['contact_text']} {SUPPORT_EMAIL}\n")
+    pp = c["privacy_page"]
+    out.append(f"# {pp['h1']}\n\n{pp['updated']}\n\n{pp['intro']}\n\n"
+               + "\n\n".join(f"## {sec['h']}\n" + "\n\n".join(sec["p"]) for sec in pp["sections"]) + "\n")
+    return "\n".join(out)
+
+
+# AI assistants and their crawlers, named so that nobody has to guess whether they are welcome.
+AI_CRAWLERS = ("GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot",
+               "Perplexity-User", "Google-Extended", "Applebot-Extended", "Amazonbot", "CCBot", "meta-externalagent")
 
 
 def write(path, text):
@@ -846,7 +1140,8 @@ def sync_static():
 
 def site_paths(content):
     """Every page of the site, as its path without the language prefix."""
-    return ["", "guides/"] + [f"guides/{g['slug']}/" for g in content["en"]["guides"]] + ["support/", "privacy/"]
+    return (["", "guides/"] + [f"guides/{g['slug']}/" for g in content["en"]["guides"]] + ["support/", "privacy/"]
+            + [path for _, path in EXTRA_PAGES])
 
 
 def build(target, content, languages):
@@ -859,7 +1154,7 @@ def build(target, content, languages):
     for code in LANGS:
         if code != "en":
             shutil.rmtree(os.path.join(OUT, code.lower()), ignore_errors=True)
-    for folder in ("guides", "support", "privacy"):
+    for folder in ["guides", "support", "privacy"] + [path.strip("/") for _, path in EXTRA_PAGES]:
         shutil.rmtree(os.path.join(OUT, folder), ignore_errors=True)
 
     pages = 0
@@ -873,6 +1168,10 @@ def build(target, content, languages):
         write(at + "support/index.html", support_page(lang, c, languages))
         write(at + "privacy/index.html", privacy_page(lang, c, languages))
         pages += 4 + len(c["guides"])
+        for (_, path), make in zip(EXTRA_PAGES, (compare_page, about_page)):
+            if lang in PAGE_LANGS[path]:
+                write(at + path + "index.html", make(lang, c, languages))
+                pages += 1
     # Older links point to /privacy.html; send them to /privacy/.
     write("privacy.html", '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Muffle Privacy Policy</title>'
           f'<link rel="canonical" href="{base_for("privacy/")}/privacy/"><meta http-equiv="refresh" content="0; url=privacy/">'
@@ -883,9 +1182,10 @@ def build(target, content, languages):
     for path in site_paths(content):
         if base_for(path) != base:
             continue
-        for lang in languages:
+        here = page_languages(path, languages)
+        for lang in here:
             alternates = "".join(
-                f'<xhtml:link rel="alternate" hreflang="{code}" href="{base}/{prefix(code)}{path}"/>' for code in languages
+                f'<xhtml:link rel="alternate" hreflang="{code}" href="{base}/{prefix(code)}{path}"/>' for code in here
             )
             alternates += f'<xhtml:link rel="alternate" hreflang="x-default" href="{base}/{path}"/>'
             entries.append(f"<url><loc>{base}/{prefix(lang)}{path}</loc><lastmod>{BUILD_DATE}</lastmod>{alternates}</url>")
@@ -895,9 +1195,11 @@ def build(target, content, languages):
           + "\n".join(entries) + "\n</urlset>\n")
     write("CNAME", base.split("://", 1)[1] + "\n")  # GitHub Pages custom domain
     write("robots.txt", "# Search engines, AI assistants and their crawlers are all welcome.\n"
-          f"# A plain summary of the site for them: {base}/llms.txt\n"
+          f"# A plain summary of the site for them: {base}/llms.txt (everything in one file: {base}/llms-full.txt)\n"
+          + "".join(f"User-agent: {name}\n" for name in AI_CRAWLERS) + "Allow: /\nDisallow: /site/\n\n"
           f"User-agent: *\nAllow: /\nDisallow: /site/\n\nSitemap: {base}/sitemap.xml\n")
     write("llms.txt", llms_txt(content["en"], languages))
+    write("llms-full.txt", llms_full_txt(content["en"]))
     write("404.html", page("en", content["en"], "404.html", "Muffle", content["en"]["meta"]["home_description"],
                            '<main class="article"><header class="article-head wrap narrow center"><h1 class="display">404</h1>'
                            '<p><a class="more-link" href="{HOME}">Muffle</a></p></header></main>', [], languages,

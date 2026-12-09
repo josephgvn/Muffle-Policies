@@ -295,6 +295,14 @@
         "On an iPhone, pressing your AirPods stem mutes a call. On a Mac, Google Meet runs in Chrome, and Chrome doesn't pass that press to web pages. You press, hear an error chime, and Meet keeps sending your voice.",
         "Muffle fixes this for every Meet call. It receives the AirPods press itself and mutes your Mac's microphone, so Meet hears silence even when the tab is in the background."
       ],
+      "native": {
+        "title": "Meet's own ways to mute",
+        "items": [
+          "Press Command-D to turn your microphone off or on. It works only while the Meet tab is in front.",
+          "Hold Space to talk while muted. Turn it on first: in Meet, open Settings, then Audio, then Push to talk.",
+          "The AirPods press isn't one of them. Meet runs in the browser, so it never receives the press."
+        ]
+      },
       "steps_title": "Mute Google Meet with your AirPods",
       "steps": [
         "Install Muffle and allow microphone access when asked.",
@@ -323,9 +331,17 @@
       "description": "Mute Zoom on your Mac with an AirPods press or one global shortcut, even when Zoom isn't the active window. Works in the Zoom app and in the browser.",
       "h1": "How to mute Zoom with AirPods or a shortcut on a Mac",
       "intro": [
-        "Zoom's own shortcut, Command-Shift-A, only works while Zoom is the app in front. When you're taking notes or sharing another window, finding the mute button costs you a few awkward seconds.",
+        "Zoom's own shortcut, Command-Shift-A, works only while Zoom is the app in front, unless you change a setting. When you're taking notes or sharing another window, finding the mute button costs you a few awkward seconds.",
         "Muffle gives you one mute control for Zoom and every other app: your AirPods, a global shortcut, or the menu bar. It mutes the microphone itself, so it works in the Zoom app and in Zoom calls in the browser."
       ],
+      "native": {
+        "title": "Zoom's own ways to mute on a Mac",
+        "items": [
+          "Command-Shift-A mutes and unmutes you while Zoom is in front.",
+          "Zoom can make that shortcut work from other apps too. Open Zoom Settings, then Keyboard Shortcuts, and tick the box next to the mute shortcut. It still mutes Zoom only.",
+          "Hold Space to talk while muted. The option is in Zoom Settings, under Audio."
+        ]
+      },
       "steps_title": "Mute Zoom from anywhere",
       "steps": [
         "Install Muffle and allow microphone access.",
@@ -361,6 +377,14 @@
         "The Teams shortcut, Command-Shift-M, works only when the Teams window is active. In a meeting you're usually somewhere else: a document, a browser, a shared screen.",
         "Muffle mutes your microphone from anywhere, in the Teams app and in Teams on the web. Press your AirPods, press one shortcut, or click the menu bar."
       ],
+      "native": {
+        "title": "Teams' own ways to mute on a Mac",
+        "items": [
+          "Command-Shift-M mutes and unmutes you while the Teams window is active.",
+          "Hold Option-Space to talk while muted. Turn it on first: in Teams, open Settings, then Privacy, then Keyboard shortcut to unmute.",
+          "Both shortcuts are the same in Teams on the web, as long as its tab is in front."
+        ]
+      },
       "steps_title": "Mute Teams from anywhere",
       "steps": [
         "Install Muffle and allow microphone access.",
@@ -396,6 +420,14 @@
         "Slack's huddle controls live in a small window that's easy to lose behind your work, and its mute shortcut only works while Slack is in front.",
         "Muffle mutes your microphone for Slack and every other app with one shortcut or an AirPods press, wherever you are on your Mac."
       ],
+      "native": {
+        "title": "Slack's own shortcuts for huddles",
+        "items": [
+          "Command-Shift-Space mutes and unmutes you in a huddle while Slack is in front.",
+          "Command-Shift-H starts, joins or leaves a huddle.",
+          "Slack has no key that you hold to talk."
+        ]
+      },
       "steps_title": "Mute a huddle from anywhere",
       "steps": [
         "Install Muffle and allow microphone access.",
@@ -431,6 +463,15 @@
         "Discord's push to talk needs extra permissions on a Mac and doesn't work for Discord in the browser. If you also join Meet or Zoom calls, you end up with a different mute key for every app.",
         "Muffle gives you one key for all of them. Tap it to mute, hold it to talk, or press your AirPods."
       ],
+      "native": {
+        "title": "Discord's own mute shortcuts on a Mac",
+        "items": [
+          "Command-Shift-M mutes and unmutes you. Command-Shift-D deafens you, which turns off both your mic and your sound.",
+          "To choose your own keys, open User Settings, then Keybinds, and add a keybind for Toggle Mute, Push to Talk or Push to Mute.",
+          "Before its keys work in other apps, Discord asks for extra permission in System Settings, under Privacy & Security.",
+          "In a browser, Discord's keys work only while its tab is in front."
+        ]
+      },
       "steps_title": "Set up push to talk for Discord",
       "steps": [
         "Install Muffle and allow microphone access.",
@@ -485,6 +526,10 @@
         {
           "q": "Can I mute Webex with AirPods?",
           "a": "Yes, press the stem during the meeting. The keyboard shortcut works with any headset."
+        },
+        {
+          "q": "What is the Webex mute shortcut on a Mac?",
+          "a": "Command-Shift-M mutes and unmutes you while Webex is in front. Muffle's shortcut works from any app."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "More and more calls run in the browser: Google Meet, Teams on the web, virtual offices like SoWork and Gather, Whereby, Jitsi. Each has its own mute button and shortcut, and they only work while that tab is in front.",
         "Browsers also ignore the AirPods mute press on a Mac. Muffle takes the press, or one global shortcut, and mutes the microphone for every tab at once."
       ],
+      "native": {
+        "title": "What the browser itself can do",
+        "items": [
+          "Every call site has its own mute key, such as Command-D in Google Meet. It works only while that tab is in front.",
+          "Muting a tab only silences what you hear. Your microphone stays on.",
+          "macOS shows an orange dot in the menu bar while a tab is using your microphone, so you can always check."
+        ]
+      },
       "steps_title": "Mute any web call",
       "steps": [
         "Install Muffle and allow microphone access.",
@@ -559,6 +612,18 @@
         "macOS has a key for dictation but none for muting your mic. Every call app has its own shortcut, and each works only while that app is in front.",
         "Muffle adds one shortcut that mutes the microphone itself, in every app at once. The default is Control-Option-M, and you can pick any combination."
       ],
+      "native": {
+        "title": "Make your own mute shortcut with the Shortcuts app",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Open the Shortcuts app. In its Settings, under Advanced, turn on Allow Running Scripts.",
+          "Create a new shortcut, add the Run AppleScript action and replace its text with this script. It switches the input level between zero and 75.",
+          "Open the shortcut's details and choose Add Keyboard Shortcut.",
+          "It's free and it works in every app. The limits: nothing shows that you're muted, your old level is lost, and call apps that adjust the level can undo it."
+        ]
+      },
       "steps_title": "Mute with one shortcut",
       "steps": [
         "Install Muffle.",
@@ -670,6 +735,16 @@
         "Push to talk keeps you muted until you hold a key. It's the easiest way to stay quiet in big meetings or noisy rooms, yet only a few apps have it, and each uses a different key.",
         "Muffle adds push to talk to every app on your Mac. Choose Push to talk in Settings, hold the shortcut to speak, and let go to mute again."
       ],
+      "native": {
+        "title": "Apps with their own push to talk",
+        "items": [
+          "Zoom: hold Space, once the option is on in Zoom's audio settings.",
+          "Google Meet: hold Space, once Push to talk is on in Meet's audio settings.",
+          "Microsoft Teams: hold Option-Space, once the shortcut to unmute is on in the Teams privacy settings.",
+          "Discord: hold a key you set under Keybinds.",
+          "Each one works only in its own app, and most only while that app is in front."
+        ]
+      },
       "steps_title": "Use push to talk",
       "steps": [
         "Install Muffle.",
@@ -701,6 +776,15 @@
         "Many call apps adjust your input level on their own, a feature called automatic gain control. You set a good level in System Settings, join a Google Meet call, and a few minutes later the slider has moved and people say you sound quiet or distorted.",
         "Muffle can lock your mic level. When any app changes it, Muffle puts it back right away."
       ],
+      "native": {
+        "title": "Turn it off in each app",
+        "items": [
+          "Zoom: open Settings, then Audio, and turn off Automatically adjust microphone volume.",
+          "Microsoft Teams: open Settings, then Devices, and turn off Automatically adjust mic sensitivity.",
+          "Discord: open User Settings, then Voice & Video, and turn off Automatic Gain Control.",
+          "Google Meet has no switch for this. There, locking the level is the simple fix."
+        ]
+      },
       "steps_title": "Lock your mic level",
       "steps": [
         "Install Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "There's no mute key for the microphone on a Mac. Depending on the app and the moment you have a few options, and only some of them work everywhere."
       ],
+      "native": {
+        "title": "Mute with macOS alone",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Open System Settings, then Sound, then Input. Pick your microphone and drag Input volume all the way to the left.",
+          "Or paste this line into Terminal. It sets the input level to zero.",
+          "To be heard again, drag the slider back, or run the same line with 75 in place of 0.",
+          "This changes a level and is not a real switch. Nothing on screen shows that you're muted, some microphones still pick up sound at zero, and call apps that adjust your level can raise it again."
+        ]
+      },
       "steps_title": "Your options",
       "steps": [
         "The call app's own button or shortcut. It works only in that app, and only while that app is in front.",
@@ -933,5 +1028,312 @@
       }
     ],
     "contact": "Questions about privacy:"
+  },
+  "compare": {
+    "nav": "Mic mute apps compared",
+    "title": "Mic Mute Apps for Mac Compared: 8 Apps Side by Side",
+    "description": "Eight Mac apps that mute your microphone in every app, compared: price, AirPods support, global shortcut, push to talk and last update.",
+    "h1": "Mic mute apps for Mac, compared",
+    "updated": "Checked on December 9, 2026, against each app's page on the Mac App Store in the United States.",
+    "intro": [
+      "macOS has no key that mutes your microphone. A small group of menu bar apps adds one: they switch off the microphone itself, so every call app hears silence at once.",
+      "We make one of them, Muffle. To keep this page fair, every line below comes from what each app says about itself on its Mac App Store page. Where a page doesn't mention something, the table says so instead of guessing."
+    ],
+    "table": {
+      "title": "Side by side",
+      "head": [
+        "App",
+        "Price",
+        "AirPods press",
+        "Shortcut in every app",
+        "Push to talk",
+        "Last update",
+        "Needs"
+      ],
+      "rows": [
+        [
+          "Mic Drop",
+          "Free. US$5.00 once for shortcuts, push to talk and AirPods",
+          "Yes, paid",
+          "Yes, paid",
+          "Yes, paid",
+          "October 2026",
+          "macOS 14"
+        ],
+        [
+          "MicMute",
+          "Free shortcut. US$7.99 once for the rest",
+          "Not listed",
+          "Yes",
+          "Yes",
+          "September 2026",
+          "macOS 14"
+        ],
+        [
+          "MuteKey",
+          "Free, with tips",
+          "Not listed",
+          "Yes",
+          "Yes",
+          "October 2026",
+          "macOS 10.13"
+        ],
+        [
+          "Am I on Mute?",
+          "Free to download",
+          "Not listed",
+          "Yes",
+          "Yes",
+          "October 2026",
+          "macOS 13"
+        ],
+        [
+          "Float Mute",
+          "Free",
+          "Not listed",
+          "Yes",
+          "Yes",
+          "November 2026",
+          "macOS 14"
+        ],
+        [
+          "MuteMic",
+          "Free, with tips",
+          "Not listed",
+          "Yes",
+          "Yes",
+          "May 2026",
+          "macOS 14.2"
+        ],
+        [
+          "MicControl",
+          "US$2.99",
+          "Not listed",
+          "Yes",
+          "Yes",
+          "August 2023",
+          "macOS 10.15"
+        ],
+        [
+          "Muffle",
+          "Free for 3 days, then US$9.99 once",
+          "Yes",
+          "Yes",
+          "Yes",
+          "October 2026",
+          "macOS 14"
+        ]
+      ],
+      "note": "Prices are United States prices. “Not listed” means the app's store page doesn't mention it, and the app may still do it. Write to us if something here is out of date."
+    },
+    "choose_title": "How to choose",
+    "choose": [
+      "You only want one key that mutes every app: the free apps do this well. MuteKey, Float Mute and MuteMic cost nothing.",
+      "You want to mute with your AirPods: Mic Drop and Muffle are the two whose pages list an AirPods press.",
+      "You'd rather not give an app microphone access: MicMute, Float Mute and Am I on Mute? say they work without it. Muffle asks for it, because macOS only sends the AirPods press to apps that use the microphone. It never records.",
+      "You keep talking while muted: Muffle shows a “You're muted” reminder when you start to speak.",
+      "You want a big sign on screen: Mic Drop has a floating On Air window and Am I on Mute? has a floating button. Muffle has a mini controller and a glow around the screen."
+    ],
+    "muffle_title": "What only Muffle's page lists",
+    "muffle": [
+      "A “You're muted” reminder when you start talking while muted.",
+      "Muting you again after you stay quiet for a time you choose.",
+      "A lock on your mic level, so call apps can't change it.",
+      "Calls on autopilot: start every call muted, unmute when a call ends, and mute when the screen locks or your headset disconnects.",
+      "A suggestion for the best microphone in the room, so your AirPods keep full sound quality when it's quiet.",
+      "34 languages."
+    ],
+    "apps_title": "The apps, one by one",
+    "store_link": "See it on the Mac App Store",
+    "apps": [
+      {
+        "name": "Mic Drop",
+        "by": "Octopus Think",
+        "url": "https://apps.apple.com/us/app/id1489816366",
+        "text": "A menu bar mute with a long history: on the store since 2020 and updated often. Muting from the menu bar is free. One purchase adds the keyboard shortcut, push to talk, the AirPods press, a floating On Air window and Stream Deck support."
+      },
+      {
+        "name": "MicMute",
+        "by": "Nathan Ooley",
+        "url": "https://apps.apple.com/us/app/id6792921207",
+        "text": "One hotkey that mutes the input device, with a red or slashed mic in the menu bar and an optional large indicator on screen. It remembers the state of each microphone and doesn't ask for microphone permission."
+      },
+      {
+        "name": "MuteKey",
+        "by": "David Cheng",
+        "url": "https://apps.apple.com/us/app/id1509590766",
+        "text": "A free global hotkey with push to talk, a small on-screen display when you toggle, and a choice of which microphone to mute. On the store since 2020."
+      },
+      {
+        "name": "Am I on Mute?",
+        "by": "Alex Stewart",
+        "url": "https://apps.apple.com/us/app/id6758543736",
+        "text": "A floating mute button that stays above every app, even in full screen, with a pulse that shows your mic is picking up sound. It has push to talk and doesn't need microphone permission."
+      },
+      {
+        "name": "Float Mute",
+        "by": "Tikhon Ustinov",
+        "url": "https://apps.apple.com/us/app/id6785306993",
+        "text": "A free menu bar mute with a global hotkey, push to talk and a small floating widget. It comes in 9 languages and needs no microphone permission."
+      },
+      {
+        "name": "MuteMic",
+        "by": "Alail Ayesh",
+        "url": "https://apps.apple.com/us/app/id6766719423",
+        "text": "Two global hotkeys, one for mute and one for push to talk, plus a panel that shows which apps are using your microphone right now."
+      },
+      {
+        "name": "MicControl",
+        "by": "Eric Maciel",
+        "url": "https://apps.apple.com/us/app/id1608561751",
+        "text": "A paid hotkey app with push to talk, a floating indicator and quick switching of the default microphone from the menu bar."
+      },
+      {
+        "name": "Muffle",
+        "by": "",
+        "url": "",
+        "text": "Ours. It mutes with a press of your AirPods or one shortcut, reminds you when you talk while muted and can run your calls on autopilot. Every feature is free for 3 days."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the best mic mute app for Mac?",
+        "a": "It depends on how you want to mute. For a free key that works in every app, look at MuteKey, Float Mute or MuteMic. To mute with your AirPods, look at Mic Drop or Muffle. If you often talk while muted, Muffle is the one with a reminder."
+      },
+      {
+        "q": "Is there a free way to mute the microphone on a Mac?",
+        "a": "Yes. Several apps on this page are free, and you can also build a simple mute shortcut yourself with the Shortcuts app. Our keyboard shortcut guide shows how."
+      },
+      {
+        "q": "Does macOS have a built-in mic mute shortcut?",
+        "a": "No. macOS has a mute key for the speakers and none for the microphone. Call apps have their own keys, and each one works only inside that app."
+      },
+      {
+        "q": "Do these apps mute every app at once?",
+        "a": "Yes. All eight say they mute at the system level, so Zoom, Google Meet, Teams, Discord and the rest hear silence together."
+      },
+      {
+        "q": "Will the call app show me as muted?",
+        "a": "Usually not. These apps mute the microphone, not the button inside Zoom or Meet, so the call may still show your mic as on while everyone hears silence."
+      }
+    ]
+  },
+  "about": {
+    "nav": "About Muffle",
+    "title": "About Muffle: Facts, Price, Requirements and Press Kit",
+    "description": "What Muffle is, what it costs, what it needs and who makes it, with short descriptions, a fact sheet and images for anyone writing about it.",
+    "h1": "About Muffle",
+    "lead": "Muffle is a menu bar app for Mac that mutes your microphone in every app with a press of your AirPods or one keyboard shortcut.",
+    "facts_title": "Muffle at a glance",
+    "facts": [
+      [
+        "Name",
+        "Muffle. On the App Store: Muffle: Mic Mute Button"
+      ],
+      [
+        "What it is",
+        "A microphone mute button for the Mac menu bar"
+      ],
+      [
+        "Works with",
+        "Google Meet, Zoom, Microsoft Teams, Slack, Discord, Webex, FaceTime and calls in any browser"
+      ],
+      [
+        "Requires",
+        "macOS 14 Sonoma or later"
+      ],
+      [
+        "Price",
+        "Free to download. Every feature is free for 3 days, then a one-time purchase of US$9.99 (United States price). No subscription."
+      ],
+      [
+        "First released",
+        "October 7, 2026"
+      ],
+      [
+        "Current version",
+        "1.0"
+      ],
+      [
+        "Languages",
+        "34"
+      ],
+      [
+        "Download size",
+        "About 2 MB"
+      ],
+      [
+        "Category",
+        "Utilities"
+      ],
+      [
+        "Data collected",
+        "None. No account, no analytics, no tracking."
+      ],
+      [
+        "Made by",
+        "An independent developer, who also makes Spendry"
+      ],
+      [
+        "Website",
+        "muffleapp.com"
+      ]
+    ],
+    "store_label": "Mac App Store",
+    "contact_label": "Contact",
+    "sections": [
+      {
+        "h": "In one sentence",
+        "p": [
+          "Muffle mutes your Mac's microphone in every app with a press of your AirPods or one keyboard shortcut."
+        ]
+      },
+      {
+        "h": "In one paragraph",
+        "p": [
+          "On a Mac, every call app has its own mute button, and browsers ignore the AirPods mute press. Muffle adds one mute for everything. Press your AirPods stem or a shortcut and the microphone itself turns off, so Google Meet, Zoom, Teams, Slack, Discord and calls in any browser tab all hear silence. The menu bar icon turns red while you're muted, and a reminder appears if you start talking."
+        ]
+      },
+      {
+        "h": "How it works",
+        "p": [
+          "Muffle switches the input device off at the system level instead of pressing the mute button inside each app. That is why it works everywhere, and also why a call app may still show your mic as on while everyone hears silence.",
+          "To receive the AirPods press, Muffle keeps a silent connection to the microphone during calls, because macOS only sends the press to apps that are using the microphone. It never records, stores or sends audio."
+        ]
+      }
+    ],
+    "features_title": "What it can do",
+    "after": [
+      {
+        "h": "Version history",
+        "p": [
+          "1.0, October 7, 2026. First release on the Mac App Store."
+        ]
+      },
+      {
+        "h": "Who makes it",
+        "p": [
+          "Muffle is made by one independent developer, who also makes Spendry, a budgeting app for iPhone. The two apps are separate products."
+        ]
+      },
+      {
+        "h": "Other things called Muffle",
+        "p": [
+          "A few other products share the name. This Muffle is the mic mute button for Mac, listed on the Mac App Store as Muffle: Mic Mute Button, with its home at muffleapp.com."
+        ]
+      }
+    ],
+    "press_title": "Press kit",
+    "press_text": "You're welcome to use these images when you write about Muffle.",
+    "press_files": [
+      "App icon",
+      "Preview image",
+      "Menu bar panel, light",
+      "Menu bar panel, dark",
+      "Settings window"
+    ],
+    "more_title": "More",
+    "more_guides": "Guides for muting on a Mac",
+    "more_compare": "Mic mute apps for Mac, compared"
   }
 }

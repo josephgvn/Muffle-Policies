@@ -295,6 +295,14 @@
         "Na iPhonie naciśnięcie trzonka AirPods wycisza rozmowę. Na Macu Google Meet działa w Chrome, a Chrome nie przekazuje tego naciśnięcia do stron internetowych. Naciskasz słuchawkę, słyszysz dźwięk błędu, a Meet nadal przesyła Twój głos.",
         "Muffle rozwiązuje ten problem podczas każdego spotkania w Meet. Sam odbiera naciśnięcie AirPods i wycisza mikrofon Maca, więc w Meet panuje cisza, nawet gdy karta z konferencją działa w tle."
       ],
+      "native": {
+        "title": "Własne sposoby wyciszania w Meet",
+        "items": [
+          "Naciśnij Command-D, aby wyłączyć lub włączyć mikrofon. Działa to tylko wtedy, gdy karta z Meet jest na wierzchu.",
+          "Przytrzymaj Spację, aby mówić przy wyciszonym mikrofonie. Najpierw to włącz: w Meet otwórz Ustawienia, potem Dźwięk i włącz funkcję Naciśnij i mów.",
+          "Naciśnięcie AirPods do nich nie należy. Meet działa w przeglądarce, więc nigdy nie otrzymuje tego naciśnięcia."
+        ]
+      },
       "steps_title": "Wycisz Google Meet za pomocą AirPods",
       "steps": [
         "Zainstaluj Muffle i zezwól na dostęp do mikrofonu, gdy pojawi się monit.",
@@ -323,9 +331,17 @@
       "description": "Wycisz mikrofon w Zoom na Macu przez AirPods lub globalny skrót klawiszowy, nawet gdy okno jest w tle. Idealne rozwiązanie, gdy trwa praca zdalna i konferencja.",
       "h1": "Jak wyciszyć Zoom za pomocą AirPods lub skrótu na Macu",
       "intro": [
-        "Własny skrót programu Zoom, Command-Shift-A, działa tylko wtedy, gdy Zoom jest aktywną aplikacją na wierzchu. Kiedy robisz notatki lub udostępniasz inne okno, szukanie przycisku wyciszenia zabiera cenne sekundy.",
+        "Własny skrót programu Zoom, Command-Shift-A, działa tylko wtedy, gdy Zoom jest aktywną aplikacją na wierzchu, chyba że zmienisz jedno ustawienie. Kiedy robisz notatki lub udostępniasz inne okno, szukanie przycisku wyciszenia zabiera cenne sekundy.",
         "Muffle daje Ci jedno sterowanie wyciszeniem dla Zoom i każdej innej aplikacji: przez słuchawki AirPods, globalny skrót klawiszowy lub pasek menu. Wycisza sam mikrofon, więc działa w aplikacji Zoom oraz podczas rozmowy w przeglądarce."
       ],
+      "native": {
+        "title": "Własne sposoby wyciszania w Zoom na Macu",
+        "items": [
+          "Command-Shift-A wycisza cię i włącza dźwięk z powrotem, gdy Zoom jest na wierzchu.",
+          "Zoom potrafi sprawić, że ten skrót działa także z innych aplikacji. Otwórz ustawienia Zoom, potem Skróty klawiaturowe i zaznacz pole obok skrótu wyciszania. Nadal wycisza on tylko Zoom.",
+          "Przytrzymaj Spację, aby mówić przy wyciszonym mikrofonie. Ta opcja jest w ustawieniach Zoom, w sekcji Dźwięk."
+        ]
+      },
       "steps_title": "Wycisz Zoom z dowolnego miejsca",
       "steps": [
         "Zainstaluj Muffle i zezwól na dostęp do mikrofonu.",
@@ -361,6 +377,14 @@
         "Skrót Teams, Command-Shift-M, działa tylko wtedy, gdy okno Teams jest aktywne. Podczas spotkania zwykle przeglądasz coś innego: dokument, przeglądarkę lub udostępniany ekran.",
         "Muffle wycisza mikrofon z dowolnego miejsca, w aplikacji Teams i w Teams w przeglądarce. Naciśnij AirPods, użyj skrótu klawiszowego lub kliknij pasek menu."
       ],
+      "native": {
+        "title": "Własne sposoby wyciszania w Teams na Macu",
+        "items": [
+          "Command-Shift-M wycisza cię i włącza dźwięk z powrotem, gdy okno Teams jest aktywne.",
+          "Przytrzymaj Option-Spacja, aby mówić przy wyciszonym mikrofonie. Najpierw to włącz: w Teams otwórz Ustawienia, potem Prywatność i włącz skrót klawiaturowy do wyłączania wyciszenia.",
+          "Oba skróty są takie same w Teams w przeglądarce, o ile jego karta jest na wierzchu."
+        ]
+      },
       "steps_title": "Wycisz Teams z dowolnego miejsca",
       "steps": [
         "Zainstaluj Muffle i zezwól na dostęp do mikrofonu.",
@@ -396,6 +420,14 @@
         "Elementy sterujące rozmową w Slack Huddle znajdują się w małym oknie, które łatwo zgubić pod innymi dokumentami, a skrót wyciszania działa tylko wtedy, gdy Slack jest na wierzchu.",
         "Muffle wycisza mikrofon w Slacku i każdej innej aplikacji za pomocą jednego skrótu lub naciśnięcia AirPods, niezależnie od tego, w jakim programie pracujesz na Macu."
       ],
+      "native": {
+        "title": "Własne skróty Slacka do Huddle",
+        "items": [
+          "Command-Shift-Spacja wycisza cię w Huddle i włącza dźwięk z powrotem, gdy Slack jest na wierzchu.",
+          "Command-Shift-H rozpoczyna Huddle, dołącza do niego albo go opuszcza.",
+          "Slack nie ma klawisza, który przytrzymujesz, żeby mówić."
+        ]
+      },
       "steps_title": "Wycisz Huddle z dowolnego miejsca",
       "steps": [
         "Zainstaluj Muffle i zezwól na dostęp do mikrofonu.",
@@ -431,6 +463,15 @@
         "Funkcja Naciśnij i mów w Discordzie wymaga dodatkowych uprawnień na Macu i nie działa w przeglądarce. Gdy dołączasz też do spotkań w Meet lub Zoomie, dla każdej aplikacji musisz pamiętać inny skrót.",
         "Muffle daje Ci jeden klawisz do wszystkich aplikacji. Stuknij, aby wyciszyć, przytrzymaj, aby mówić, lub naciśnij AirPods."
       ],
+      "native": {
+        "title": "Własne skróty wyciszania w Discordzie na Macu",
+        "items": [
+          "Command-Shift-M wycisza cię i włącza dźwięk z powrotem. Command-Shift-D wyłącza jednocześnie twój mikrofon i dźwięk, który słyszysz.",
+          "Aby wybrać własne klawisze, otwórz Ustawienia użytkownika, potem Skróty klawiszowe i dodaj skrót do przełączania wyciszenia, do funkcji Naciśnij i mów albo do wyciszania przez przytrzymanie.",
+          "Zanim jego klawisze zaczną działać w innych aplikacjach, Discord prosi o dodatkowe uprawnienie w Ustawieniach systemowych, w sekcji Prywatność i ochrona.",
+          "W przeglądarce klawisze Discorda działają tylko wtedy, gdy jego karta jest na wierzchu."
+        ]
+      },
       "steps_title": "Skonfiguruj Naciśnij i mów dla Discorda",
       "steps": [
         "Zainstaluj Muffle i zezwól na dostęp do mikrofonu.",
@@ -485,6 +526,10 @@
         {
           "q": "Czy mogę wyciszyć Webex za pomocą AirPods?",
           "a": "Tak, naciśnij trzonek podczas spotkania. Skrót klawiszowy działa z dowolnymi słuchawkami."
+        },
+        {
+          "q": "Jaki jest skrót wyciszania w Webex na Macu?",
+          "a": "Command-Shift-M wycisza cię i włącza dźwięk z powrotem, gdy Webex jest na wierzchu. Skrót Muffle działa z poziomu dowolnej aplikacji."
         }
       ]
     },
@@ -497,6 +542,14 @@
         "Coraz więcej rozmów odbywa się w przeglądarce: Google Meet, Teams w przeglądarce, wirtualne biura jak SoWork i Gather, Whereby czy Jitsi. Każde narzędzie ma własny przycisk i skrót wyciszania, które działają tylko wtedy, gdy dana karta jest na wierzchu.",
         "Przeglądarki na Macu ignorują też naciśnięcie trzonka AirPods. Muffle odbiera to naciśnięcie lub jeden globalny skrót i wycisza mikrofon we wszystkich kartach naraz."
       ],
+      "native": {
+        "title": "Co potrafi sama przeglądarka",
+        "items": [
+          "Każda strona do rozmów ma własny klawisz wyciszania, na przykład Command-D w Google Meet. Działa on tylko wtedy, gdy ta karta jest na wierzchu.",
+          "Wyciszenie karty wyłącza tylko to, co słyszysz. Twój mikrofon pozostaje włączony.",
+          "macOS pokazuje pomarańczową kropkę na pasku menu, gdy karta używa twojego mikrofonu, więc zawsze możesz to sprawdzić."
+        ]
+      },
       "steps_title": "Wycisz dowolne połączenie w przeglądarce",
       "steps": [
         "Zainstaluj Muffle i zezwól na dostęp do mikrofonu.",
@@ -559,6 +612,18 @@
         "System macOS ma klawisz do dyktowania, ale nie ma żadnego do wyciszania mikrofonu. Każda aplikacja do połączeń ma własny skrót i każdy z nich działa tylko wtedy, gdy dane okno jest na pierwszym planie.",
         "Muffle dodaje jeden skrót, który wycisza sam mikrofon, we wszystkich aplikacjach jednocześnie. Domyślny skrót to Control-Option-M i możesz wybrać dowolną kombinację."
       ],
+      "native": {
+        "title": "Zrób własny skrót wyciszania w aplikacji Skróty",
+        "ordered": true,
+        "code": "if input volume of (get volume settings) is 0 then\n\tset volume input volume 75\nelse\n\tset volume input volume 0\nend if",
+        "code_after": 2,
+        "items": [
+          "Otwórz aplikację Skróty. W jej ustawieniach, w sekcji Zaawansowane, włącz opcję, która pozwala uruchamiać skrypty.",
+          "Utwórz nowy skrót, dodaj czynność uruchamiającą AppleScript i zastąp jej tekst tym skryptem. Przełącza on poziom wejściowy między zerem a 75.",
+          "Otwórz szczegóły skrótu i dodaj do niego skrót klawiszowy.",
+          "To nic nie kosztuje i działa w każdej aplikacji. Ograniczenia: nic nie pokazuje, że mikrofon jest wyciszony, poprzedni poziom przepada, a aplikacje do połączeń, które same regulują poziom, mogą to cofnąć."
+        ]
+      },
       "steps_title": "Wyciszaj jednym skrótem",
       "steps": [
         "Zainstaluj Muffle.",
@@ -670,6 +735,16 @@
         "Funkcja push to talk utrzymuje mikrofon wyciszony, dopóki nie przytrzymasz klawisza. To najwygodniejszy sposób na ciszę podczas dużych spotkań lub w hałaśliwych miejscach, ale ma go tylko kilka aplikacji i każda wymaga innego klawisza.",
         "Muffle dodaje tryb push to talk do każdej aplikacji na Macu. Wybierz opcję „Przytrzymaj, aby mówić” w Ustawieniach, przytrzymaj skrót, aby zabrać głos, i puść, aby ponownie wyciszyć mikrofon."
       ],
+      "native": {
+        "title": "Aplikacje z własnym push to talk",
+        "items": [
+          "Zoom: przytrzymaj Spację, gdy opcja jest włączona w ustawieniach dźwięku Zoom.",
+          "Google Meet: przytrzymaj Spację, gdy funkcja Naciśnij i mów jest włączona w ustawieniach dźwięku Meet.",
+          "Microsoft Teams: przytrzymaj Option-Spacja, gdy skrót do wyłączania wyciszenia jest włączony w ustawieniach prywatności Teams.",
+          "Discord: przytrzymaj klawisz ustawiony w sekcji Skróty klawiszowe.",
+          "Każda z tych funkcji działa tylko we własnej aplikacji, a większość tylko wtedy, gdy ta aplikacja jest na wierzchu."
+        ]
+      },
       "steps_title": "Jak korzystać z push to talk",
       "steps": [
         "Zainstaluj Muffle.",
@@ -701,6 +776,15 @@
         "Wiele aplikacji do połączeń samodzielnie modyfikuje poziom wejściowy za sprawą automatycznej regulacji wzmocnienia. Ustawiasz odpowiednią głośność w Ustawieniach systemowych, dołączasz do rozmowy w Google Meet, a po paru minutach suwak sam się przesuwa, przez co inni słyszą Cię zbyt cicho lub ze zniekształceniami.",
         "Muffle potrafi zablokować poziom mikrofonu. Kiedy jakakolwiek aplikacja go zmieni, Muffle natychmiast przywraca właściwe ustawienie."
       ],
+      "native": {
+        "title": "Wyłącz to w każdej aplikacji",
+        "items": [
+          "Zoom: otwórz Ustawienia, potem Dźwięk i wyłącz automatyczne dostosowywanie głośności mikrofonu.",
+          "Microsoft Teams: otwórz Ustawienia, potem Urządzenia i wyłącz automatyczne dostosowywanie czułości mikrofonu.",
+          "Discord: otwórz Ustawienia użytkownika, potem Głos i wideo i wyłącz automatyczną regulację wzmocnienia.",
+          "Google Meet nie ma do tego przełącznika. Tam najprostszym rozwiązaniem jest zablokowanie poziomu."
+        ]
+      },
       "steps_title": "Zablokuj poziom mikrofonu",
       "steps": [
         "Zainstaluj Muffle.",
@@ -731,6 +815,17 @@
       "intro": [
         "Na Macu nie ma dedykowanego klawisza do wyciszania mikrofonu. W zależności od używanej aplikacji i sytuacji masz do wyboru kilka opcji, lecz tylko część z nich działa w każdym miejscu."
       ],
+      "native": {
+        "title": "Wyciszanie samym macOS",
+        "code": "osascript -e 'set volume input volume 0'",
+        "code_after": 2,
+        "items": [
+          "Otwórz Ustawienia systemowe, potem Dźwięk i Wejście. Wybierz swój mikrofon i przeciągnij suwak głośności wejściowej do końca w lewo.",
+          "Albo wklej ten wiersz w Terminalu. Ustawia on poziom wejściowy na zero.",
+          "Aby znów było cię słychać, przeciągnij suwak z powrotem albo uruchom ten sam wiersz z 75 zamiast 0.",
+          "To zmienia poziom i nie jest prawdziwym wyłącznikiem. Nic na ekranie nie pokazuje, że mikrofon jest wyciszony, niektóre mikrofony zbierają dźwięk nawet przy zerze, a aplikacje do połączeń, które same regulują poziom, mogą go znowu podnieść."
+        ]
+      },
       "steps_title": "Twoje możliwości",
       "steps": [
         "Przycisk lub skrót w samej aplikacji do rozmów. Działa tylko w tym jednym programie i tylko wtedy, gdy jego okno jest aktywne.",
