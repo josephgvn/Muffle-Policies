@@ -34,6 +34,9 @@ OLD_BASE = "https://muffle.spendryapp.com"
 OLD_CANONICAL = ("guides/",)
 # name: (the address this copy is served at, the folder of its repository)
 TARGETS = {"old": (OLD_BASE, ROOT), "new": (NEW_BASE, os.path.expanduser("~/Developer/Muffle-Site"))}
+# Bing Webmaster Tools confirms that a site belongs to the Muffle account there by reading this tag on the
+# English home page (meta tag method). Public by design, like the Google verification file.
+BING_SITE_VERIFICATION = "B3BCA2357834263A43302B36640A0635"
 TARGET = "old"  # the copy this run writes: build.py sets it for each target in turn
 OUT = ROOT
 
@@ -151,7 +154,9 @@ def load_content():
     return content
 
 
-BUILD_DATE = datetime.date.today().isoformat()
+# The "last modified" date of every page, its structured data and the sitemaps. A build that changes no content
+# can keep the previous date (MUFFLE_BUILD_DATE=YYYY-MM-DD), so search engines are not told that every page changed.
+BUILD_DATE = os.environ.get("MUFFLE_BUILD_DATE") or datetime.date.today().isoformat()
 
 
 def asset_version():
@@ -309,6 +314,8 @@ def page(lang, c, path, title, description, body, jsonld, languages, not_found=F
                           for key, extra in EXTRA_PAGES if lang in PAGE_LANGS.get(extra, ()))
     ld = "\n".join(f'<script type="application/ld+json">{json.dumps(item, ensure_ascii=False)}</script>' for item in jsonld)
     store_banner = f'<meta name="apple-itunes-app" content="app-id={app_store_id()}">\n' if app_store_id() else ""
+    bing_verify = (f'<meta name="msvalidate.01" content="{BING_SITE_VERIFICATION}">\n'
+                   if BING_SITE_VERIFICATION and lang == "en" and path == "" and not not_found else "")
     analytics = (
         f"<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{{\"token\": \"{WEB_ANALYTICS_TOKEN}\"}}'></script>\n"
         if WEB_ANALYTICS_TOKEN else ""
@@ -356,7 +363,7 @@ def page(lang, c, path, title, description, body, jsonld, languages, not_found=F
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta name="format-detection" content="telephone=no">
-{store_banner}<link rel="icon" type="image/png" sizes="192x192" href="{rel}assets/icon-192.png?v={ASSET_VERSION}">
+{bing_verify}{store_banner}<link rel="icon" type="image/png" sizes="192x192" href="{rel}assets/icon-192.png?v={ASSET_VERSION}">
 <link rel="icon" type="image/png" sizes="64x64" href="{rel}assets/icon-64.png?v={ASSET_VERSION}">
 <link rel="apple-touch-icon" href="{rel}assets/icon-180.png?v={ASSET_VERSION}">
 <link rel="stylesheet" href="{rel}assets/site.css?v={ASSET_VERSION}">
