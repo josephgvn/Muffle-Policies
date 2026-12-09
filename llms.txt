@@ -5,7 +5,7 @@
 Muffle is made by an independent developer and sold on the Mac App Store. It needs macOS 14 Sonoma or later and comes in 34 languages. It is free to download: every feature is free for 3 days, then a one-time purchase of US$9.99 (United States price) unlocks it. There is no subscription and no account. Muffle has no analytics and no tracking, and it never records, stores or sends audio.
 
 - Mac App Store: https://apps.apple.com/app/muffle-mic-mute-button/id6817455178
-- Website: https://muffle.spendryapp.com/
+- Website: https://muffleapp.com/
 - Support: hello@spendryapp.com
 
 ## What Muffle does
@@ -54,8 +54,8 @@ Muffle is made by an independent developer and sold on the Mac App Store. It nee
 - [How to Turn On Voice Isolation on a Mac](https://muffle.spendryapp.com/guides/voice-isolation-mac/): Turn on Voice Isolation on your Mac to cut background noise in FaceTime, Zoom, Google Meet and other calls. Where the Mic Mode menu is and what each mode does.
 
 ## More
-- [Support](https://muffle.spendryapp.com/support/): Help with Muffle for Mac: setting up the AirPods press, the keyboard shortcut, purchases and more.
-- [Privacy](https://muffle.spendryapp.com/privacy/): Muffle never records, stores or sends audio and collects no data. Read how Muffle uses your microphone.
+- [Support](https://muffleapp.com/support/): Help with Muffle for Mac: setting up the AirPods press, the keyboard shortcut, purchases and more.
+- [Privacy](https://muffleapp.com/privacy/): Muffle never records, stores or sends audio and collects no data. Read how Muffle uses your microphone.
 
 ## Languages
-English is at https://muffle.spendryapp.com/. Every page also exists in these languages, at https://muffle.spendryapp.com/<code>/: ar, ca, cs, da, de, el, es, fi, fr, he, hi, hr, hu, id, it, ja, ko, ms, nb, nl, pl, pt-br, pt-pt, ro, ru, sk, sv, th, tr, uk, vi, zh-hans, zh-hant.
+English is at https://muffleapp.com/. Every page also exists in these languages, at https://muffleapp.com/<code>/: ar, ca, cs, da, de, el, es, fi, fr, he, hi, hr, hu, id, it, ja, ko, ms, nb, nl, pl, pt-br, pt-pt, ro, ru, sk, sv, th, tr, uk, vi, zh-hans, zh-hant.

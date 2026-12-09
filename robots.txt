@@ -1,3 +1,5 @@
+# Search engines, AI assistants and their crawlers are all welcome.
+# A plain summary of the site for them: https://muffle.spendryapp.com/llms.txt
 User-agent: *
 Allow: /
 Disallow: /site/

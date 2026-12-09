@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Builds the Muffle website into the repository root (served by GitHub Pages).
+"""Builds the Muffle website: one copy into this repository's root (served at muffle.spendryapp.com) and one
+into ~/Developer/Muffle-Site (served at muffleapp.com). Both are GitHub Pages sites with the same pages.
 
-    python3 site/build.py
+    python3 site/build.py            both copies
+    python3 site/build.py old|new    one of them
 
 Content lives in site/content/<lang>.json (English is the fallback for anything missing),
 images in assets/img/<lang>/. Every page gets canonical and hreflang links, Open Graph tags
@@ -16,10 +18,29 @@ import json
 import os
 import re
 import shutil
+import subprocess
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
-BASE_URL = "https://muffle.spendryapp.com"
+# Two addresses serve the same pages, from two GitHub Pages repositories built out of this one source:
+#   NEW_BASE  Muffle's own domain. The home page, support, privacy and the pages about the app live here.
+#   OLD_BASE  where the site started. The guides rank in search there, so they keep that address for now.
+# Every page names exactly one of the two as its canonical address, and search engines index it there.
+NEW_BASE = "https://muffleapp.com"
+OLD_BASE = "https://muffle.spendryapp.com"
+# Paths whose canonical address is still on the old host. Empty this tuple to move them to the new one
+# (and then redirect the old addresses and tell Search Console; see site/README.md).
+OLD_CANONICAL = ("guides/",)
+# name: (the address this copy is served at, the folder of its repository)
+TARGETS = {"old": (OLD_BASE, ROOT), "new": (NEW_BASE, os.path.expanduser("~/Developer/Muffle-Site"))}
+TARGET = "old"  # the copy this run writes: build.py sets it for each target in turn
+OUT = ROOT
+
+
+def base_for(path):
+    """The canonical host of the page at this path (the path without its language prefix)."""
+    return OLD_BASE if path.startswith(OLD_CANONICAL) else NEW_BASE
 APP_STORE_URL = "https://apps.apple.com/app/muffle-mic-mute-button/id6817455178"
 # App Analytics campaign links (App Store Connect > Analytics > Acquisition > Campaigns). The buttons on the site carry
 # them, so App Store Connect shows how many page views, downloads and sales the site brings, in any browser.
@@ -233,17 +254,18 @@ def page(lang, c, path, title, description, body, jsonld, languages, not_found=F
     not_found: the 404 page, which GitHub Pages serves at any depth, so its links are absolute."""
     name, og_locale, direction = LANGS[lang]
     full = prefix(lang) + path
-    rel = f"{BASE_URL}/" if not_found else "../" * full.count("/")
-    url = f"{BASE_URL}/{full}"
+    base = base_for(path)
+    rel = f"{TARGETS[TARGET][0]}/" if not_found else "../" * full.count("/")
+    url = f"{base}/{full}"
     alternates = "\n".join(
-        f'<link rel="alternate" hreflang="{code}" href="{BASE_URL}/{prefix(code)}{path}">' for code in languages
-    ) + f'\n<link rel="alternate" hreflang="x-default" href="{BASE_URL}/{path}">'
+        f'<link rel="alternate" hreflang="{code}" href="{base}/{prefix(code)}{path}">' for code in languages
+    ) + f'\n<link rel="alternate" hreflang="x-default" href="{base}/{path}">'
     robots = "noindex" if not_found else "index, follow, max-image-preview:large, max-snippet:-1"
     head_links = "" if not_found else f'<link rel="canonical" href="{url}">\n{alternates}'
     og_alternates = "\n".join(
         f'<meta property="og:locale:alternate" content="{LANGS[code][1]}">' for code in languages if code != lang
     )
-    og_image = f"{BASE_URL}/{image(lang, 'og', 'png')}"
+    og_image = f"{base}/{image(lang, 'og', 'png')}"
     home = f"{rel}{prefix(lang)}"
     guides_links = "\n".join(
         f'<li><a href="{home}guides/{g["slug"]}/">{e(g["h1"])}</a></li>' for g in c["guides"][:5]
@@ -337,12 +359,12 @@ def page(lang, c, path, title, description, body, jsonld, languages, not_found=F
 
 
 def organization_ld():
-    return {"@type": "Organization", "name": "Muffle", "url": BASE_URL + "/",
-            "logo": {"@type": "ImageObject", "url": f"{BASE_URL}/assets/icon-180.png"}, "email": SUPPORT_EMAIL}
+    return {"@type": "Organization", "name": "Muffle", "url": NEW_BASE + "/",
+            "logo": {"@type": "ImageObject", "url": f"{NEW_BASE}/assets/icon-180.png"}, "email": SUPPORT_EMAIL}
 
 
 def app_ld(lang, c, url):
-    shots = [f"{BASE_URL}/{image(lang, name)}" for name in ("ui-panel-live-light", "ui-panel-muted-light", "card-reminder-light",
+    shots = [f"{NEW_BASE}/{image(lang, name)}" for name in ("ui-panel-live-light", "ui-panel-muted-light", "card-reminder-light",
                                                             "card-pills-light", "card-calls-light", "card-suggestion-light",
                                                             "card-keyboard-light", "ui-settings-general-light")]
     data = {
@@ -354,7 +376,7 @@ def app_ld(lang, c, url):
         "applicationSubCategory": "Productivity",
         "description": c["meta"]["home_description"],
         "url": url,
-        "image": f"{BASE_URL}/{image(lang, 'og', 'png')}",
+        "image": f"{NEW_BASE}/{image(lang, 'og', 'png')}",
         "screenshot": shots,
         "featureList": [f["title"] for f in c["features"]["items"]],
         "inLanguage": lang,
@@ -370,7 +392,7 @@ def app_ld(lang, c, url):
 def website_ld(lang, c):
     # Google takes the site name from this, on the home page at the root. Every language points at the same site.
     return {"@context": "https://schema.org", "@type": "WebSite", "name": "Muffle", "alternateName": ["Muffle for Mac", "Muffle Mic Mute"],
-            "url": f"{BASE_URL}/", "description": c["meta"]["home_description"], "publisher": organization_ld()}
+            "url": f"{NEW_BASE}/", "description": c["meta"]["home_description"], "publisher": organization_ld()}
 
 
 FILM_DATE = "2026-10-01T12:00:00+03:00"
@@ -406,7 +428,7 @@ def film_html(lang, c):
 def film_ld(lang, c):
     f = c["film"]
     return {"@context": "https://schema.org", "@type": "VideoObject", "name": f["name"], "description": f["alt"],
-            "thumbnailUrl": f"{BASE_URL}/{film_file(lang, 'webp')}", "contentUrl": f"{BASE_URL}/{film_file(lang, 'mp4')}",
+            "thumbnailUrl": f"{NEW_BASE}/{film_file(lang, 'webp')}", "contentUrl": f"{NEW_BASE}/{film_file(lang, 'mp4')}",
             "uploadDate": FILM_DATE, "duration": "PT28S", "width": 1920, "height": 1080, "inLanguage": lang}
 
 
@@ -479,7 +501,7 @@ def tour_html(lang, c):
 
 
 def home_page(lang, c, languages):
-    url = f"{BASE_URL}/{prefix(lang)}"
+    url = f"{base_for('')}/{prefix(lang)}"
     hero = c["hero"]
     cinema = c["cinema"]
     apps = "".join(f"<li>{e(a)}</li>" for a in c["works_with"]["apps"])
@@ -613,8 +635,8 @@ def guides_index(lang, c, languages):
 </main>"""
     ld = [{
         "@context": "https://schema.org", "@type": "CollectionPage", "name": gi["title"], "description": gi["description"],
-        "url": f"{BASE_URL}/{prefix(lang)}guides/", "inLanguage": lang,
-        "hasPart": [{"@type": "TechArticle", "headline": g["h1"], "url": f"{BASE_URL}/{prefix(lang)}guides/{g['slug']}/"}
+        "url": f"{base_for('guides/')}/{prefix(lang)}guides/", "inLanguage": lang,
+        "hasPart": [{"@type": "TechArticle", "headline": g["h1"], "url": f"{base_for('guides/')}/{prefix(lang)}guides/{g['slug']}/"}
                     for g in c["guides"]],
     }]
     return page(lang, c, "guides/", gi["title"], gi["description"], body, ld, languages)
@@ -661,7 +683,8 @@ def guide_table(g):
 
 def guide_page(lang, c, g, languages):
     labels = c["guide_labels"]
-    url = f"{BASE_URL}/{prefix(lang)}guides/{g['slug']}/"
+    gbase = base_for(f"guides/{g['slug']}/")
+    url = f"{gbase}/{prefix(lang)}guides/{g['slug']}/"
     intro = "\n".join(f'<p class="reveal">{e(p)}</p>' for p in g["intro"])
     steps = "".join(f'<li class="reveal"><span class="step-num">{i + 1}</span><p>{e(s)}</p></li>' for i, s in enumerate(g["steps"]))
     tips = "".join(f'<li class="reveal">{e(t)}</li>' for t in g["tips"])
@@ -692,7 +715,7 @@ def guide_page(lang, c, g, languages):
 </div>
 </section>
 </main>"""
-    image_url = f"{BASE_URL}/{image(lang, visual)}"
+    image_url = f"{gbase}/{image(lang, visual)}"
     ld = [
         {
             "@context": "https://schema.org", "@type": "TechArticle", "headline": g["h1"], "description": g["description"],
@@ -709,8 +732,8 @@ def guide_page(lang, c, g, languages):
         {
             "@context": "https://schema.org", "@type": "BreadcrumbList",
             "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "Muffle", "item": f"{BASE_URL}/{prefix(lang)}"},
-                {"@type": "ListItem", "position": 2, "name": c["guides_index"]["h1"], "item": f"{BASE_URL}/{prefix(lang)}guides/"},
+                {"@type": "ListItem", "position": 1, "name": "Muffle", "item": f"{base_for('')}/{prefix(lang)}"},
+                {"@type": "ListItem", "position": 2, "name": c["guides_index"]["h1"], "item": f"{base_for('guides/')}/{prefix(lang)}guides/"},
                 {"@type": "ListItem", "position": 3, "name": g["h1"], "item": url},
             ],
         },
@@ -732,7 +755,7 @@ def support_page(lang, c, languages):
 </div>
 </main>"""
     ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": s["title"], "description": s["description"],
-           "url": f"{BASE_URL}/{prefix(lang)}support/", "inLanguage": lang, "publisher": organization_ld()}]
+           "url": f"{base_for('support/')}/{prefix(lang)}support/", "inLanguage": lang, "publisher": organization_ld()}]
     return page(lang, c, "support/", s["title"], s["description"], body, ld, languages)
 
 
@@ -753,7 +776,7 @@ def privacy_page(lang, c, languages, path="privacy/"):
 def llms_txt(c, languages):
     """A plain summary of the site for AI assistants and their crawlers (llmstxt.org): what Muffle is, the facts
     people ask about, and where each guide lives. English only; every page links to its other languages itself."""
-    guides = "\n".join(f"- [{g['title']}]({BASE_URL}/guides/{g['slug']}/): {g['description']}" for g in c["guides"])
+    guides = "\n".join(f"- [{g['title']}]({base_for('guides/')}/guides/{g['slug']}/): {g['description']}" for g in c["guides"])
     features = "\n".join(f"- {f['title']}: {f['text']}" for f in c["features"]["items"])
     faq = "\n".join(f"- {item['q']} {item['a']}" for item in c["faq"]["items"])
     codes = ", ".join(prefix(code).rstrip("/") for code in languages if code != "en")
@@ -764,7 +787,7 @@ def llms_txt(c, languages):
 Muffle is made by an independent developer and sold on the Mac App Store. It needs macOS 14 Sonoma or later and comes in {len(languages)} languages. It is free to download: every feature is free for 3 days, then a one-time purchase of {PRICE_US} (United States price) unlocks it. There is no subscription and no account. Muffle has no analytics and no tracking, and it never records, stores or sends audio.
 
 - Mac App Store: {APP_STORE_URL}
-- Website: {BASE_URL}/
+- Website: {NEW_BASE}/
 - Support: {SUPPORT_EMAIL}
 
 ## What Muffle does
@@ -777,70 +800,121 @@ Muffle is made by an independent developer and sold on the Mac App Store. It nee
 {guides}
 
 ## More
-- [Support]({BASE_URL}/support/): {c['support']['description']}
-- [Privacy]({BASE_URL}/privacy/): {c['privacy_page']['description']}
+- [Support]({base_for('support/')}/support/): {c['support']['description']}
+- [Privacy]({base_for('privacy/')}/privacy/): {c['privacy_page']['description']}
 
 ## Languages
-English is at {BASE_URL}/. Every page also exists in these languages, at {BASE_URL}/<code>/: {codes}.
+English is at {NEW_BASE}/. Every page also exists in these languages, at {NEW_BASE}/<code>/: {codes}.
 """
 
 
 def write(path, text):
-    full = os.path.join(ROOT, path)
+    full = os.path.join(OUT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     with open(full, "w") as f:
         f.write(text)
 
 
-def main():
-    global ASSET_VERSION
-    make_webp()
-    ASSET_VERSION = asset_version()
-    content = load_content()
-    languages = [code for code in LANGS if code in content]
+README = """# Muffle website
+
+The website of [Muffle](https://muffleapp.com/), the mic mute button for Mac: mute your microphone in every app
+with a press of your AirPods or one keyboard shortcut.
+
+- Website: https://muffleapp.com/
+- Mac App Store: https://apps.apple.com/app/muffle-mic-mute-button/id6817455178
+- Guides: https://muffle.spendryapp.com/guides/
+- Support: hello@spendryapp.com
+
+This repository holds the built pages only; they are generated, so please do not edit them here.
+"""
+
+
+def sync_static():
+    """The new address is a second repository: give it the assets and the small files that sit at the site root."""
+    if OUT == ROOT:
+        return
+    os.makedirs(OUT, exist_ok=True)
+    shutil.rmtree(os.path.join(OUT, "assets"), ignore_errors=True)
+    # cp -c clones the files on APFS, so the copy takes no extra disk space; -p keeps the dates, so git sees no change.
+    subprocess.run(["cp", "-cpR", os.path.join(ROOT, "assets"), os.path.join(OUT, "assets")], check=True)
+    for name in os.listdir(ROOT):
+        if name in ("favicon.ico", ".nojekyll") or re.fullmatch(r"google[0-9a-f]+\.html|[0-9a-f]{32}\.txt", name):
+            shutil.copy2(os.path.join(ROOT, name), os.path.join(OUT, name))
+    with open(os.path.join(OUT, "README.md"), "w") as f:
+        f.write(README)
+
+
+def site_paths(content):
+    """Every page of the site, as its path without the language prefix."""
+    return ["", "guides/"] + [f"guides/{g['slug']}/" for g in content["en"]["guides"]] + ["support/", "privacy/"]
+
+
+def build(target, content, languages):
+    """Writes one copy of the site: the same pages for both addresses, and the root files of this one."""
+    global TARGET, OUT
+    TARGET = target
+    base, OUT = TARGETS[target]
+    sync_static()
     # Clear earlier output (language folders, guides, support, privacy), keep sources and assets.
     for code in LANGS:
         if code != "en":
-            shutil.rmtree(os.path.join(ROOT, code.lower()), ignore_errors=True)
+            shutil.rmtree(os.path.join(OUT, code.lower()), ignore_errors=True)
     for folder in ("guides", "support", "privacy"):
-        shutil.rmtree(os.path.join(ROOT, folder), ignore_errors=True)
+        shutil.rmtree(os.path.join(OUT, folder), ignore_errors=True)
 
-    urls = []
+    pages = 0
     for lang in languages:
         c = content[lang]
-        base = prefix(lang)
-        write(base + "index.html", home_page(lang, c, languages))
-        write(base + "guides/index.html", guides_index(lang, c, languages))
+        at = prefix(lang)
+        write(at + "index.html", home_page(lang, c, languages))
+        write(at + "guides/index.html", guides_index(lang, c, languages))
         for g in c["guides"]:
-            write(f"{base}guides/{g['slug']}/index.html", guide_page(lang, c, g, languages))
-        write(base + "support/index.html", support_page(lang, c, languages))
-        write(base + "privacy/index.html", privacy_page(lang, c, languages))
+            write(f"{at}guides/{g['slug']}/index.html", guide_page(lang, c, g, languages))
+        write(at + "support/index.html", support_page(lang, c, languages))
+        write(at + "privacy/index.html", privacy_page(lang, c, languages))
+        pages += 4 + len(c["guides"])
     # Older links point to /privacy.html; send them to /privacy/.
     write("privacy.html", '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Muffle Privacy Policy</title>'
-          f'<link rel="canonical" href="{BASE_URL}/privacy/"><meta http-equiv="refresh" content="0; url=privacy/">'
+          f'<link rel="canonical" href="{base_for("privacy/")}/privacy/"><meta http-equiv="refresh" content="0; url=privacy/">'
           '</head><body><a href="privacy/">Muffle Privacy Policy</a></body></html>\n')
 
-    paths = ["", "guides/"] + [f"guides/{g['slug']}/" for g in content["en"]["guides"]] + ["support/", "privacy/"]
-    entries = []
-    for path in paths:
+    # The sitemap of each address lists the pages that are canonical there, and only those.
+    entries, urls = [], []
+    for path in site_paths(content):
+        if base_for(path) != base:
+            continue
         for lang in languages:
             alternates = "".join(
-                f'<xhtml:link rel="alternate" hreflang="{code}" href="{BASE_URL}/{prefix(code)}{path}"/>' for code in languages
+                f'<xhtml:link rel="alternate" hreflang="{code}" href="{base}/{prefix(code)}{path}"/>' for code in languages
             )
-            alternates += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}/{path}"/>'
-            entries.append(f"<url><loc>{BASE_URL}/{prefix(lang)}{path}</loc><lastmod>{BUILD_DATE}</lastmod>{alternates}</url>")
-            urls.append(f"{BASE_URL}/{prefix(lang)}{path}")
+            alternates += f'<xhtml:link rel="alternate" hreflang="x-default" href="{base}/{path}"/>'
+            entries.append(f"<url><loc>{base}/{prefix(lang)}{path}</loc><lastmod>{BUILD_DATE}</lastmod>{alternates}</url>")
+            urls.append(f"{base}/{prefix(lang)}{path}")
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
           + "\n".join(entries) + "\n</urlset>\n")
-    write("CNAME", BASE_URL.split("://", 1)[1] + "\n")  # GitHub Pages custom domain
-    write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /site/\n\nSitemap: {BASE_URL}/sitemap.xml\n")
+    write("CNAME", base.split("://", 1)[1] + "\n")  # GitHub Pages custom domain
+    write("robots.txt", "# Search engines, AI assistants and their crawlers are all welcome.\n"
+          f"# A plain summary of the site for them: {base}/llms.txt\n"
+          f"User-agent: *\nAllow: /\nDisallow: /site/\n\nSitemap: {base}/sitemap.xml\n")
     write("llms.txt", llms_txt(content["en"], languages))
     write("404.html", page("en", content["en"], "404.html", "Muffle", content["en"]["meta"]["home_description"],
                            '<main class="article"><header class="article-head wrap narrow center"><h1 class="display">404</h1>'
                            '<p><a class="more-link" href="{HOME}">Muffle</a></p></header></main>', [], languages,
                            not_found=True))
-    print(f"{len(languages)} languages, {len(urls)} pages")
+    print(f"{target} ({base}): {len(languages)} languages, {pages} pages written, {len(urls)} in its sitemap")
+
+
+def main():
+    """python3 site/build.py            both copies
+    python3 site/build.py old|new    one of them"""
+    global ASSET_VERSION
+    make_webp()
+    ASSET_VERSION = asset_version()
+    content = load_content()
+    languages = [code for code in LANGS if code in content]
+    for target in (sys.argv[1:] or list(TARGETS)):
+        build(target, content, languages)
 
 
 if __name__ == "__main__":
