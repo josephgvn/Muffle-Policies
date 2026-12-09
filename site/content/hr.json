@@ -345,6 +345,10 @@
         {
           "q": "Mogu li upotrebljavati držanje za govor u Zoomu?",
           "a": "Da. Dok je mikrofon utišan, držite prečac za Muffle kako biste govorili. To radi u Zoomu i u svakoj drugoj aplikaciji."
+        },
+        {
+          "q": "Koji je Zoomov vlastiti prečac za utišavanje na Macu?",
+          "a": "Command-Shift-A. Utišava vas i ponovno uključuje zvuk dok je Zoom aplikacija u prvom planu. Prečac aplikacije Muffle radi iz bilo koje aplikacije."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Hoće li Teams prikazivati da sam utišan?",
           "a": "Ne uvijek. Muffle isključuje sam mikrofon, pa Teams može prikazivati da je mikrofon uključen dok ostali sudionici čuju tišinu."
+        },
+        {
+          "q": "Koji je prečac za utišavanje u Teamsu na Macu?",
+          "a": "Command-Shift-M, dok je prozor Teamsa aktivan. Da biste govorili dok ste utišani, držite Option-Razmaknica nakon što taj prečac uključite u postavkama privatnosti Teamsa."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Hoće li suradnici vidjeti da sam utišan?",
           "a": "Slack može i dalje prikazivati da je mikrofon uključen. Oni čuju tišinu dok vas Muffle drži utišanima."
+        },
+        {
+          "q": "Koji je prečac za utišavanje Slack Huddlea na Macu?",
+          "a": "Command-Shift-Razmaknica utišava vas u huddleu i ponovno uključuje zvuk dok je Slack u prvom planu. Prečac aplikacije Muffle radi iz bilo koje aplikacije."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Mogu li utišati Discord putem AirPods slušalica?",
           "a": "Da. Tijekom glasovnog poziva pritisnite stapku slušalica AirPods da biste utišali ili uključili mikrofon."
+        },
+        {
+          "q": "Koji je prečac za utišavanje u Discordu na Macu?",
+          "a": "Command-Shift-M utišava vas u Discordu i ponovno uključuje zvuk. Za push to talk odaberite tipku u Discordovim postavkama Glas i video ili upotrijebite Muffleov prečac, koji radi u svakoj aplikaciji."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Mogu li upotrijebiti samo jednu tipku, primjerice F5?",
           "a": "Da. Funkcijske tipke rade samostalno, dok ostale tipke zahtijevaju Control, Option ili Command."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Prečaci za utišavanje u Zoomu, Meetu, Teamsu i drugima na Macu",
+      "description": "Tipkovni prečac za utišavanje u Zoomu, Google Meetu, Microsoft Teamsu, Slacku i Discordu na Macu u jednoj tablici te jedan prečac koji radi u svima.",
+      "h1": "Prečaci za utišavanje u svakoj aplikaciji za pozive na Macu",
+      "intro": [
+        "Svaka aplikacija za pozive ima vlastiti prečac za utišavanje, a većina njih radi samo dok je prozor te aplikacije u prvom planu. Ova tablica donosi ih za Mac verzije najčešće korištenih aplikacija.",
+        "Ako cijeli dan prelazite iz aplikacije u aplikaciju, jedan prečac za sve je jednostavniji. Muffle utišava sam mikrofon, pa iste tipke rade u svakoj aplikaciji i na svakoj kartici preglednika."
+      ],
+      "table": {
+        "title": "Prečaci za utišavanje na Macu",
+        "head": [
+          "Aplikacija",
+          "Utišaj ili uključi zvuk",
+          "Drži za govor"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Razmaknica"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Razmaknica"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Razmaknica"
+          ],
+          [
+            "Slack Huddle",
+            "⌘ ⇧ Razmaknica",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "Tipka po vašem izboru"
+          ],
+          [
+            "Muffle, u svakoj aplikaciji",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ je Command, ⇧ je Shift, ⌥ je Option, a ⌃ je Control. Držanje za govor radi nakon što tu opciju uključite u postavkama pojedine aplikacije."
+      },
+      "steps_title": "Koristite jedan prečac za utišavanje u svakoj aplikaciji",
+      "steps": [
+        "Instalirajte Muffle i otvorite Postavke, a zatim Tipkovnica.",
+        "Zadržite Control-Option-M ili snimite vlastiti prečac.",
+        "Pritisnite ga u bilo kojoj aplikaciji da biste utišali mikrofon. Ikona Mufflea u traci s izbornicima postaje crvena.",
+        "Držite prečac dok je mikrofon utišan da biste govorili, a otpustite ga da biste ga ponovno utišali."
+      ],
+      "tips": [
+        "Vlastiti prečac aplikacije traži da njezin prozor bude u prvom planu. Globalni prečac radi i dok dijelite zaslon ili čitate bilješke u drugoj aplikaciji.",
+        "Muffle utišava mikrofon, a ne gumb u aplikaciji, pa aplikacija i dalje može prikazivati mikrofon kao uključen. Svi čuju tišinu dok je ikona Mufflea crvena."
+      ],
+      "faq": [
+        {
+          "q": "Koji je prečac za utišavanje u Zoomu na Macu?",
+          "a": "Command-Shift-A utišava vas u Zoomu i ponovno uključuje zvuk. Ako je opcija uključena u Zoomovim postavkama zvuka, možete i držati razmaknicu da biste govorili dok ste utišani."
+        },
+        {
+          "q": "Koji je prečac za utišavanje u Google Meetu na Macu?",
+          "a": "Command-D uključuje ili isključuje mikrofon u Google Meetu. Radi samo dok je kartica Meeta u prvom planu."
+        },
+        {
+          "q": "Koji je prečac za utišavanje u Microsoft Teamsu na Macu?",
+          "a": "Command-Shift-M utišava vas u Teamsu i ponovno uključuje zvuk. Držite Option-Razmaknica da biste govorili dok ste utišani, nakon što taj prečac uključite u postavkama privatnosti Teamsa."
+        },
+        {
+          "q": "Postoji li jedan prečac za utišavanje u svim aplikacijama na Macu?",
+          "a": "macOS nema ugrađeni. Muffle ga dodaje: jedan prečac koji isključuje sam mikrofon i zato radi u svakoj aplikaciji, čak i kad je poziv u pozadini."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Mijenja li Muffle mikrofone samostalno?",
           "a": "Ne. Muffle samo predlaže bolji mikrofon. Ništa se ne mijenja dok ne kliknete Promijeni."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Kako uključiti Izolaciju glasa na Macu",
+      "description": "Uključite Izolaciju glasa na Macu i uklonite pozadinsku buku u FaceTimeu, Zoomu, Google Meetu i drugim pozivima. Gdje se nalazi izbornik Način rada mikrofona.",
+      "h1": "Kako uključiti Izolaciju glasa na Macu",
+      "intro": [
+        "Izolacija glasa je uklanjanje buke ugrađeno u macOS. Zadržava vaš glas i uklanja tipkanje, promet, ventilatore i drugu pozadinsku buku, uživo, na vašem Macu.",
+        "To je jedan od načina rada mikrofona, a njihov se izbornik prikazuje samo dok neka aplikacija koristi vaš mikrofon. Zato ga većina ljudi nikad ne pronađe."
+      ],
+      "steps_title": "Uključivanje Izolacije glasa",
+      "steps": [
+        "Pokrenite poziv ili mu se pridružite, kako bi neka aplikacija koristila vaš mikrofon.",
+        "Kliknite ikonu kamere ili mikrofona koja se tijekom poziva pojavi u traci s izbornicima.",
+        "Kliknite Način rada mikrofona i odaberite Izolaciju glasa.",
+        "U sustavima macOS 13 Ventura i macOS 12 Monterey umjesto toga otvorite Kontrolni centar i kliknite Način rada mikrofona."
+      ],
+      "tips": [
+        "macOS pamti način rada za svaku aplikaciju, pa ga odaberite jednom u svakoj aplikaciji u kojoj obavljate pozive.",
+        "Ponuđeni načini rada ovise o aplikaciji. Ako aplikacija nudi samo opciju Standardno, upotrijebite uklanjanje buke u njezinim vlastitim postavkama zvuka.",
+        "Široki spektar čini suprotno: zadržava zvuk prostorije, za glazbu ili za više ljudi oko jednog Maca.",
+        "Izolacija glasa čisti vaš zvuk. Ne utišava vas. Ako želite biti sigurni da vas nitko ne čuje, isključite sam mikrofon."
+      ],
+      "faq": [
+        {
+          "q": "Zašto ne mogu pronaći Način rada mikrofona na svom Macu?",
+          "a": "Izbornik Način rada mikrofona prikazuje se samo dok neka aplikacija koristi mikrofon. Najprije se pridružite pozivu, a zatim kliknite ikonu kamere ili mikrofona u traci s izbornicima. Načini rada mikrofona zahtijevaju macOS 12 Monterey ili noviji."
+        },
+        {
+          "q": "Radi li Izolacija glasa u Zoomu, Google Meetu i Teamsu?",
+          "a": "Radi u aplikacijama koje podržavaju načine rada mikrofona, a to ovisi o aplikaciji i njezinoj verziji. Otvorite izbornik Način rada mikrofona tijekom poziva: ako je Izolacija glasa na popisu, ondje radi."
+        },
+        {
+          "q": "Je li Izolacija glasa isto što i utišavanje?",
+          "a": "Nije. Izolacija glasa uklanja pozadinsku buku dok govorite. Utišavanje zaustavlja sav zvuk iz mikrofona. Muffle utišava sam mikrofon pomoću AirPodsa ili jednog prečaca, u svakoj aplikaciji."
         }
       ]
     }

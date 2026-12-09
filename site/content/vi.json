@@ -345,6 +345,10 @@
         {
           "q": "Tôi có thể dùng tính năng nhấn để nói trong Zoom không?",
           "a": "Có. Khi đang tắt tiếng, bạn chỉ cần giữ phím tắt của Muffle để nói chuyện. Tính năng này hoạt động trong Zoom và mọi ứng dụng khác."
+        },
+        {
+          "q": "Phím tắt tắt tiếng riêng của Zoom trên Mac là gì?",
+          "a": "Command-Shift-A. Phím tắt này tắt và bật tiếng của bạn khi Zoom đang là cửa sổ trên cùng. Phím tắt của Muffle hoạt động từ bất kỳ ứng dụng nào."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Teams có hiển thị là tôi đang tắt tiếng không?",
           "a": "Không phải lúc nào cũng vậy. Muffle trực tiếp tắt tiếng micrô, nên Teams có thể vẫn hiển thị micrô đang bật dù mọi người đều không nghe thấy âm thanh nào."
+        },
+        {
+          "q": "Phím tắt tắt tiếng của Teams trên Mac là gì?",
+          "a": "Command-Shift-M, khi cửa sổ Teams đang hoạt động. Để nói khi đang tắt tiếng, hãy giữ Option-Dấu cách sau khi bật phím tắt này trong cài đặt quyền riêng tư của Teams."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Đồng nghiệp có thấy tôi đang tắt tiếng không?",
           "a": "Slack có thể vẫn hiển thị micrô của bạn đang bật. Tuy nhiên họ hoàn toàn không nghe thấy gì khi Muffle đang tắt tiếng micrô."
+        },
+        {
+          "q": "Phím tắt để tắt tiếng Slack huddle trên Mac là gì?",
+          "a": "Command-Shift-Dấu cách tắt và bật tiếng của bạn trong huddle khi Slack ở trên cùng. Phím tắt của Muffle hoạt động từ bất kỳ ứng dụng nào."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Tôi có thể tắt tiếng Discord bằng AirPods không?",
           "a": "Có. Trong cuộc gọi thoại, nhấn vào thân tai nghe AirPods để chuyển đổi tắt tiếng."
+        },
+        {
+          "q": "Phím tắt tắt tiếng của Discord trên Mac là gì?",
+          "a": "Command-Shift-M tắt và bật tiếng của bạn trong Discord. Để dùng nhấn để nói, hãy chọn một phím trong cài đặt Giọng nói & Video của Discord, hoặc dùng phím tắt của Muffle, hoạt động trong mọi ứng dụng."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Tôi có thể dùng một phím đơn lẻ, chẳng hạn như F5 không?",
           "a": "Có. Các phím chức năng F có thể dùng độc lập; những phím khác cần kết hợp cùng Control, Option hoặc Command."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Phím tắt tắt tiếng Zoom, Meet, Teams và hơn thế nữa trên Mac",
+      "description": "Phím tắt để tắt tiếng Zoom, Google Meet, Microsoft Teams, Slack và Discord trên Mac trong một bảng, cùng một phím tắt hoạt động trong mọi ứng dụng.",
+      "h1": "Phím tắt tắt tiếng cho mọi ứng dụng gọi điện trên Mac",
+      "intro": [
+        "Mỗi ứng dụng gọi điện có phím tắt tắt tiếng riêng, và hầu hết chỉ hoạt động khi cửa sổ của ứng dụng đó ở trên cùng. Bảng này tổng hợp phím tắt cho phiên bản Mac của những ứng dụng được dùng nhiều nhất.",
+        "Nếu bạn chuyển qua lại giữa các ứng dụng cả ngày, một phím tắt cho tất cả sẽ tiện hơn. Muffle tắt tiếng chính micrô, nên cùng một tổ hợp phím hoạt động trong mọi ứng dụng và mọi tab trình duyệt."
+      ],
+      "table": {
+        "title": "Phím tắt tắt tiếng trên Mac",
+        "head": [
+          "Ứng dụng",
+          "Tắt hoặc bật tiếng",
+          "Giữ để nói"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Dấu cách"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Dấu cách"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Dấu cách"
+          ],
+          [
+            "Slack huddle",
+            "⌘ ⇧ Dấu cách",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "Phím do bạn chọn"
+          ],
+          [
+            "Muffle, trong mọi ứng dụng",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ là Command, ⇧ là Shift, ⌥ là Option và ⌃ là Control. Giữ để nói hoạt động sau khi bạn bật tùy chọn này trong cài đặt của từng ứng dụng."
+      },
+      "steps_title": "Dùng một phím tắt tắt tiếng trong mọi ứng dụng",
+      "steps": [
+        "Cài đặt Muffle và mở Cài đặt, sau đó mở Bàn phím.",
+        "Giữ nguyên Control-Option-M hoặc ghi lại phím tắt của riêng bạn.",
+        "Nhấn phím tắt trong bất kỳ ứng dụng nào để tắt tiếng. Biểu tượng Muffle trên thanh menu sẽ chuyển sang màu đỏ.",
+        "Khi đang tắt tiếng, giữ phím tắt để nói chuyện và thả ra để tắt tiếng trở lại."
+      ],
+      "tips": [
+        "Phím tắt riêng của một ứng dụng cần cửa sổ của ứng dụng đó ở trên cùng. Phím tắt toàn cục vẫn hoạt động khi bạn đang chia sẻ màn hình hoặc đọc ghi chú trong ứng dụng khác.",
+        "Muffle tắt tiếng micrô chứ không phải nút trong ứng dụng, nên ứng dụng có thể vẫn hiển thị micrô đang bật. Mọi người chỉ nghe thấy sự im lặng khi biểu tượng Muffle còn màu đỏ."
+      ],
+      "faq": [
+        {
+          "q": "Phím tắt để tắt tiếng Zoom trên Mac là gì?",
+          "a": "Command-Shift-A tắt và bật tiếng của bạn trong Zoom. Nếu tùy chọn này được bật trong cài đặt âm thanh của Zoom, bạn cũng có thể giữ phím cách để nói khi đang tắt tiếng."
+        },
+        {
+          "q": "Phím tắt để tắt tiếng Google Meet trên Mac là gì?",
+          "a": "Command-D bật hoặc tắt micrô của bạn trong Google Meet. Phím tắt này chỉ hoạt động khi tab Meet ở trên cùng."
+        },
+        {
+          "q": "Phím tắt để tắt tiếng Microsoft Teams trên Mac là gì?",
+          "a": "Command-Shift-M tắt và bật tiếng của bạn trong Teams. Giữ Option-Dấu cách để nói khi đang tắt tiếng, sau khi bật phím tắt này trong cài đặt quyền riêng tư của Teams."
+        },
+        {
+          "q": "Có phím tắt tắt tiếng nào dùng cho mọi ứng dụng trên Mac không?",
+          "a": "macOS không có sẵn phím tắt như vậy. Muffle bổ sung nó: một phím tắt tắt chính micrô, nên hoạt động trong mọi ứng dụng, kể cả khi cuộc gọi đang chạy nền."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Muffle có tự ý chuyển đổi micrô không?",
           "a": "Không. Muffle chỉ gợi ý micrô tốt hơn. Không có gì thay đổi cho đến khi bạn nhấp vào “Chuyển đổi”."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Cách bật Tách lời nói trên Mac",
+      "description": "Bật Tách lời nói trên Mac để giảm tiếng ồn nền trong FaceTime, Zoom, Google Meet và các cuộc gọi khác. Menu Chế độ micrô nằm ở đâu và mỗi chế độ làm gì.",
+      "h1": "Cách bật Tách lời nói trên Mac",
+      "intro": [
+        "Tách lời nói là tính năng khử tiếng ồn tích hợp sẵn trong macOS. Tính năng này giữ lại giọng nói của bạn và loại bỏ tiếng gõ phím, tiếng xe cộ, tiếng quạt cùng các tiếng ồn nền khác, theo thời gian thực, ngay trên máy Mac.",
+        "Đây là một trong các Chế độ micrô, và menu của chúng chỉ xuất hiện khi một ứng dụng đang dùng micrô của bạn. Vì thế hầu hết mọi người không bao giờ tìm thấy nó."
+      ],
+      "steps_title": "Bật Tách lời nói",
+      "steps": [
+        "Bắt đầu hoặc tham gia một cuộc gọi để có ứng dụng đang dùng micrô của bạn.",
+        "Bấm vào biểu tượng camera hoặc micrô xuất hiện trên thanh menu trong khi gọi.",
+        "Bấm vào Chế độ micrô và chọn Tách lời nói.",
+        "Trên macOS 13 Ventura và macOS 12 Monterey, hãy mở Trung tâm điều khiển rồi bấm vào Chế độ micrô."
+      ],
+      "tips": [
+        "macOS ghi nhớ chế độ cho từng ứng dụng, nên hãy chọn một lần trong mỗi ứng dụng bạn dùng để gọi.",
+        "Các chế độ có sẵn tùy thuộc vào ứng dụng. Nếu một ứng dụng chỉ hiển thị Chuẩn, hãy dùng tính năng khử tiếng ồn trong cài đặt âm thanh của chính ứng dụng đó.",
+        "Âm phổ rộng thì ngược lại: giữ lại âm thanh của căn phòng, dành cho âm nhạc hoặc khi nhiều người ngồi quanh một máy Mac.",
+        "Tách lời nói làm sạch âm thanh của bạn. Tính năng này không tắt tiếng bạn. Để chắc chắn không ai nghe thấy bạn, hãy tắt chính micrô."
+      ],
+      "faq": [
+        {
+          "q": "Tại sao tôi không tìm thấy Chế độ micrô trên máy Mac?",
+          "a": "Menu Chế độ micrô chỉ hiển thị khi một ứng dụng đang dùng micrô. Hãy tham gia cuộc gọi trước, sau đó bấm vào biểu tượng camera hoặc micrô trên thanh menu. Chế độ micrô yêu cầu macOS 12 Monterey trở lên."
+        },
+        {
+          "q": "Tách lời nói có hoạt động trong Zoom, Google Meet và Teams không?",
+          "a": "Tính năng này hoạt động trong các ứng dụng hỗ trợ Chế độ micrô, và điều đó thay đổi theo ứng dụng cũng như phiên bản. Hãy mở menu Chế độ micrô trong khi gọi: nếu có Tách lời nói trong danh sách thì tính năng hoạt động ở đó."
+        },
+        {
+          "q": "Tách lời nói có giống tắt tiếng không?",
+          "a": "Không. Tách lời nói loại bỏ tiếng ồn nền khi bạn nói. Tắt tiếng thì chặn mọi âm thanh từ micrô. Muffle tắt tiếng chính micrô bằng AirPods hoặc một phím tắt, trong mọi ứng dụng."
         }
       ]
     }

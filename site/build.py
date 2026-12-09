@@ -22,6 +22,8 @@ SITE = os.path.join(ROOT, "site")
 BASE_URL = "https://muffle.spendryapp.com"
 APP_STORE_URL = "https://apps.apple.com/app/muffle-mic-mute-button/id6817455178"
 SUPPORT_EMAIL = "hello@spendryapp.com"
+# The unlock price in the United States, for llms.txt. Change it here if the price changes.
+PRICE_US = "US$9.99"
 # Spendry, the budget app from the same developer: the footer links to its home page and two free
 # calculators in the visitor's language (texts taken from spendryapp.com's own translations).
 SPENDRY_LINKS = json.load(open(os.path.join(SITE, "spendry_links.json"), encoding="utf-8"))
@@ -619,7 +621,28 @@ GUIDE_IMAGE = {
     "mute-microphone-keyboard-shortcut-mac": "card-shortcut",
     "airpods-mute-not-working-on-mac": "card-airpods",
     "airpods-sound-quality-mac-calls": "card-suggestion",
+    "mute-shortcuts-mac": "card-keyboard",
+    "voice-isolation-mac": "ui-panel-live",
 }
+
+
+def guide_table(g):
+    """An optional comparison table in a guide (the app shortcuts cheat sheet): a heading, the table and a note."""
+    t = g.get("table")
+    if not t:
+        return ""
+    head = "".join(f'<th scope="col">{e(cell)}</th>' for cell in t["head"])
+
+    def key(cell):
+        # A shortcut such as "⌘ ⇧ A" stays on one line; plain words ("A key you choose") may wrap on a phone.
+        return e(cell.replace(" ", "\u00a0") if any(ch in cell for ch in "⌘⇧⌥⌃") else cell)
+
+    rows = "".join(
+        f'<tr><th scope="row">{e(row[0])}</th>' + "".join(f"<td>{key(cell)}</td>" for cell in row[1:]) + "</tr>" for row in t["rows"]
+    )
+    return (f'<h2 class="reveal">{e(t["title"])}</h2>\n'
+            f'<div class="keys reveal" role="region" aria-label="{e(t["title"])}" tabindex="0"><table><thead><tr>{head}</tr></thead>'
+            f'<tbody>{rows}</tbody></table></div>\n<p class="keys-note reveal">{e(t["note"])}</p>')
 
 
 def guide_page(lang, c, g, languages):
@@ -639,6 +662,7 @@ def guide_page(lang, c, g, languages):
 </header>
 <div class="wrap narrow prose">
 {intro}
+{guide_table(g)}
 <aside class="cta-box reveal"><img src="{{REL}}assets/icon-64.png?v={ASSET_VERSION}" alt="" width="44" height="44"><strong>{e(labels['try'])}</strong>{download_button(c, lang=lang)}</aside>
 <h2 class="reveal">{e(g['steps_title'])}</h2>
 <ol class="how-steps compact">{steps}</ol>
@@ -712,6 +736,41 @@ def privacy_page(lang, c, languages, path="privacy/"):
     return page(lang, c, path, p["title"], p["description"], body, [], languages)
 
 
+def llms_txt(c, languages):
+    """A plain summary of the site for AI assistants and their crawlers (llmstxt.org): what Muffle is, the facts
+    people ask about, and where each guide lives. English only; every page links to its other languages itself."""
+    guides = "\n".join(f"- [{g['title']}]({BASE_URL}/guides/{g['slug']}/): {g['description']}" for g in c["guides"])
+    features = "\n".join(f"- {f['title']}: {f['text']}" for f in c["features"]["items"])
+    faq = "\n".join(f"- {item['q']} {item['a']}" for item in c["faq"]["items"])
+    codes = ", ".join(prefix(code).rstrip("/") for code in languages if code != "en")
+    return f"""# Muffle
+
+> Muffle is a menu bar app for Mac that mutes your microphone in every app with a press of your AirPods or one keyboard shortcut. It turns the microphone itself off, so Google Meet, Zoom, Microsoft Teams, Slack, Discord and calls in any browser tab all hear silence.
+
+Muffle is made by an independent developer and sold on the Mac App Store. It needs macOS 14 Sonoma or later and comes in {len(languages)} languages. It is free to download: every feature is free for 3 days, then a one-time purchase of {PRICE_US} (United States price) unlocks it. There is no subscription and no account. Muffle has no analytics and no tracking, and it never records, stores or sends audio.
+
+- Mac App Store: {APP_STORE_URL}
+- Website: {BASE_URL}/
+- Support: {SUPPORT_EMAIL}
+
+## What Muffle does
+{features}
+
+## Questions people ask
+{faq}
+
+## Guides
+{guides}
+
+## More
+- [Support]({BASE_URL}/support/): {c['support']['description']}
+- [Privacy]({BASE_URL}/privacy/): {c['privacy_page']['description']}
+
+## Languages
+English is at {BASE_URL}/. Every page also exists in these languages, at {BASE_URL}/<code>/: {codes}.
+"""
+
+
 def write(path, text):
     full = os.path.join(ROOT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -762,6 +821,7 @@ def main():
           + "\n".join(entries) + "\n</urlset>\n")
     write("CNAME", BASE_URL.split("://", 1)[1] + "\n")  # GitHub Pages custom domain
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /site/\n\nSitemap: {BASE_URL}/sitemap.xml\n")
+    write("llms.txt", llms_txt(content["en"], languages))
     write("404.html", page("en", content["en"], "404.html", "Muffle", content["en"]["meta"]["home_description"],
                            '<main class="article"><header class="article-head wrap narrow center"><h1 class="display">404</h1>'
                            '<p><a class="more-link" href="{HOME}">Muffle</a></p></header></main>', [], languages,

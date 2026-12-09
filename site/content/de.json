@@ -345,6 +345,10 @@
         {
           "q": "Kann ich Push-to-Talk in Zoom nutzen?",
           "a": "Ja. Halte bei Stummschaltung einfach das Muffle-Kürzel gedrückt, um zu sprechen. Das funktioniert in Zoom und in jeder anderen App."
+        },
+        {
+          "q": "Was ist das eigene Tastenkürzel von Zoom zum Stummschalten auf dem Mac?",
+          "a": "Befehlstaste-Umschalttaste-A. Es schaltet dich stumm und wieder laut, solange Zoom die aktive App ist. Das Tastenkürzel von Muffle funktioniert aus jeder App."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Zeigt Teams mich als stummgeschaltet an?",
           "a": "Nicht immer. Muffle schaltet das Mikrofon auf Systemebene stumm, daher zeigt Teams das Mikrofon eventuell noch als aktiv an, während alle anderen Stille hören."
+        },
+        {
+          "q": "Was ist das Tastenkürzel zum Stummschalten in Teams auf dem Mac?",
+          "a": "Befehlstaste-Umschalttaste-M, solange das Teams-Fenster aktiv ist. Um bei Stummschaltung zu sprechen, halte Wahltaste-Leertaste, sobald dieses Kürzel in den Datenschutzeinstellungen von Teams aktiviert ist."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Sehen Kolleginnen und Kollegen, dass ich stummgeschaltet bin?",
           "a": "Slack zeigt dein Mikrofon möglicherweise noch als eingeschaltet an. Andere hören jedoch Stille, solange Muffle dein Mikrofon stummgeschaltet hat."
+        },
+        {
+          "q": "Mit welchem Tastenkürzel schalte ich einen Slack Huddle auf dem Mac stumm?",
+          "a": "Befehlstaste-Umschalttaste-Leertaste schaltet dich in einem Huddle stumm und wieder laut, solange Slack im Vordergrund ist. Das Tastenkürzel von Muffle funktioniert aus jeder App."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Kann ich Discord mit AirPods stummschalten?",
           "a": "Ja. Drücke während eines Sprachanrufs auf den AirPods-Stiel, um stumm- oder freizuschalten."
+        },
+        {
+          "q": "Was ist das Tastenkürzel zum Stummschalten in Discord auf dem Mac?",
+          "a": "Befehlstaste-Umschalttaste-M schaltet dich in Discord stumm und wieder laut. Für Push-to-Talk wählst du in Discord unter „Sprache & Video“ eine Taste oder nutzt das Tastenkürzel von Muffle, das in jeder App funktioniert."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Kann ich auch eine einzelne Taste wie F5 nutzen?",
           "a": "Ja. Funktionstasten funktionieren allein, andere Tasten benötigen die Control-, Wahl- oder Befehlstaste."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Mute-Tastenkürzel für Zoom, Meet, Teams und mehr auf dem Mac",
+      "description": "Das Tastenkürzel zum Stummschalten von Zoom, Google Meet, Microsoft Teams, Slack und Discord auf dem Mac in einer Tabelle, plus ein Kürzel für alle Apps.",
+      "h1": "Tastenkürzel zum Stummschalten für jede Call-App auf dem Mac",
+      "intro": [
+        "Jede Call-App hat ihr eigenes Tastenkürzel zum Stummschalten, und die meisten funktionieren nur, solange das Fenster der App im Vordergrund ist. Diese Tabelle zeigt sie für die Mac-Versionen der meistgenutzten Apps.",
+        "Wenn du den ganzen Tag zwischen Apps wechselst, ist ein Kürzel für alles einfacher. Muffle schaltet das Mikrofon selbst stumm, also funktionieren dieselben Tasten in jeder App und in jedem Browser-Tab."
+      ],
+      "table": {
+        "title": "Tastenkürzel zum Stummschalten auf dem Mac",
+        "head": [
+          "App",
+          "Stumm ein oder aus",
+          "Zum Sprechen halten"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Leertaste"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Leertaste"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Leertaste"
+          ],
+          [
+            "Slack Huddles",
+            "⌘ ⇧ Leertaste",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "Eine Taste deiner Wahl"
+          ],
+          [
+            "Muffle, in jeder App",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ ist die Befehlstaste, ⇧ die Umschalttaste, ⌥ die Wahltaste und ⌃ die Control-Taste. „Zum Sprechen halten“ funktioniert, sobald du es in den Einstellungen der jeweiligen App aktivierst."
+      },
+      "steps_title": "Ein Tastenkürzel zum Stummschalten in jeder App",
+      "steps": [
+        "Installiere Muffle und öffne die Einstellungen, dann „Tastatur“.",
+        "Behalte Control-Wahltaste-M oder nimm ein eigenes Tastenkürzel auf.",
+        "Drücke es in einer beliebigen App, um stummzuschalten. Das Muffle-Symbol in der Menüleiste wird rot.",
+        "Halte das Tastenkürzel bei Stummschaltung gedrückt, um zu sprechen, und lass es los, um wieder stumm zu sein."
+      ],
+      "tips": [
+        "Das eigene Kürzel einer App braucht ihr Fenster im Vordergrund. Ein globales Tastenkürzel funktioniert auch, während du deinen Bildschirm teilst oder in einer anderen App deine Notizen liest.",
+        "Muffle schaltet das Mikrofon stumm, nicht die Taste der App. Die App zeigt dein Mikrofon deshalb vielleicht weiter als aktiv an. Solange das Muffle-Symbol rot ist, hören alle nur Stille."
+      ],
+      "faq": [
+        {
+          "q": "Mit welchem Tastenkürzel schalte ich Zoom auf dem Mac stumm?",
+          "a": "Befehlstaste-Umschalttaste-A schaltet dich in Zoom stumm und wieder laut. Wenn die Option in den Audioeinstellungen von Zoom aktiviert ist, kannst du bei Stummschaltung auch die Leertaste halten, um zu sprechen."
+        },
+        {
+          "q": "Mit welchem Tastenkürzel schalte ich Google Meet auf dem Mac stumm?",
+          "a": "Befehlstaste-D schaltet dein Mikrofon in Google Meet ein oder aus. Das funktioniert nur, solange der Meet-Tab im Vordergrund ist."
+        },
+        {
+          "q": "Mit welchem Tastenkürzel schalte ich Microsoft Teams auf dem Mac stumm?",
+          "a": "Befehlstaste-Umschalttaste-M schaltet dich in Teams stumm und wieder laut. Halte Wahltaste-Leertaste, um bei Stummschaltung zu sprechen, sobald dieses Kürzel in den Datenschutzeinstellungen von Teams aktiviert ist."
+        },
+        {
+          "q": "Gibt es ein Tastenkürzel zum Stummschalten für alle Apps auf dem Mac?",
+          "a": "macOS bringt keines mit. Muffle ergänzt es: ein Tastenkürzel, das das Mikrofon selbst ausschaltet und deshalb in jeder App funktioniert, auch wenn der Call im Hintergrund läuft."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Wechselt Muffle Mikrofone von selbst?",
           "a": "Nein. Muffle schlägt das bessere Mikrofon nur vor. Es ändert sich nichts, bis du auf „Wechseln“ klickst."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Stimmisolation auf dem Mac einschalten: so geht's",
+      "description": "Schalte die Stimmisolation am Mac ein und blende Hintergrundgeräusche in FaceTime, Zoom, Google Meet und anderen Calls aus. Wo das Menü „Mikrofonmodus“ ist.",
+      "h1": "So schaltest du die Stimmisolation auf dem Mac ein",
+      "intro": [
+        "Die Stimmisolation ist die in macOS eingebaute Geräuschunterdrückung. Sie behält deine Stimme und entfernt Tippen, Verkehr, Lüfter und andere Hintergrundgeräusche, live und direkt auf deinem Mac.",
+        "Sie ist einer der Mikrofonmodi, und das Menü dafür erscheint nur, während eine App dein Mikrofon verwendet. Deshalb finden die meisten es nie."
+      ],
+      "steps_title": "Stimmisolation einschalten",
+      "steps": [
+        "Starte einen Call oder nimm an einem teil, damit eine App dein Mikrofon verwendet.",
+        "Klicke auf das Kamera- oder Mikrofonsymbol, das während des Calls in der Menüleiste erscheint.",
+        "Klicke auf „Mikrofonmodus“ und wähle „Stimmisolation“.",
+        "Unter macOS 13 Ventura und macOS 12 Monterey öffnest du stattdessen das Kontrollzentrum und klickst auf „Mikrofonmodus“."
+      ],
+      "tips": [
+        "macOS merkt sich den Modus für jede App. Wähle ihn also einmal in jeder App, in der du Calls führst.",
+        "Welche Modi es gibt, hängt von der App ab. Zeigt eine App nur „Standard“, nutze die Geräuschunterdrückung in den Audioeinstellungen der App.",
+        "„Breites Spektrum“ macht das Gegenteil: Es lässt den Klang des Raums durch, für Musik oder mehrere Personen an einem Mac.",
+        "Die Stimmisolation verbessert deinen Ton. Stumm schaltet sie dich nicht. Wenn dich sicher niemand hören soll, schalte das Mikrofon selbst aus."
+      ],
+      "faq": [
+        {
+          "q": "Warum finde ich den Mikrofonmodus auf meinem Mac nicht?",
+          "a": "Das Menü „Mikrofonmodus“ erscheint nur, während eine App das Mikrofon verwendet. Tritt zuerst einem Call bei und klicke dann auf das Kamera- oder Mikrofonsymbol in der Menüleiste. Mikrofonmodi brauchen macOS 12 Monterey oder neuer."
+        },
+        {
+          "q": "Funktioniert die Stimmisolation in Zoom, Google Meet und Teams?",
+          "a": "Sie funktioniert in Apps, die Mikrofonmodi unterstützen, und das ändert sich je nach App und Version. Öffne während eines Calls das Menü „Mikrofonmodus“: Steht „Stimmisolation“ dort, funktioniert sie in dieser App."
+        },
+        {
+          "q": "Ist die Stimmisolation dasselbe wie Stummschalten?",
+          "a": "Nein. Die Stimmisolation entfernt Hintergrundgeräusche, während du sprichst. Stummschalten stoppt jeden Ton von deinem Mikrofon. Muffle schaltet das Mikrofon selbst stumm, mit deinen AirPods oder einem Tastenkürzel, in jeder App."
         }
       ]
     }

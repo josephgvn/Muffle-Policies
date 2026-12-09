@@ -345,6 +345,10 @@
         {
           "q": "Czy mogę używać funkcji naciśnij i mów (push to talk) w Zoom?",
           "a": "Tak. Gdy mikrofon jest wyciszony, przytrzymaj skrót Muffle, aby mówić. Działa to w Zoom i w każdej innej aplikacji."
+        },
+        {
+          "q": "Jaki jest własny skrót Zoom do wyciszania na Macu?",
+          "a": "Command-Shift-A. Wycisza cię i włącza dźwięk z powrotem, gdy Zoom jest aplikacją na wierzchu. Skrót Muffle działa z poziomu dowolnej aplikacji."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Czy Teams pokaże, że mam wyciszony mikrofon?",
           "a": "Nie zawsze. Muffle wycisza sam mikrofon, więc Teams może nadal pokazywać go jako włączony, podczas gdy nikt w połączeniu Cię nie słyszy."
+        },
+        {
+          "q": "Jaki jest skrót wyciszania w Teams na Macu?",
+          "a": "Command-Shift-M, gdy okno Teams jest aktywne. Aby mówić przy wyciszonym mikrofonie, przytrzymaj Option-Spacja, gdy ten skrót jest włączony w ustawieniach prywatności Teams."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Czy współpracownicy zobaczą, że mam wyciszony mikrofon?",
           "a": "Slack może nadal pokazywać mikrofon jako włączony. Gdy Muffle wycisza dźwięk, inni słyszą wyłącznie ciszę."
+        },
+        {
+          "q": "Jaki jest skrót do wyciszania Slack Huddle na Macu?",
+          "a": "Command-Shift-Spacja wycisza cię w Huddle i włącza dźwięk z powrotem, gdy Slack jest na wierzchu. Skrót Muffle działa z poziomu dowolnej aplikacji."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Czy mogę wyciszyć Discorda za pomocą AirPods?",
           "a": "Tak. Podczas połączenia głosowego naciśnij trzonek AirPods, aby wyciszyć lub włączyć mikrofon."
+        },
+        {
+          "q": "Jaki jest skrót wyciszania w Discordzie na Macu?",
+          "a": "Command-Shift-M wycisza cię w Discordzie i włącza dźwięk z powrotem. Aby korzystać z push to talk, wybierz klawisz w ustawieniach Głos i wideo w Discordzie albo użyj skrótu Muffle, który działa w każdej aplikacji."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Czy mogę użyć pojedynczego klawisza, na przykład F5?",
           "a": "Tak. Klawisze funkcyjne działają samodzielnie; inne klawisze wymagają klawisza Control, Option lub Command."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Skróty wyciszania w Zoom, Meet, Teams i innych na Macu",
+      "description": "Skrót klawiszowy do wyciszania w Zoom, Google Meet, Microsoft Teams, Slack i Discord na Macu w jednej tabeli oraz jeden skrót, który działa we wszystkich.",
+      "h1": "Skróty wyciszania dla każdej aplikacji do rozmów na Macu",
+      "intro": [
+        "Każda aplikacja do rozmów ma własny skrót wyciszania, a większość działa tylko wtedy, gdy okno tej aplikacji jest na wierzchu. Ta tabela zbiera je dla wersji na Maca najpopularniejszych aplikacji.",
+        "Jeśli cały dzień przełączasz się między aplikacjami, wygodniejszy jest jeden skrót do wszystkiego. Muffle wycisza sam mikrofon, więc te same klawisze działają w każdej aplikacji i w każdej karcie przeglądarki."
+      ],
+      "table": {
+        "title": "Skróty wyciszania na Macu",
+        "head": [
+          "Aplikacja",
+          "Wycisz lub włącz dźwięk",
+          "Przytrzymaj, aby mówić"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Spacja"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Spacja"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Spacja"
+          ],
+          [
+            "Slack Huddle",
+            "⌘ ⇧ Spacja",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "Wybrany przez ciebie klawisz"
+          ],
+          [
+            "Muffle, w każdej aplikacji",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ to Command, ⇧ to Shift, ⌥ to Option, a ⌃ to Control. Przytrzymaj, aby mówić działa po włączeniu tej opcji w ustawieniach danej aplikacji."
+      },
+      "steps_title": "Używaj jednego skrótu wyciszania w każdej aplikacji",
+      "steps": [
+        "Zainstaluj Muffle i otwórz Ustawienia, a potem Klawiatura.",
+        "Zostaw Control-Option-M albo nagraj własny skrót.",
+        "Naciśnij go w dowolnej aplikacji, aby wyciszyć. Ikona Muffle na pasku menu zmieni kolor na czerwony.",
+        "Gdy mikrofon jest wyciszony, przytrzymaj skrót, aby mówić, i puść, aby ponownie wyciszyć."
+      ],
+      "tips": [
+        "Własny skrót aplikacji wymaga, by jej okno było na wierzchu. Skrót globalny działa także wtedy, gdy udostępniasz ekran lub czytasz notatki w innej aplikacji.",
+        "Muffle wycisza mikrofon, a nie przycisk w aplikacji, więc aplikacja może nadal pokazywać mikrofon jako włączony. Dopóki ikona Muffle jest czerwona, wszyscy słyszą ciszę."
+      ],
+      "faq": [
+        {
+          "q": "Jaki jest skrót do wyciszania w Zoom na Macu?",
+          "a": "Command-Shift-A wycisza cię w Zoom i włącza dźwięk z powrotem. Jeśli opcja jest włączona w ustawieniach dźwięku Zoom, możesz też przytrzymać spację, aby mówić przy wyciszonym mikrofonie."
+        },
+        {
+          "q": "Jaki jest skrót do wyciszania w Google Meet na Macu?",
+          "a": "Command-D włącza lub wyłącza mikrofon w Google Meet. Działa tylko wtedy, gdy karta z Meet jest na wierzchu."
+        },
+        {
+          "q": "Jaki jest skrót do wyciszania w Microsoft Teams na Macu?",
+          "a": "Command-Shift-M wycisza cię w Teams i włącza dźwięk z powrotem. Przytrzymaj Option-Spacja, aby mówić przy wyciszonym mikrofonie, gdy ten skrót jest włączony w ustawieniach prywatności Teams."
+        },
+        {
+          "q": "Czy na Macu jest jeden skrót wyciszania dla wszystkich aplikacji?",
+          "a": "macOS nie ma takiego wbudowanego skrótu. Dodaje go Muffle: jeden skrót, który wyłącza sam mikrofon, więc działa w każdej aplikacji, nawet gdy rozmowa jest w tle."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Czy Muffle automatycznie przełącza mikrofony?",
           "a": "Nie. Muffle jedynie sugeruje lepszy mikrofon. Nic się nie zmieni, dopóki nie klikniesz Przełącz."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Jak włączyć Izolację głosu na Macu",
+      "description": "Włącz Izolację głosu na Macu, aby usunąć hałas w tle w FaceTime, Zoom, Google Meet i innych rozmowach. Gdzie jest menu Tryb mikrofonu i co robi każdy tryb.",
+      "h1": "Jak włączyć Izolację głosu na Macu",
+      "intro": [
+        "Izolacja głosu to redukcja szumów wbudowana w macOS. Zachowuje twój głos i usuwa stukanie w klawiaturę, ruch uliczny, wentylatory i inne dźwięki tła, na żywo, na twoim Macu.",
+        "To jeden z trybów mikrofonu, a ich menu pojawia się tylko wtedy, gdy jakaś aplikacja używa mikrofonu. Dlatego większość osób nigdy go nie znajduje."
+      ],
+      "steps_title": "Włącz Izolację głosu",
+      "steps": [
+        "Rozpocznij rozmowę lub dołącz do niej, aby jakaś aplikacja używała mikrofonu.",
+        "Kliknij ikonę kamery lub mikrofonu, która pojawia się na pasku menu podczas rozmowy.",
+        "Kliknij Tryb mikrofonu i wybierz Izolacja głosu.",
+        "W macOS 13 Ventura i macOS 12 Monterey otwórz zamiast tego centrum sterowania i kliknij Tryb mikrofonu."
+      ],
+      "tips": [
+        "macOS pamięta tryb osobno dla każdej aplikacji, więc wybierz go raz w każdej aplikacji, w której prowadzisz rozmowy.",
+        "Dostępne tryby zależą od aplikacji. Jeśli aplikacja pokazuje tylko tryb Standardowy, użyj usuwania szumów w jej własnych ustawieniach dźwięku.",
+        "Szerokie spektrum działa odwrotnie: zachowuje dźwięk otoczenia, do muzyki albo dla kilku osób przy jednym Macu.",
+        "Izolacja głosu oczyszcza twój dźwięk. Nie wycisza cię. Aby mieć pewność, że nikt cię nie słyszy, wyłącz sam mikrofon."
+      ],
+      "faq": [
+        {
+          "q": "Dlaczego nie mogę znaleźć Trybu mikrofonu na Macu?",
+          "a": "Menu Tryb mikrofonu pojawia się tylko wtedy, gdy aplikacja używa mikrofonu. Najpierw dołącz do rozmowy, a potem kliknij ikonę kamery lub mikrofonu na pasku menu. Tryby mikrofonu wymagają macOS 12 Monterey lub nowszego."
+        },
+        {
+          "q": "Czy Izolacja głosu działa w Zoom, Google Meet i Teams?",
+          "a": "Działa w aplikacjach obsługujących tryby mikrofonu, a to zależy od aplikacji i jej wersji. Otwórz menu Tryb mikrofonu podczas rozmowy: jeśli jest tam Izolacja głosu, to w tej aplikacji działa."
+        },
+        {
+          "q": "Czy Izolacja głosu to to samo co wyciszenie?",
+          "a": "Nie. Izolacja głosu usuwa hałas w tle, gdy mówisz. Wyciszenie zatrzymuje cały dźwięk z mikrofonu. Muffle wycisza sam mikrofon za pomocą AirPods lub jednego skrótu, w każdej aplikacji."
         }
       ]
     }

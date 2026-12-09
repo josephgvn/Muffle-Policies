@@ -345,6 +345,10 @@
         {
           "q": "Pot folosi funcția de apăsare pentru a vorbi în Zoom?",
           "a": "Da. Cât timp microfonul este oprit, țineți apăsată combinația Muffle pentru a vorbi. Funcționează în Zoom și în orice altă aplicație."
+        },
+        {
+          "q": "Care este combinația proprie din Zoom pentru dezactivarea microfonului pe Mac?",
+          "a": "Comandă-Shift-A. Vă dezactivează și vă reactivează microfonul cât timp Zoom este aplicația din prim-plan. Combinația de taste Muffle funcționează din orice aplicație."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Va afișa Teams că am microfonul dezactivat?",
           "a": "Nu întotdeauna. Muffle dezactivează chiar microfonul fizic, așa că Teams poate indica în continuare că microfonul este pornit, deși ceilalți aud doar liniște."
+        },
+        {
+          "q": "Care este combinația de taste din Teams pentru dezactivarea microfonului pe Mac?",
+          "a": "Comandă-Shift-M, cât timp fereastra Teams este activă. Ca să vorbiți cât timp microfonul este dezactivat, țineți apăsat Opțiune-Spațiu după ce activați această combinație în configurările de confidențialitate din Teams."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Vor vedea colegii că am microfonul dezactivat?",
           "a": "Slack poate afișa în continuare microfonul ca activ. Colegii aud doar liniște cât timp Muffle vă ține pe mut."
+        },
+        {
+          "q": "Care este combinația de taste pentru dezactivarea microfonului într-un Slack Huddle pe Mac?",
+          "a": "Comandă-Shift-Spațiu vă dezactivează și vă reactivează microfonul într-un huddle cât timp Slack este în prim-plan. Combinația de taste Muffle funcționează din orice aplicație."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Pot dezactiva microfonul în Discord folosind AirPods?",
           "a": "Da. În timpul unui apel vocal, apăsați tija căștilor AirPods pentru a dezactiva sau activa microfonul."
+        },
+        {
+          "q": "Care este combinația de taste din Discord pentru dezactivarea microfonului pe Mac?",
+          "a": "Comandă-Shift-M vă dezactivează și vă reactivează microfonul în Discord. Pentru push to talk, alegeți o tastă în configurările Voce și video din Discord sau folosiți combinația Muffle, care funcționează în orice aplicație."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Pot folosi o singură tastă, cum ar fi F5?",
           "a": "Da. Tastele funcționale merg singure; alte taste necesită Control, Opțiune sau Comandă."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Scurtături pentru mut în Zoom, Meet, Teams și altele pe Mac",
+      "description": "Scurtătura de tastatură pentru dezactivarea microfonului în Zoom, Google Meet, Microsoft Teams, Slack și Discord pe Mac, într-un tabel, plus una pentru toate.",
+      "h1": "Scurtături pentru microfon în fiecare aplicație de apeluri pe Mac",
+      "intro": [
+        "Fiecare aplicație de apeluri are propria combinație de taste pentru dezactivarea microfonului, iar cele mai multe funcționează doar cât timp fereastra aplicației este în prim-plan. Acest tabel le adună pentru versiunile de Mac ale celor mai folosite aplicații.",
+        "Dacă treceți toată ziua de la o aplicație la alta, o singură combinație pentru toate este mai simplă. Muffle dezactivează microfonul în sine, așa că aceleași taste funcționează în orice aplicație și în orice filă de browser."
+      ],
+      "table": {
+        "title": "Scurtături pentru microfon pe Mac",
+        "head": [
+          "Aplicație",
+          "Dezactivare sau activare",
+          "Țineți apăsat pentru a vorbi"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Spațiu"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Spațiu"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Spațiu"
+          ],
+          [
+            "Slack Huddle",
+            "⌘ ⇧ Spațiu",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "O tastă aleasă de dvs."
+          ],
+          [
+            "Muffle, în orice aplicație",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ este Comandă, ⇧ este Shift, ⌥ este Opțiune, iar ⌃ este Control. Țineți apăsat pentru a vorbi funcționează după ce activați opțiunea în configurările fiecărei aplicații."
+      },
+      "steps_title": "Folosiți o singură combinație de taste în orice aplicație",
+      "steps": [
+        "Instalați Muffle și deschideți Configurări, apoi Tastatură.",
+        "Păstrați Control-Opțiune-M sau înregistrați o combinație proprie.",
+        "Apăsați-o în orice aplicație pentru a dezactiva microfonul. Iconița Muffle din bara de meniu devine roșie.",
+        "Cât timp microfonul este dezactivat, țineți apăsată combinația ca să vorbiți, apoi eliberați pentru a-l dezactiva din nou."
+      ],
+      "tips": [
+        "Combinația proprie a unei aplicații are nevoie ca fereastra ei să fie în prim-plan. O combinație globală funcționează și în timp ce partajați ecranul sau vă citiți notițele în altă aplicație.",
+        "Muffle dezactivează microfonul, nu butonul aplicației, așa că aplicația poate arăta în continuare microfonul ca fiind pornit. Toată lumea aude liniște cât timp iconița Muffle este roșie."
+      ],
+      "faq": [
+        {
+          "q": "Care este combinația de taste pentru dezactivarea microfonului în Zoom pe Mac?",
+          "a": "Comandă-Shift-A vă dezactivează și vă reactivează microfonul în Zoom. Dacă opțiunea este activată în configurările audio din Zoom, puteți și să țineți apăsată bara de spațiu ca să vorbiți cât timp microfonul este dezactivat."
+        },
+        {
+          "q": "Care este combinația de taste pentru dezactivarea microfonului în Google Meet pe Mac?",
+          "a": "Comandă-D pornește sau oprește microfonul în Google Meet. Funcționează doar cât timp fila Meet este în prim-plan."
+        },
+        {
+          "q": "Care este combinația de taste pentru dezactivarea microfonului în Microsoft Teams pe Mac?",
+          "a": "Comandă-Shift-M vă dezactivează și vă reactivează microfonul în Teams. Țineți apăsat Opțiune-Spațiu ca să vorbiți cât timp microfonul este dezactivat, după ce activați această combinație în configurările de confidențialitate din Teams."
+        },
+        {
+          "q": "Există o singură combinație de taste pentru microfon în toate aplicațiile pe Mac?",
+          "a": "macOS nu are una integrată. Muffle o adaugă: o combinație care oprește microfonul în sine și funcționează de aceea în orice aplicație, chiar și când apelul este în fundal."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Comută Muffle microfoanele de la sine?",
           "a": "Nu. Muffle doar sugerează microfonul mai bun. Nimic nu se modifică până când nu faceți clic pe Comută."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Cum activați Izolare voce pe Mac",
+      "description": "Activați Izolare voce pe Mac pentru a reduce zgomotul de fundal în FaceTime, Zoom, Google Meet și alte apeluri. Unde se află meniul Mod microfon.",
+      "h1": "Cum activați Izolare voce pe Mac",
+      "intro": [
+        "Izolare voce este reducerea zgomotului integrată în macOS. Vă păstrează vocea și elimină tastatul, traficul, ventilatoarele și alte zgomote de fundal, în timp real, pe Mac.",
+        "Este unul dintre modurile de microfon, iar meniul lor apare doar cât timp o aplicație vă folosește microfonul. De aceea, cei mai mulți oameni nu îl găsesc niciodată."
+      ],
+      "steps_title": "Activarea opțiunii Izolare voce",
+      "steps": [
+        "Începeți un apel sau intrați într-unul, astfel încât o aplicație să vă folosească microfonul.",
+        "Faceți clic pe iconița de cameră sau de microfon care apare în bara de meniu în timpul apelului.",
+        "Faceți clic pe Mod microfon și alegeți Izolare voce.",
+        "Pe macOS 13 Ventura și macOS 12 Monterey, deschideți în schimb Centrul de control și faceți clic pe Mod microfon."
+      ],
+      "tips": [
+        "macOS reține modul pentru fiecare aplicație, așa că alegeți-l o dată în fiecare aplicație în care purtați apeluri.",
+        "Modurile disponibile depind de aplicație. Dacă o aplicație afișează doar Standard, folosiți reducerea zgomotului din configurările audio ale aplicației.",
+        "Spectru larg face opusul: păstrează sunetul încăperii, pentru muzică sau pentru mai multe persoane în jurul unui Mac.",
+        "Izolare voce vă curăță sunetul. Nu vă dezactivează microfonul. Ca să fiți sigur că nu vă aude nimeni, opriți microfonul în sine."
+      ],
+      "faq": [
+        {
+          "q": "De ce nu găsesc Mod microfon pe Mac?",
+          "a": "Meniul Mod microfon apare doar cât timp o aplicație folosește microfonul. Intrați mai întâi într-un apel, apoi faceți clic pe iconița de cameră sau de microfon din bara de meniu. Modurile de microfon necesită macOS 12 Monterey sau o versiune ulterioară."
+        },
+        {
+          "q": "Funcționează Izolare voce în Zoom, Google Meet și Teams?",
+          "a": "Funcționează în aplicațiile compatibile cu modurile de microfon, iar acest lucru diferă în funcție de aplicație și de versiune. Deschideți meniul Mod microfon în timpul unui apel: dacă Izolare voce apare în listă, funcționează acolo."
+        },
+        {
+          "q": "Este Izolare voce același lucru cu dezactivarea microfonului?",
+          "a": "Nu. Izolare voce elimină zgomotul de fundal în timp ce vorbiți. Dezactivarea oprește orice sunet de la microfon. Muffle dezactivează microfonul în sine cu AirPods sau cu o combinație de taste, în orice aplicație."
         }
       ]
     }

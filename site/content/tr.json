@@ -345,6 +345,10 @@
         {
           "q": "Zoom'da bas konuş özelliğini kullanabilir miyim?",
           "a": "Evet. Mikrofon sessizdeyken konuşmak için Muffle kısayolunu basılı tut. Bu özellik Zoom'da ve diğer tüm uygulamalarda çalışır."
+        },
+        {
+          "q": "Mac'te Zoom'un kendi susturma kısayolu nedir?",
+          "a": "Command-Shift-A. Zoom öndeki uygulamayken seni susturur ve sesini geri açar. Muffle kısayolu ise her uygulamada çalışır."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Teams beni sessizde olarak gösterir mi?",
           "a": "Her zaman değil. Muffle doğrudan donanım mikrofonunu susturur; bu yüzden görüşmedekiler sessizlik duysa da Teams mikrofonu açık gösterebilir."
+        },
+        {
+          "q": "Mac'te Teams'in susturma kısayolu nedir?",
+          "a": "Teams penceresi etkinken Command-Shift-M. Sessizdeyken konuşmak için, bu kısayolu Teams'in gizlilik ayarlarında açtıktan sonra Option-Boşluk tuşlarını basılı tut."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Ekip arkadaşlarım sessizde olduğumu görebilir mi?",
           "a": "Slack mikrofonunu açık göstermeye devam edebilir. Muffle seni susturduğu sürece karşı tarafa yalnızca sessizlik gider."
+        },
+        {
+          "q": "Mac'te Slack huddle'ı susturma kısayolu nedir?",
+          "a": "Command-Shift-Boşluk, Slack öndeyken bir huddle'da seni susturur ve sesini geri açar. Muffle kısayolu ise her uygulamada çalışır."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Discord'u AirPods ile susturabilir miyim?",
           "a": "Evet. Sesli görüşme sırasında susturmak veya açmak için AirPods sapına bas."
+        },
+        {
+          "q": "Mac'te Discord'un susturma kısayolu nedir?",
+          "a": "Command-Shift-M, Discord'da seni susturur ve sesini geri açar. Bas-konuş için Discord'un Ses ve Görüntü ayarlarından bir tuş seç ya da her uygulamada çalışan Muffle kısayolunu kullan."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "F5 gibi tek bir tuş kullanabilir miyim?",
           "a": "Evet. Fonksiyon tuşları tek başına çalışır; diğer tuşlar için Control, Option veya Command gerekir."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Mac'te Zoom, Meet, Teams ve Diğerleri için Susturma Kısayolları",
+      "description": "Mac'te Zoom, Google Meet, Microsoft Teams, Slack ve Discord'u susturan klavye kısayolları tek tabloda. Üstüne hepsinde çalışan tek bir kısayol.",
+      "h1": "Mac'te her görüşme uygulaması için susturma kısayolları",
+      "intro": [
+        "Her görüşme uygulamasının kendi susturma kısayolu vardır ve çoğu yalnızca o uygulamanın penceresi öndeyken çalışır. Bu tablo, en çok kullanılan uygulamaların Mac sürümlerindeki kısayolları bir araya getiriyor.",
+        "Gün boyu uygulamalar arasında gidip geliyorsan her şey için tek kısayol daha kolaydır. Muffle doğrudan mikrofonu susturur, bu yüzden aynı tuşlar her uygulamada ve her tarayıcı sekmesinde çalışır."
+      ],
+      "table": {
+        "title": "Mac'te susturma kısayolları",
+        "head": [
+          "Uygulama",
+          "Sustur veya aç",
+          "Konuşmak için basılı tut"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Boşluk"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Boşluk"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Boşluk"
+          ],
+          [
+            "Slack huddle",
+            "⌘ ⇧ Boşluk",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "Seçtiğin bir tuş"
+          ],
+          [
+            "Muffle, her uygulamada",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ Command, ⇧ Shift, ⌥ Option ve ⌃ Control tuşudur. Basılı tutup konuşma, her uygulamanın kendi ayarlarında açtıktan sonra çalışır."
+      },
+      "steps_title": "Her uygulamada tek susturma kısayolu kullan",
+      "steps": [
+        "Muffle'ı kur, Ayarlar'ı ve ardından Klavye'yi aç.",
+        "Control-Option-M'i bırak ya da kendi kısayolunu kaydet.",
+        "Susturmak için herhangi bir uygulamada kısayola bas. Menü çubuğundaki Muffle ikonu kırmızıya döner.",
+        "Sessizdeyken konuşmak için kısayolu basılı tut, susmak için tuşu bırak."
+      ],
+      "tips": [
+        "Bir uygulamanın kendi kısayolu, penceresinin önde olmasını ister. Genel bir kısayol, ekranını paylaşırken ya da başka bir uygulamada notlarını okurken de çalışır.",
+        "Muffle uygulamanın düğmesini değil mikrofonu susturur, bu yüzden uygulama mikrofonunu hâlâ açık gösterebilir. Muffle ikonu kırmızıyken herkes yalnızca sessizlik duyar."
+      ],
+      "faq": [
+        {
+          "q": "Mac'te Zoom'u susturma kısayolu nedir?",
+          "a": "Command-Shift-A, Zoom'da seni susturur ve sesini geri açar. Seçenek Zoom'un ses ayarlarında açıksa, sessizdeyken konuşmak için Boşluk tuşunu da basılı tutabilirsin."
+        },
+        {
+          "q": "Mac'te Google Meet'i susturma kısayolu nedir?",
+          "a": "Command-D, Google Meet'te mikrofonunu açar veya kapatır. Yalnızca Meet sekmesi öndeyken çalışır."
+        },
+        {
+          "q": "Mac'te Microsoft Teams'i susturma kısayolu nedir?",
+          "a": "Command-Shift-M, Teams'te seni susturur ve sesini geri açar. Bu kısayolu Teams'in gizlilik ayarlarında açtıktan sonra, sessizdeyken konuşmak için Option-Boşluk tuşlarını basılı tut."
+        },
+        {
+          "q": "Mac'te her uygulama için tek bir susturma kısayolu var mı?",
+          "a": "macOS'te yerleşik olarak yok. Muffle bunu ekler: doğrudan mikrofonu kapatan tek bir kısayol. Bu yüzden görüşme arka planda olsa bile her uygulamada çalışır."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Muffle mikrofonu kendi kendine değiştirir mi?",
           "a": "Hayır. Muffle sadece daha uygun mikrofonu önerir. Sen Değiştir'e tıklamadıkça hiçbir şey değişmez."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Mac'te Ses İzolasyonu Nasıl Açılır?",
+      "description": "Mac'inde Ses İzolasyonu'nu açarak FaceTime, Zoom, Google Meet ve diğer görüşmelerde arka plan gürültüsünü kes. Mikrofon Modu menüsü nerede, hangi mod ne yapar?",
+      "h1": "Mac'te Ses İzolasyonu nasıl açılır?",
+      "intro": [
+        "Ses İzolasyonu, macOS'e yerleşik gürültü engellemedir. Sesini korur; klavye sesini, trafiği, vantilatörleri ve diğer arka plan gürültüsünü canlı olarak, Mac'inde temizler.",
+        "Mikrofon Modları'ndan biridir ve bu modların menüsü yalnızca bir uygulama mikrofonunu kullanırken görünür. Çoğu kişinin onu hiç bulamamasının nedeni bu."
+      ],
+      "steps_title": "Ses İzolasyonu'nu aç",
+      "steps": [
+        "Bir uygulama mikrofonunu kullansın diye bir görüşme başlat ya da bir görüşmeye katıl.",
+        "Görüşme sırasında menü çubuğunda beliren kamera veya mikrofon simgesine tıkla.",
+        "Mikrofon Modu'na tıkla ve Ses İzolasyonu'nu seç.",
+        "macOS 13 Ventura ve macOS 12 Monterey'de bunun yerine Denetim Merkezi'ni aç ve Mikrofon Modu'na tıkla."
+      ],
+      "tips": [
+        "macOS modu her uygulama için ayrı hatırlar. Görüşme yaptığın her uygulamada bir kez seçmen yeterli.",
+        "Sunulan modlar uygulamaya göre değişir. Bir uygulama yalnızca Standart'ı gösteriyorsa o uygulamanın kendi ses ayarlarındaki gürültü gidermeyi kullan.",
+        "Geniş Spektrum tersini yapar: müzik ya da tek Mac'in etrafındaki birkaç kişi için odanın sesini korur.",
+        "Ses İzolasyonu sesini temizler. Seni susturmaz. Kimsenin seni duymadığından emin olmak için mikrofonun kendisini kapat."
+      ],
+      "faq": [
+        {
+          "q": "Mac'imde Mikrofon Modu'nu neden bulamıyorum?",
+          "a": "Mikrofon Modu menüsü yalnızca bir uygulama mikrofonu kullanırken görünür. Önce bir görüşmeye katıl, sonra menü çubuğundaki kamera veya mikrofon simgesine tıkla. Mikrofon Modları için macOS 12 Monterey veya sonrası gerekir."
+        },
+        {
+          "q": "Ses İzolasyonu Zoom, Google Meet ve Teams'te çalışır mı?",
+          "a": "Mikrofon Modları'nı destekleyen uygulamalarda çalışır ve bu, uygulamaya ve sürümüne göre değişir. Görüşme sırasında Mikrofon Modu menüsünü aç: Ses İzolasyonu listede varsa orada çalışır."
+        },
+        {
+          "q": "Ses İzolasyonu susturmayla aynı şey mi?",
+          "a": "Hayır. Ses İzolasyonu sen konuşurken arka plan gürültüsünü temizler. Susturma ise mikrofonundan gelen tüm sesi keser. Muffle, AirPods'unla ya da tek kısayolla her uygulamada mikrofonun kendisini susturur."
         }
       ]
     }

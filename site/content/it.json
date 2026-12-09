@@ -345,6 +345,10 @@
         {
           "q": "Posso usare la funzione premi per parlare su Zoom?",
           "a": "Sì. Quando il microfono è disattivato, tieni premuta la scorciatoia di Muffle per parlare. Funziona su Zoom e in qualsiasi altra app."
+        },
+        {
+          "q": "Qual è la scorciatoia di Zoom per il muto su Mac?",
+          "a": "Comando-Maiuscole-A. Attiva e disattiva il tuo audio mentre Zoom è l'app in primo piano. La scorciatoia di Muffle funziona da qualsiasi app."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Teams mostrerà che ho il microfono disattivato?",
           "a": "Non sempre. Muffle disattiva il microfono a livello hardware o di sistema, quindi Teams potrebbe mostrare il microfono ancora acceso mentre tutti sentono silenzio."
+        },
+        {
+          "q": "Qual è la scorciatoia di Teams per il muto su Mac?",
+          "a": "Comando-Maiuscole-M, mentre la finestra di Teams è attiva. Per parlare da muto, tieni premuto Opzione-Spazio dopo aver attivato questa scorciatoia nelle impostazioni sulla privacy di Teams."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "I colleghi vedranno che ho il microfono disattivato?",
           "a": "Slack potrebbe mostrare il microfono ancora acceso. Gli altri sentiranno silenzio finché Muffle mantiene il microfono disattivato."
+        },
+        {
+          "q": "Qual è la scorciatoia per il muto in una riunione rapida di Slack su Mac?",
+          "a": "Comando-Maiuscole-Spazio attiva e disattiva il tuo audio in una riunione rapida mentre Slack è in primo piano. La scorciatoia di Muffle funziona da qualsiasi app."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Posso disattivare Discord con gli AirPods?",
           "a": "Sì. Durante una chiamata vocale, premi lo stelo degli AirPods per disattivare o attivare il microfono."
+        },
+        {
+          "q": "Qual è la scorciatoia di Discord per il muto su Mac?",
+          "a": "Comando-Maiuscole-M attiva e disattiva il tuo audio in Discord. Per il push to talk, scegli un tasto nelle impostazioni Voce e video di Discord, oppure usa la scorciatoia di Muffle, che funziona in ogni app."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Posso usare un singolo tasto, come F5?",
           "a": "Sì. I tasti funzione funzionano da soli; gli altri tasti richiedono Control, Opzione o Comando."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Scorciatoie per il muto in Zoom, Meet, Teams e altre su Mac",
+      "description": "La scorciatoia da tastiera per disattivare il microfono in Zoom, Google Meet, Microsoft Teams, Slack e Discord su Mac in una tabella, più una valida per tutte.",
+      "h1": "Le scorciatoie per il muto in ogni app di chiamata su Mac",
+      "intro": [
+        "Ogni app di chiamata ha la propria scorciatoia per il muto, e quasi tutte funzionano solo quando la finestra dell'app è in primo piano. Questa tabella le raccoglie per le versioni Mac delle app più usate.",
+        "Se passi da un'app all'altra tutto il giorno, una sola scorciatoia per tutto è più comoda. Muffle disattiva il microfono stesso, quindi gli stessi tasti funzionano in ogni app e in ogni scheda del browser."
+      ],
+      "table": {
+        "title": "Scorciatoie per il muto su Mac",
+        "head": [
+          "App",
+          "Attiva o disattiva il muto",
+          "Tieni premuto per parlare"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Spazio"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Spazio"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Spazio"
+          ],
+          [
+            "Riunioni rapide di Slack",
+            "⌘ ⇧ Spazio",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "Un tasto a tua scelta"
+          ],
+          [
+            "Muffle, in ogni app",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ è Comando, ⇧ è Maiuscole, ⌥ è Opzione e ⌃ è Control. Tieni premuto per parlare funziona dopo averlo attivato nelle impostazioni di ciascuna app."
+      },
+      "steps_title": "Usa una sola scorciatoia per il muto in ogni app",
+      "steps": [
+        "Installa Muffle e apri Impostazioni, poi Tastiera.",
+        "Mantieni Control-Opzione-M o registra una scorciatoia tua.",
+        "Premila in qualsiasi app per disattivare il microfono. L'icona di Muffle nella barra dei menu diventa rossa.",
+        "Da muto, tieni premuta la scorciatoia per parlare e rilasciala per disattivare di nuovo il microfono."
+      ],
+      "tips": [
+        "La scorciatoia di un'app richiede la sua finestra in primo piano. Una scorciatoia globale funziona anche mentre condividi lo schermo o leggi i tuoi appunti in un'altra app.",
+        "Muffle disattiva il microfono, non il pulsante dell'app, quindi l'app potrebbe mostrare ancora il microfono come attivo. Tutti sentono silenzio finché l'icona di Muffle è rossa."
+      ],
+      "faq": [
+        {
+          "q": "Qual è la scorciatoia per il muto in Zoom su Mac?",
+          "a": "Comando-Maiuscole-A attiva e disattiva il tuo audio in Zoom. Se l'opzione è attiva nelle impostazioni audio di Zoom, puoi anche tenere premuto Spazio per parlare da muto."
+        },
+        {
+          "q": "Qual è la scorciatoia per il muto in Google Meet su Mac?",
+          "a": "Comando-D attiva o disattiva il microfono in Google Meet. Funziona solo quando la scheda di Meet è in primo piano."
+        },
+        {
+          "q": "Qual è la scorciatoia per il muto in Microsoft Teams su Mac?",
+          "a": "Comando-Maiuscole-M attiva e disattiva il tuo audio in Teams. Tieni premuto Opzione-Spazio per parlare da muto, dopo aver attivato questa scorciatoia nelle impostazioni sulla privacy di Teams."
+        },
+        {
+          "q": "Esiste una scorciatoia per il muto valida per tutte le app su Mac?",
+          "a": "macOS non ne ha una. La aggiunge Muffle: una scorciatoia che spegne il microfono stesso e quindi funziona in ogni app, anche quando la chiamata è in background."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Muffle cambia i microfoni da solo?",
           "a": "No. Muffle si limita a suggerire il microfono più adatto. Nulla cambia finché non clicchi su \"Cambia\"."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Come attivare l'isolamento vocale su Mac",
+      "description": "Attiva l'isolamento vocale sul Mac per ridurre i rumori di sottofondo in FaceTime, Zoom, Google Meet e altre chiamate. Dove si trova il menu Modalità microfono.",
+      "h1": "Come attivare l'isolamento vocale su Mac",
+      "intro": [
+        "L'isolamento vocale è la riduzione del rumore integrata in macOS. Mantiene la tua voce ed elimina il rumore dei tasti, il traffico, le ventole e gli altri rumori di sottofondo, in tempo reale, sul tuo Mac.",
+        "È una delle modalità microfono, e il loro menu compare solo mentre un'app sta usando il microfono. Per questo quasi nessuno lo trova."
+      ],
+      "steps_title": "Attivare l'isolamento vocale",
+      "steps": [
+        "Avvia una chiamata o partecipa a una, così un'app usa il tuo microfono.",
+        "Fai clic sull'icona della fotocamera o del microfono che compare nella barra dei menu durante la chiamata.",
+        "Fai clic su “Modalità microfono” e scegli “Isolamento vocale”.",
+        "Su macOS 13 Ventura e macOS 12 Monterey apri invece Centro di Controllo e fai clic su “Modalità microfono”."
+      ],
+      "tips": [
+        "macOS ricorda la modalità per ogni app: sceglila una volta in ogni app in cui fai chiamate.",
+        "Le modalità disponibili dipendono dall'app. Se un'app mostra solo Standard, usa la riduzione del rumore nelle impostazioni audio dell'app.",
+        "“Ampio spettro” fa il contrario: mantiene il suono della stanza, per la musica o per più persone intorno a un solo Mac.",
+        "L'isolamento vocale pulisce il tuo audio. Non ti mette in muto. Per essere certo che nessuno ti senta, spegni il microfono stesso."
+      ],
+      "faq": [
+        {
+          "q": "Perché non trovo Modalità microfono sul mio Mac?",
+          "a": "Il menu “Modalità microfono” compare solo mentre un'app sta usando il microfono. Entra prima in una chiamata, poi fai clic sull'icona della fotocamera o del microfono nella barra dei menu. Le modalità microfono richiedono macOS 12 Monterey o versioni successive."
+        },
+        {
+          "q": "L'isolamento vocale funziona in Zoom, Google Meet e Teams?",
+          "a": "Funziona nelle app che supportano le modalità microfono, e questo cambia in base all'app e alla versione. Apri il menu “Modalità microfono” durante una chiamata: se c'è “Isolamento vocale”, lì funziona."
+        },
+        {
+          "q": "L'isolamento vocale è la stessa cosa del muto?",
+          "a": "No. L'isolamento vocale elimina i rumori di sottofondo mentre parli. Il muto blocca ogni suono dal microfono. Muffle disattiva il microfono stesso con gli AirPods o una scorciatoia, in ogni app."
         }
       ]
     }

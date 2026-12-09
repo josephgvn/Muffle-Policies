@@ -332,6 +332,15 @@ details[open] summary::after { transform: translateY(2px) rotate(-135deg); }
 .guide-shot { margin: 48px 0 32px; background: var(--bg-alt); border-radius: var(--radius); padding: clamp(20px, 4vw, 48px); display: flex; justify-content: center; }
 .guide-shot img { max-height: 520px; width: auto; }
 .guide-shot.card img { max-height: 380px; max-width: min(100%, 560px); filter: var(--lift); }
+.keys { overflow-x: auto; background: var(--bg-alt); border-radius: 22px; padding: 8px 24px; }
+.keys:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.keys table { width: 100%; border-collapse: collapse; font-size: 18px; }
+.keys th, .keys td { text-align: start; padding: 17px 10px; border-bottom: 1px solid var(--line); }
+.keys thead th { font-size: 14px; font-weight: 600; color: var(--text-2); }
+.keys tbody th { font-weight: 600; }
+.keys tbody tr:last-child th, .keys tbody tr:last-child td { border-bottom: 0; color: var(--accent); }
+.keys-note { font-size: 15px !important; color: var(--text-2); margin: 12px 4px 0; }
+@media (max-width: 640px) { .keys { padding: 4px 12px; } .keys table { font-size: 16px; } .keys th, .keys td { padding: 14px 6px; } }
 .tips { list-style: none; padding: 0; margin: 28px 0; display: grid; gap: 12px; }
 .tips li { position: relative; background: var(--bg-alt); border-radius: 18px; padding-block: 18px; padding-inline: 48px 22px; }
 .tips li::before { content: ""; position: absolute; inset-inline-start: 22px; top: 27px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }

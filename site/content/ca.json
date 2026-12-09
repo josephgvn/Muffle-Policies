@@ -345,6 +345,10 @@
         {
           "q": "Puc prémer per parlar a Zoom?",
           "a": "Sí. Mentre estiguis silenciat, mantén premuda la drecera de Muffle per parlar. Funciona a Zoom i a qualsevol altra app."
+        },
+        {
+          "q": "Quina és la drecera pròpia de Zoom per silenciar al Mac?",
+          "a": "Ordre-Majúscules-A. Et silencia i et torna a activar mentre Zoom és l'app en primer pla. La drecera de Muffle funciona des de qualsevol app."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Teams mostrarà que estic silenciat?",
           "a": "No sempre. Muffle silencia el micròfon, de manera que Teams pot continuar mostrant-lo com a actiu mentre tothom sent silenci."
+        },
+        {
+          "q": "Quina és la drecera de Teams per silenciar al Mac?",
+          "a": "Ordre-Majúscules-M, mentre la finestra de Teams és activa. Per parlar mentre estàs silenciat, mantén premut Opció-Espai un cop activada aquesta drecera a la configuració de privacitat de Teams."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Els companys d'equip veuran que estic silenciat?",
           "a": "Slack pot continuar mostrant el micròfon com a activat. Els altres sentiran silenci mentre Muffle et mantingui silenciat."
+        },
+        {
+          "q": "Quina és la drecera per silenciar una conversa de Slack al Mac?",
+          "a": "Ordre-Majúscules-Espai et silencia i et torna a activar en una conversa mentre Slack és en primer pla. La drecera de Muffle funciona des de qualsevol app."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Puc silenciar Discord amb els AirPods?",
           "a": "Sí. Durant una trucada de veu, prem la vareta dels AirPods per silenciar o activar el so."
+        },
+        {
+          "q": "Quina és la drecera de Discord per silenciar al Mac?",
+          "a": "Ordre-Majúscules-M et silencia i et torna a activar a Discord. Per prémer per parlar, tria una tecla a la configuració de Veu i vídeo de Discord, o fes servir la drecera de Muffle, que funciona a totes les apps."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Puc utilitzar una sola tecla, com ara F5?",
           "a": "Sí. Les tecles de funció funcionen soles; les altres tecles necessiten Control, Opció o Ordre."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Dreceres per silenciar Zoom, Meet, Teams i més al Mac",
+      "description": "La drecera de teclat per silenciar Zoom, Google Meet, Microsoft Teams, Slack i Discord al Mac, en una taula, i una drecera que funciona a totes les apps.",
+      "h1": "Dreceres per silenciar a cada app de trucades al Mac",
+      "intro": [
+        "Cada app de trucades té la seva pròpia drecera per silenciar, i la majoria només funcionen mentre la finestra de l'app és en primer pla. Aquesta taula les recull per a les versions per al Mac de les apps més utilitzades.",
+        "Si et passes el dia canviant d'app, és més fàcil tenir una sola drecera per a tot. Muffle silencia el micròfon mateix, de manera que les mateixes tecles funcionen a qualsevol app i a qualsevol pestanya del navegador."
+      ],
+      "table": {
+        "title": "Dreceres per silenciar al Mac",
+        "head": [
+          "App",
+          "Silenciar o activar",
+          "Mantenir per parlar"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Espai"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Espai"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Espai"
+          ],
+          [
+            "Converses de Slack",
+            "⌘ ⇧ Espai",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "La tecla que triïs"
+          ],
+          [
+            "Muffle, a totes les apps",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ és Ordre, ⇧ és Majúscules, ⌥ és Opció i ⌃ és Control. Mantenir per parlar funciona després d'activar-ho a la configuració de cada app."
+      },
+      "steps_title": "Fes servir una sola drecera per silenciar a totes les apps",
+      "steps": [
+        "Instal·la Muffle i obre la Configuració i després Teclat.",
+        "Deixa Control-Opció-M o grava una drecera pròpia.",
+        "Prem-la a qualsevol app per silenciar. La icona de Muffle a la barra de menús es posa vermella.",
+        "Mentre estiguis silenciat, mantén premuda la drecera per parlar i deixa-la anar per tornar a silenciar."
+      ],
+      "tips": [
+        "La drecera pròpia d'una app necessita la seva finestra en primer pla. Una drecera global continua funcionant mentre comparteixes la pantalla o llegeixes les teves notes en una altra app.",
+        "Muffle silencia el micròfon, no el botó de l'app, així que l'app pot continuar mostrant el micròfon com a actiu. Tothom sent silenci mentre la icona de Muffle és vermella."
+      ],
+      "faq": [
+        {
+          "q": "Quina és la drecera per silenciar Zoom al Mac?",
+          "a": "Ordre-Majúscules-A et silencia i et torna a activar a Zoom. Si l'opció està activada a la configuració d'àudio de Zoom, també pots mantenir premuda la barra espaiadora per parlar mentre estàs silenciat."
+        },
+        {
+          "q": "Quina és la drecera per silenciar Google Meet al Mac?",
+          "a": "Ordre-D activa o desactiva el micròfon a Google Meet. Només funciona mentre la pestanya de Meet és en primer pla."
+        },
+        {
+          "q": "Quina és la drecera per silenciar Microsoft Teams al Mac?",
+          "a": "Ordre-Majúscules-M et silencia i et torna a activar a Teams. Mantén premut Opció-Espai per parlar mentre estàs silenciat, un cop activada aquesta drecera a la configuració de privacitat de Teams."
+        },
+        {
+          "q": "Hi ha una drecera per silenciar a totes les apps del Mac?",
+          "a": "El macOS no en porta cap. Muffle l'afegeix: una drecera que apaga el micròfon mateix i que per això funciona a totes les apps, fins i tot amb la trucada en segon pla."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Muffle canvia de micròfon pel seu compte?",
           "a": "No. Muffle només suggereix el millor micròfon. No canvia res fins que fas clic a «Canvia»."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Com activar l'aïllament de veu al Mac",
+      "description": "Activa l'aïllament de veu al Mac per reduir el soroll de fons al FaceTime, Zoom, Google Meet i altres trucades. On és el menú Mode de micròfon.",
+      "h1": "Com activar l'aïllament de veu al Mac",
+      "intro": [
+        "L'aïllament de veu és la cancel·lació de soroll integrada al macOS. Conserva la teva veu i elimina el tecleig, el trànsit, els ventiladors i altres sorolls de fons, en directe, al teu Mac.",
+        "És un dels modes de micròfon, i el seu menú només apareix mentre una app fa servir el micròfon. Per això gairebé ningú el troba."
+      ],
+      "steps_title": "Activar l'aïllament de veu",
+      "steps": [
+        "Inicia una trucada o uneix-t'hi, perquè una app faci servir el micròfon.",
+        "Fes clic a la icona de càmera o de micròfon que apareix a la barra de menús durant la trucada.",
+        "Fes clic a «Mode de micròfon» i tria «Aïllament de veu».",
+        "Al macOS 13 Ventura i al macOS 12 Monterey, obre el centre de control i fes clic a «Mode de micròfon»."
+      ],
+      "tips": [
+        "El macOS recorda el mode de cada app, així que tria'l una vegada a cada app amb què fas trucades.",
+        "Els modes disponibles depenen de l'app. Si una app només mostra Estàndard, fes servir la reducció de soroll de la seva pròpia configuració d'àudio.",
+        "«Ampli espectre» fa el contrari: conserva el so de la sala, per a música o per a diverses persones al voltant d'un mateix Mac.",
+        "L'aïllament de veu neteja el teu so. No et silencia. Per assegurar-te que ningú et sent, apaga el micròfon mateix."
+      ],
+      "faq": [
+        {
+          "q": "Per què no trobo el Mode de micròfon al meu Mac?",
+          "a": "El menú «Mode de micròfon» només apareix mentre una app fa servir el micròfon. Uneix-te primer a una trucada i després fes clic a la icona de càmera o de micròfon de la barra de menús. Els modes de micròfon requereixen el macOS 12 Monterey o posterior."
+        },
+        {
+          "q": "Funciona l'aïllament de veu a Zoom, Google Meet i Teams?",
+          "a": "Funciona a les apps compatibles amb els modes de micròfon, i això canvia segons l'app i la versió. Obre el menú «Mode de micròfon» durant una trucada: si hi surt «Aïllament de veu», hi funciona."
+        },
+        {
+          "q": "L'aïllament de veu és el mateix que silenciar?",
+          "a": "No. L'aïllament de veu elimina el soroll de fons mentre parles. Silenciar talla tot el so del micròfon. Muffle silencia el micròfon mateix amb els AirPods o una drecera, a totes les apps."
         }
       ]
     }

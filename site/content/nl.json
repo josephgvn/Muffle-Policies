@@ -345,6 +345,10 @@
         {
           "q": "Kan ik push-to-talk gebruiken in Zoom?",
           "a": "Ja. Houd de Muffle-sneltoets ingedrukt om te praten terwijl je gedempt bent. Dit werkt in Zoom en in elke andere app."
+        },
+        {
+          "q": "Wat is de eigen sneltoets van Zoom om te dempen op de Mac?",
+          "a": "Command-Shift-A. Hiermee demp je jezelf en zet je je geluid weer aan zolang Zoom de actieve app is. De sneltoets van Muffle werkt vanuit elke app."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Geeft Teams aan dat ik gedempt ben?",
           "a": "Niet altijd. Muffle dempt de microfoon, dus Teams toont de microfoon mogelijk nog als aan terwijl iedereen stilte hoort."
+        },
+        {
+          "q": "Wat is de sneltoets om te dempen in Teams op de Mac?",
+          "a": "Command-Shift-M, zolang het Teams-venster actief is. Om tijdens dempen te praten houd je Option-Spatiebalk ingedrukt, zodra die sneltoets aanstaat in de privacy-instellingen van Teams."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Zien collega's dat ik gedempt ben?",
           "a": "Slack toont je microfoon mogelijk nog steeds als aan. Ze horen stilte zolang Muffle je microfoon heeft gedempt."
+        },
+        {
+          "q": "Wat is de sneltoets om een Slack Huddle te dempen op de Mac?",
+          "a": "Command-Shift-Spatiebalk dempt je in een huddle en zet je geluid weer aan zolang Slack op de voorgrond staat. De sneltoets van Muffle werkt vanuit elke app."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Kan ik Discord dempen met AirPods?",
           "a": "Ja. Druk tijdens een spraakgesprek op het steeltje van je AirPods om te dempen of in te schakelen."
+        },
+        {
+          "q": "Wat is de sneltoets om te dempen in Discord op de Mac?",
+          "a": "Command-Shift-M dempt je in Discord en zet je geluid weer aan. Kies voor push to talk een toets in de instellingen Spraak en video van Discord, of gebruik de sneltoets van Muffle, die in elke app werkt."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Kan ik één enkele toets gebruiken, zoals F5?",
           "a": "Ja. Functietoetsen werken los; voor andere toetsen heb je Control, Option of Command nodig."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Sneltoetsen om te dempen in Zoom, Meet, Teams en meer op de Mac",
+      "description": "De sneltoets om Zoom, Google Meet, Microsoft Teams, Slack en Discord te dempen op de Mac, in één tabel, plus één sneltoets die in alle apps werkt.",
+      "h1": "Sneltoetsen om te dempen voor elke bel-app op de Mac",
+      "intro": [
+        "Elke bel-app heeft een eigen sneltoets om te dempen, en de meeste werken alleen zolang het venster van die app op de voorgrond staat. In deze tabel staan ze voor de Mac-versies van de meestgebruikte apps.",
+        "Als je de hele dag tussen apps wisselt, is één sneltoets voor alles makkelijker. Muffle dempt de microfoon zelf, dus dezelfde toetsen werken in elke app en in elk browsertabblad."
+      ],
+      "table": {
+        "title": "Sneltoetsen om te dempen op de Mac",
+        "head": [
+          "App",
+          "Dempen aan of uit",
+          "Vasthouden om te praten"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Spatiebalk"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Spatiebalk"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Spatiebalk"
+          ],
+          [
+            "Slack Huddles",
+            "⌘ ⇧ Spatiebalk",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "Een toets naar keuze"
+          ],
+          [
+            "Muffle, in elke app",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ is Command, ⇧ is Shift, ⌥ is Option en ⌃ is Control. Vasthouden om te praten werkt nadat je het in de instellingen van de app zelf hebt ingeschakeld."
+      },
+      "steps_title": "Gebruik één sneltoets om te dempen in elke app",
+      "steps": [
+        "Installeer Muffle en open Instellingen en daarna Toetsenbord.",
+        "Houd Control-Option-M aan of neem een eigen sneltoets op.",
+        "Druk erop in een willekeurige app om te dempen. Het Muffle-symbool in de menubalk wordt rood.",
+        "Houd de sneltoets tijdens dempen ingedrukt om te praten en laat los om weer te dempen."
+      ],
+      "tips": [
+        "De eigen sneltoets van een app werkt alleen als het venster op de voorgrond staat. Een globale sneltoets werkt ook terwijl je je scherm deelt of in een andere app je aantekeningen leest.",
+        "Muffle dempt de microfoon, niet de knop van de app. De app kan je microfoon dus nog als ingeschakeld tonen. Iedereen hoort stilte zolang het Muffle-symbool rood is."
+      ],
+      "faq": [
+        {
+          "q": "Wat is de sneltoets om Zoom te dempen op de Mac?",
+          "a": "Command-Shift-A dempt je in Zoom en zet je geluid weer aan. Als de optie aanstaat in de audio-instellingen van Zoom, kun je tijdens dempen ook de spatiebalk ingedrukt houden om te praten."
+        },
+        {
+          "q": "Wat is de sneltoets om Google Meet te dempen op de Mac?",
+          "a": "Command-D zet je microfoon in Google Meet aan of uit. Dit werkt alleen zolang het Meet-tabblad op de voorgrond staat."
+        },
+        {
+          "q": "Wat is de sneltoets om Microsoft Teams te dempen op de Mac?",
+          "a": "Command-Shift-M dempt je in Teams en zet je geluid weer aan. Houd Option-Spatiebalk ingedrukt om tijdens dempen te praten, zodra die sneltoets aanstaat in de privacy-instellingen van Teams."
+        },
+        {
+          "q": "Is er één sneltoets om te dempen in alle apps op de Mac?",
+          "a": "macOS heeft er zelf geen. Muffle voegt hem toe: één sneltoets die de microfoon zelf uitschakelt en daardoor in elke app werkt, ook als het gesprek op de achtergrond staat."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Schakelt Muffle vanzelf over tussen microfoons?",
           "a": "Nee. Muffle stelt alleen de betere microfoon voor. Er verandert niets totdat je op 'Wissel' klikt."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Stemisolatie inschakelen op de Mac: zo doe je dat",
+      "description": "Schakel Stemisolatie in op je Mac en filter achtergrondgeluid weg in FaceTime, Zoom, Google Meet en andere gesprekken. Waar het menu Microfoonmodus staat.",
+      "h1": "Stemisolatie inschakelen op de Mac",
+      "intro": [
+        "Stemisolatie is de ruisonderdrukking die in macOS is ingebouwd. Het behoudt je stem en haalt typen, verkeer, ventilatoren en ander achtergrondgeluid weg, live en op je Mac.",
+        "Het is een van de microfoonmodi, en het menu daarvoor verschijnt alleen terwijl een app je microfoon gebruikt. Daarom vinden de meeste mensen het nooit."
+      ],
+      "steps_title": "Stemisolatie inschakelen",
+      "steps": [
+        "Start een gesprek of neem eraan deel, zodat een app je microfoon gebruikt.",
+        "Klik op het camera- of microfoonsymbool dat tijdens het gesprek in de menubalk verschijnt.",
+        "Klik op 'Microfoonmodus' en kies 'Stemisolatie'.",
+        "Open in macOS 13 Ventura en macOS 12 Monterey in plaats daarvan het bedieningspaneel en klik op 'Microfoonmodus'."
+      ],
+      "tips": [
+        "macOS onthoudt de modus per app. Kies hem dus één keer in elke app waarin je belt.",
+        "Welke modi je ziet, hangt af van de app. Toont een app alleen 'Standaard', gebruik dan de ruisonderdrukking in de audio-instellingen van die app.",
+        "'Breed spectrum' doet het omgekeerde: het laat het geluid van de ruimte door, voor muziek of voor meerdere mensen rond één Mac.",
+        "Stemisolatie maakt je geluid schoner. Het dempt je niet. Wil je zeker weten dat niemand je hoort, zet dan de microfoon zelf uit."
+      ],
+      "faq": [
+        {
+          "q": "Waarom kan ik Microfoonmodus niet vinden op mijn Mac?",
+          "a": "Het menu 'Microfoonmodus' verschijnt alleen terwijl een app de microfoon gebruikt. Neem eerst deel aan een gesprek en klik dan op het camera- of microfoonsymbool in de menubalk. Microfoonmodi vereisen macOS 12 Monterey of nieuwer."
+        },
+        {
+          "q": "Werkt Stemisolatie in Zoom, Google Meet en Teams?",
+          "a": "Het werkt in apps die microfoonmodi ondersteunen, en dat verschilt per app en versie. Open tijdens een gesprek het menu 'Microfoonmodus': staat 'Stemisolatie' erbij, dan werkt het daar."
+        },
+        {
+          "q": "Is Stemisolatie hetzelfde als dempen?",
+          "a": "Nee. Stemisolatie haalt achtergrondgeluid weg terwijl je praat. Dempen stopt al het geluid van je microfoon. Muffle dempt de microfoon zelf met je AirPods of één sneltoets, in elke app."
         }
       ]
     }

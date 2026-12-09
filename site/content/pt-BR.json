@@ -345,6 +345,10 @@
         {
           "q": "Posso usar a função para falar segurando a tecla no Zoom?",
           "a": "Sim. Enquanto estiver silenciado, segure o atalho do Muffle para falar. Isso funciona no Zoom e em qualquer outro app."
+        },
+        {
+          "q": "Qual é o atalho do próprio Zoom para silenciar no Mac?",
+          "a": "Comando-Shift-A. Ele silencia e reativa seu áudio enquanto o Zoom é o app em primeiro plano. O atalho do Muffle funciona a partir de qualquer app."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "O Teams vai mostrar que estou silenciado?",
           "a": "Nem sempre. O Muffle silencia o microfone no sistema, então o Teams pode continuar mostrando o microfone ativado enquanto todos ouvem silêncio."
+        },
+        {
+          "q": "Qual é o atalho do Teams para silenciar no Mac?",
+          "a": "Comando-Shift-M, com a janela do Teams ativa. Para falar enquanto está silenciado, segure Option-Espaço depois de ativar esse atalho nos ajustes de privacidade do Teams."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Os colegas de equipe vão ver que estou silenciado?",
           "a": "O Slack ainda pode mostrar seu microfone como ativado. As outras pessoas ouvem silêncio enquanto o Muffle mantiver você silenciado."
+        },
+        {
+          "q": "Qual é o atalho para silenciar uma conversa do Slack no Mac?",
+          "a": "Comando-Shift-Espaço silencia e reativa seu áudio em uma conversa enquanto o Slack está em primeiro plano. O atalho do Muffle funciona a partir de qualquer app."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Posso silenciar o Discord com os AirPods?",
           "a": "Sim. Durante uma chamada de voz, pressione a haste dos AirPods para silenciar ou ativar."
+        },
+        {
+          "q": "Qual é o atalho do Discord para silenciar no Mac?",
+          "a": "Comando-Shift-M silencia e reativa seu áudio no Discord. Para o push to talk, escolha uma tecla nos ajustes de Voz e Vídeo do Discord ou use o atalho do Muffle, que funciona em todos os apps."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Posso usar uma única tecla, como F5?",
           "a": "Sim. As teclas de função funcionam sozinhas; outras teclas exigem Control, Option ou Command."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Atalhos para silenciar Zoom, Meet, Teams e mais no Mac",
+      "description": "O atalho de teclado para silenciar Zoom, Google Meet, Microsoft Teams, Slack e Discord no Mac, em uma tabela, e um atalho que funciona em todos eles.",
+      "h1": "Atalhos para silenciar em cada app de chamadas no Mac",
+      "intro": [
+        "Cada app de chamadas tem seu próprio atalho para silenciar, e a maioria só funciona enquanto a janela do app está em primeiro plano. Esta tabela reúne os atalhos das versões para Mac dos apps mais usados.",
+        "Se você passa o dia trocando de app, é mais fácil ter um atalho só para tudo. O Muffle silencia o próprio microfone, então as mesmas teclas funcionam em qualquer app e em qualquer aba do navegador."
+      ],
+      "table": {
+        "title": "Atalhos para silenciar no Mac",
+        "head": [
+          "App",
+          "Silenciar ou reativar",
+          "Segurar para falar"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Espaço"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Espaço"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Espaço"
+          ],
+          [
+            "Conversas do Slack",
+            "⌘ ⇧ Espaço",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "Uma tecla à sua escolha"
+          ],
+          [
+            "Muffle, em todos os apps",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ é Comando, ⇧ é Shift, ⌥ é Option e ⌃ é Control. Segurar para falar funciona depois que você ativa a opção nos ajustes de cada app."
+      },
+      "steps_title": "Use um único atalho para silenciar em todos os apps",
+      "steps": [
+        "Instale o Muffle e abra Ajustes e depois Teclado.",
+        "Mantenha Control-Option-M ou grave um atalho seu.",
+        "Pressione o atalho em qualquer app para silenciar. O ícone do Muffle na barra de menus fica vermelho.",
+        "Enquanto estiver silenciado, segure o atalho para falar e solte para silenciar de novo."
+      ],
+      "tips": [
+        "O atalho do próprio app exige a janela dele em primeiro plano. Um atalho global continua funcionando enquanto você compartilha a tela ou lê suas anotações em outro app.",
+        "O Muffle silencia o microfone, não o botão do app, então o app pode continuar mostrando seu microfone como ativo. Todos ouvem silêncio enquanto o ícone do Muffle estiver vermelho."
+      ],
+      "faq": [
+        {
+          "q": "Qual é o atalho para silenciar o Zoom no Mac?",
+          "a": "Comando-Shift-A silencia e reativa seu áudio no Zoom. Se a opção estiver ativada nos ajustes de áudio do Zoom, você também pode segurar a barra de espaço para falar enquanto está silenciado."
+        },
+        {
+          "q": "Qual é o atalho para silenciar o Google Meet no Mac?",
+          "a": "Comando-D liga ou desliga seu microfone no Google Meet. Só funciona enquanto a aba do Meet está em primeiro plano."
+        },
+        {
+          "q": "Qual é o atalho para silenciar o Microsoft Teams no Mac?",
+          "a": "Comando-Shift-M silencia e reativa seu áudio no Teams. Segure Option-Espaço para falar enquanto está silenciado, depois de ativar esse atalho nos ajustes de privacidade do Teams."
+        },
+        {
+          "q": "Existe um atalho para silenciar em todos os apps no Mac?",
+          "a": "O macOS não traz um. O Muffle acrescenta: um atalho que desliga o próprio microfone e por isso funciona em todos os apps, mesmo com a chamada em segundo plano."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "O Muffle alterna os microfones sozinho?",
           "a": "Não. O Muffle apenas sugere o melhor microfone. Nada muda até você clicar em Alternar."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Como ativar o Isolamento de Voz no Mac",
+      "description": "Ative o Isolamento de Voz no Mac para reduzir o ruído de fundo no FaceTime, Zoom, Google Meet e outras chamadas. Onde fica o menu Modo do Microfone.",
+      "h1": "Como ativar o Isolamento de Voz no Mac",
+      "intro": [
+        "O Isolamento de Voz é o cancelamento de ruído integrado ao macOS. Ele mantém sua voz e remove digitação, trânsito, ventiladores e outros ruídos de fundo, ao vivo, no seu Mac.",
+        "Ele é um dos Modos do Microfone, e o menu deles só aparece enquanto um app está usando seu microfone. Por isso quase ninguém o encontra."
+      ],
+      "steps_title": "Ativar o Isolamento de Voz",
+      "steps": [
+        "Inicie uma chamada ou entre em uma, para que um app esteja usando seu microfone.",
+        "Clique no ícone de câmera ou de microfone que aparece na barra de menus durante a chamada.",
+        "Clique em “Modo do Microfone” e escolha Isolamento de Voz.",
+        "No macOS 13 Ventura e no macOS 12 Monterey, abra a Central de Controle e clique em “Modo do Microfone”."
+      ],
+      "tips": [
+        "O macOS lembra o modo de cada app, então escolha uma vez em cada app em que você faz chamadas.",
+        "Os modos disponíveis dependem do app. Se um app mostrar apenas Padrão, use a redução de ruído nos ajustes de áudio do próprio app.",
+        "O Espectro Amplo faz o contrário: mantém o som do ambiente, para música ou para várias pessoas em volta de um Mac.",
+        "O Isolamento de Voz limpa seu som. Ele não silencia você. Para ter certeza de que ninguém ouve você, desligue o próprio microfone."
+      ],
+      "faq": [
+        {
+          "q": "Por que não encontro o Modo do Microfone no meu Mac?",
+          "a": "O menu “Modo do Microfone” só aparece enquanto um app está usando o microfone. Entre em uma chamada primeiro e depois clique no ícone de câmera ou de microfone na barra de menus. Os Modos do Microfone exigem o macOS 12 Monterey ou posterior."
+        },
+        {
+          "q": "O Isolamento de Voz funciona no Zoom, no Google Meet e no Teams?",
+          "a": "Funciona nos apps compatíveis com os Modos do Microfone, e isso muda conforme o app e a versão. Abra o menu “Modo do Microfone” durante uma chamada: se Isolamento de Voz estiver na lista, funciona ali."
+        },
+        {
+          "q": "Isolamento de Voz é o mesmo que silenciar?",
+          "a": "Não. O Isolamento de Voz remove o ruído de fundo enquanto você fala. Silenciar corta todo o som do microfone. O Muffle silencia o próprio microfone com seus AirPods ou um atalho, em todos os apps."
         }
       ]
     }

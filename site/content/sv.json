@@ -345,6 +345,10 @@
         {
           "q": "Kan jag använda tryck för att prata i Zoom?",
           "a": "Ja. När mikrofonen är avstängd håller du Muffles kortkommando intryckt för att prata. Det fungerar i Zoom och i alla andra appar."
+        },
+        {
+          "q": "Vilket är Zooms eget kortkommando för att stänga av mikrofonen på Mac?",
+          "a": "Kommando-Skift-A. Det stänger av och slår på ditt ljud när Zoom är appen längst fram. Muffles kortkommando fungerar från vilken app som helst."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Visar Teams att jag har mikrofonen avstängd?",
           "a": "Inte alltid. Muffle stänger av mikrofonen, så Teams kan fortfarande visa att mikrofonen är på medan alla hör tystnad."
+        },
+        {
+          "q": "Vilket är kortkommandot för att stänga av mikrofonen i Teams på Mac?",
+          "a": "Kommando-Skift-M, när Teams-fönstret är aktivt. För att prata när mikrofonen är avstängd håller du ned Alternativ-Mellanslag, när det kortkommandot är påslaget i Teams sekretessinställningar."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Kan kollegorna se att min mikrofon är avstängd?",
           "a": "Slack kan fortfarande visa att mikrofonen är på. De hör bara tystnad medan Muffle håller dig avstängd."
+        },
+        {
+          "q": "Vilket kortkommando stänger av mikrofonen i ett Slack-huddle på Mac?",
+          "a": "Kommando-Skift-Mellanslag stänger av och slår på ditt ljud i ett huddle när Slack ligger längst fram. Muffles kortkommando fungerar från vilken app som helst."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Kan jag stänga av mikrofonen i Discord med AirPods?",
           "a": "Ja. Under ett röstsamtal trycker du på skaftet på dina AirPods för att stänga av eller slå på mikrofonen."
+        },
+        {
+          "q": "Vilket är kortkommandot för att stänga av mikrofonen i Discord på Mac?",
+          "a": "Kommando-Skift-M stänger av och slår på ditt ljud i Discord. För push to talk väljer du en tangent i Discords inställningar för Röst och video, eller använder Muffles kortkommando, som fungerar i alla appar."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Kan jag använda en enskild tangent, som F5?",
           "a": "Ja. Funktionstangenter fungerar för sig själva. Andra tangenter behöver Control, Alternativ eller Kommando."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Kortkommandon för mikrofonen i Zoom, Meet och Teams på Mac",
+      "description": "Kortkommandot som stänger av mikrofonen i Zoom, Google Meet, Microsoft Teams, Slack och Discord på Mac, i en tabell, plus ett som fungerar i alla appar.",
+      "h1": "Kortkommandon för att stänga av mikrofonen i varje samtalsapp på Mac",
+      "intro": [
+        "Varje samtalsapp har sitt eget kortkommando för att stänga av mikrofonen, och de flesta fungerar bara när appens fönster ligger längst fram. Tabellen visar dem för Mac-versionerna av de vanligaste apparna.",
+        "Om du växlar mellan appar hela dagen är det enklare med ett kortkommando för allt. Muffle stänger av själva mikrofonen, så samma tangenter fungerar i varje app och varje webbläsarflik."
+      ],
+      "table": {
+        "title": "Kortkommandon för mikrofonen på Mac",
+        "head": [
+          "App",
+          "Stäng av eller slå på",
+          "Håll ned för att prata"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Mellanslag"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Mellanslag"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Mellanslag"
+          ],
+          [
+            "Slack-huddles",
+            "⌘ ⇧ Mellanslag",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "En tangent du väljer"
+          ],
+          [
+            "Muffle, i alla appar",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ är Kommando, ⇧ är Skift, ⌥ är Alternativ och ⌃ är Control. Håll ned för att prata fungerar när du har slagit på det i respektive apps inställningar."
+      },
+      "steps_title": "Använd ett kortkommando för mikrofonen i alla appar",
+      "steps": [
+        "Installera Muffle och öppna Inställningar och sedan Tangentbord.",
+        "Behåll Control-Alternativ-M eller spela in ett eget kortkommando.",
+        "Tryck på det i valfri app för att stänga av mikrofonen. Muffle-ikonen i menyraden blir röd.",
+        "Håll kortkommandot intryckt när mikrofonen är avstängd för att prata, och släpp för att stänga av igen."
+      ],
+      "tips": [
+        "En apps eget kortkommando kräver att dess fönster ligger längst fram. Ett globalt kortkommando fungerar även när du delar skärmen eller läser dina anteckningar i en annan app.",
+        "Muffle stänger av mikrofonen, inte appens knapp, så appen kan fortfarande visa mikrofonen som påslagen. Alla hör tystnad så länge Muffle-ikonen är röd."
+      ],
+      "faq": [
+        {
+          "q": "Vilket kortkommando stänger av mikrofonen i Zoom på Mac?",
+          "a": "Kommando-Skift-A stänger av och slår på ditt ljud i Zoom. Om alternativet är påslaget i Zooms ljudinställningar kan du också hålla ned mellanslag för att prata när mikrofonen är avstängd."
+        },
+        {
+          "q": "Vilket kortkommando stänger av mikrofonen i Google Meet på Mac?",
+          "a": "Kommando-D slår på eller stänger av mikrofonen i Google Meet. Det fungerar bara när Meet-fliken är aktiv."
+        },
+        {
+          "q": "Vilket kortkommando stänger av mikrofonen i Microsoft Teams på Mac?",
+          "a": "Kommando-Skift-M stänger av och slår på ditt ljud i Teams. Håll ned Alternativ-Mellanslag för att prata när mikrofonen är avstängd, när det kortkommandot är påslaget i Teams sekretessinställningar."
+        },
+        {
+          "q": "Finns det ett kortkommando för mikrofonen i alla appar på Mac?",
+          "a": "macOS har inget inbyggt. Muffle lägger till det: ett kortkommando som stänger av själva mikrofonen och därför fungerar i alla appar, även när samtalet ligger i bakgrunden."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Byter Muffle mikrofon av sig själv?",
           "a": "Nej. Muffle föreslår bara den bättre mikrofonen. Inget ändras förrän du klickar på Byt."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Så slår du på Röstisolering på Mac",
+      "description": "Slå på Röstisolering på din Mac och filtrera bort bakgrundsljud i FaceTime, Zoom, Google Meet och andra samtal. Var menyn Mikrofonläge finns och vad lägena gör.",
+      "h1": "Så slår du på Röstisolering på Mac",
+      "intro": [
+        "Röstisolering är brusreduceringen som är inbyggd i macOS. Den behåller din röst och tar bort tangentljud, trafik, fläktar och annat bakgrundsljud, direkt på din Mac.",
+        "Den är ett av mikrofonlägena, och menyn för dem visas bara medan en app använder din mikrofon. Därför hittar de flesta den aldrig."
+      ],
+      "steps_title": "Slå på Röstisolering",
+      "steps": [
+        "Starta eller gå med i ett samtal, så att en app använder din mikrofon.",
+        "Klicka på kamera- eller mikrofonsymbolen som visas i menyraden under samtalet.",
+        "Klicka på Mikrofonläge och välj Röstisolering.",
+        "I macOS 13 Ventura och macOS 12 Monterey öppnar du i stället Kontrollcenter och klickar på Mikrofonläge."
+      ],
+      "tips": [
+        "macOS kommer ihåg läget för varje app, så välj det en gång i varje app du har samtal i.",
+        "Vilka lägen som finns beror på appen. Om en app bara visar Standard använder du brusreduceringen i appens egna ljudinställningar.",
+        "Brett spektrum gör tvärtom: det behåller ljudet i rummet, för musik eller för flera personer runt en Mac.",
+        "Röstisolering rensar ditt ljud. Den stänger inte av din mikrofon. Vill du vara säker på att ingen hör dig stänger du av själva mikrofonen."
+      ],
+      "faq": [
+        {
+          "q": "Varför hittar jag inte Mikrofonläge på min Mac?",
+          "a": "Menyn Mikrofonläge visas bara medan en app använder mikrofonen. Gå med i ett samtal först och klicka sedan på kamera- eller mikrofonsymbolen i menyraden. Mikrofonlägen kräver macOS 12 Monterey eller senare."
+        },
+        {
+          "q": "Fungerar Röstisolering i Zoom, Google Meet och Teams?",
+          "a": "Det fungerar i appar som stöder mikrofonlägen, och det varierar med appen och versionen. Öppna menyn Mikrofonläge under ett samtal: om Röstisolering finns med fungerar det där."
+        },
+        {
+          "q": "Är Röstisolering samma sak som att stänga av mikrofonen?",
+          "a": "Nej. Röstisolering tar bort bakgrundsljud medan du pratar. Att stänga av mikrofonen stoppar allt ljud från den. Muffle stänger av själva mikrofonen med dina AirPods eller ett kortkommando, i alla appar."
         }
       ]
     }

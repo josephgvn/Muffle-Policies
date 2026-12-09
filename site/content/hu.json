@@ -345,6 +345,10 @@
         {
           "q": "Használható az adó-vevő funkció a Zoomban?",
           "a": "Igen. Némítás közben tartsa lenyomva a Muffle billentyűparancsát a beszédhez. Ez a Zoomban és minden más alkalmazásban is működik."
+        },
+        {
+          "q": "Mi a Zoom saját némító billentyűparancsa Macen?",
+          "a": "A Command-Shift-A. Némítja Önt, és feloldja a némítást, amíg a Zoom az elöl lévő alkalmazás. A Muffle billentyűparancsa bármelyik alkalmazásból működik."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "A Teams némítottként fog mutatni?",
           "a": "Nem feltétlenül. A Muffle magát a mikrofont némítja le, így a Teams bekapcsolt mikrofont jelezhet, miközben a többiek semmit sem hallanak."
+        },
+        {
+          "q": "Mi a Teams némító billentyűparancsa Macen?",
+          "a": "A Command-Shift-M, amíg a Teams ablaka aktív. Némítva az Option-Szóköz lenyomva tartásával beszélhet, ha ezt a parancsot bekapcsolta a Teams adatvédelmi beállításaiban."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "A csapattársak látni fogják, hogy némítva vagyok?",
           "a": "Előfordulhat, hogy a Slack bekapcsolva mutatja a mikrofont. A többiek csendet hallanak, amíg a Muffle némítva tartja a mikrofont."
+        },
+        {
+          "q": "Mi a billentyűparancs egy Slack huddle némításához Macen?",
+          "a": "A Command-Shift-Szóköz némítja Önt egy huddle-ben, és feloldja a némítást, amíg a Slack van elöl. A Muffle billentyűparancsa bármelyik alkalmazásból működik."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Elnémítható a Discord az AirPodsszal?",
           "a": "Igen. Hanghívás közben nyomja meg az AirPods szárát a némításhoz vagy a visszakapcsoláshoz."
+        },
+        {
+          "q": "Mi a Discord némító billentyűparancsa Macen?",
+          "a": "A Command-Shift-M némítja Önt a Discordban, és feloldja a némítást. A push to talk funkcióhoz válasszon billentyűt a Discord Hang és videó beállításaiban, vagy használja a Muffle billentyűparancsát, amely minden alkalmazásban működik."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Használhatok egyetlen billentyűt, például az F5-öt?",
           "a": "Igen. A funkcióbillentyűk önmagukban is működnek; a többi billentyűhöz a Control, az Option vagy a Command módosító szükséges."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Némító billentyűparancsok: Zoom, Meet, Teams és mások Macen",
+      "description": "A Zoom, a Google Meet, a Microsoft Teams, a Slack és a Discord némító billentyűparancsa Macen egy táblázatban, és egy parancs, amely mindegyikben működik.",
+      "h1": "Némító billentyűparancsok minden hívásalkalmazáshoz Macen",
+      "intro": [
+        "Minden hívásalkalmazásnak saját némító billentyűparancsa van, és a legtöbb csak akkor működik, ha az alkalmazás ablaka van elöl. Ez a táblázat a legnépszerűbb alkalmazások Mac-verzióinak parancsait gyűjti össze.",
+        "Ha egész nap alkalmazások között vált, egyszerűbb egyetlen billentyűparancs mindenre. A Muffle magát a mikrofont némítja, így ugyanazok a billentyűk minden alkalmazásban és minden böngészőlapon működnek."
+      ],
+      "table": {
+        "title": "Némító billentyűparancsok Macen",
+        "head": [
+          "Alkalmazás",
+          "Némítás be vagy ki",
+          "Tartsa lenyomva a beszédhez"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Szóköz"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Szóköz"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Szóköz"
+          ],
+          [
+            "Slack huddle",
+            "⌘ ⇧ Szóköz",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "Egy választott billentyű"
+          ],
+          [
+            "Muffle, minden alkalmazásban",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "A ⌘ a Command, a ⇧ a Shift, a ⌥ az Option, a ⌃ a Control billentyű. A lenyomva tartás a beszédhez akkor működik, ha bekapcsolja az adott alkalmazás beállításaiban."
+      },
+      "steps_title": "Egyetlen némító billentyűparancs minden alkalmazásban",
+      "steps": [
+        "Telepítse a Muffle alkalmazást, és nyissa meg a Beállítások, majd a Billentyűzet részt.",
+        "Tartsa meg a Control-Option-M kombinációt, vagy rögzítsen saját billentyűparancsot.",
+        "Nyomja meg bármelyik alkalmazásban a némításhoz. A Muffle ikonja a menüsoron pirosra vált.",
+        "Némítás közben tartsa lenyomva a billentyűparancsot a beszédhez, majd engedje el az ismételt némításhoz."
+      ],
+      "tips": [
+        "Az alkalmazás saját billentyűparancsához az ablakának elöl kell lennie. A globális billentyűparancs akkor is működik, amikor megosztja a képernyőjét, vagy egy másik alkalmazásban olvassa a jegyzeteit.",
+        "A Muffle a mikrofont némítja, nem az alkalmazás gombját, ezért az alkalmazás továbbra is bekapcsoltnak mutathatja a mikrofont. Amíg a Muffle ikonja piros, mindenki csendet hall."
+      ],
+      "faq": [
+        {
+          "q": "Mi a Zoom némító billentyűparancsa Macen?",
+          "a": "A Command-Shift-A némítja Önt a Zoomban, és feloldja a némítást. Ha a beállítás be van kapcsolva a Zoom hangbeállításaiban, némítva a szóköz lenyomva tartásával is beszélhet."
+        },
+        {
+          "q": "Mi a Google Meet némító billentyűparancsa Macen?",
+          "a": "A Command-D be- vagy kikapcsolja a mikrofont a Google Meetben. Csak akkor működik, ha a Meet lapja van elöl."
+        },
+        {
+          "q": "Mi a Microsoft Teams némító billentyűparancsa Macen?",
+          "a": "A Command-Shift-M némítja Önt a Teamsben, és feloldja a némítást. Némítva az Option-Szóköz lenyomva tartásával beszélhet, ha ezt a parancsot bekapcsolta a Teams adatvédelmi beállításaiban."
+        },
+        {
+          "q": "Van egyetlen némító billentyűparancs minden alkalmazáshoz Macen?",
+          "a": "A macOS-ben nincs beépített. A Muffle hozzáadja: egyetlen billentyűparancs, amely magát a mikrofont kapcsolja ki, ezért minden alkalmazásban működik, akkor is, ha a hívás a háttérben van."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "A Muffle magától átváltja a mikrofonokat?",
           "a": "Nem. A Muffle csak javaslatot tesz a jobb mikrofonra. Semmi sem változik meg, amíg nem kattint az Átváltás gombra."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "A Beszédhang izolálása bekapcsolása Macen",
+      "description": "Kapcsolja be a Beszédhang izolálását Macen, és szűrje ki a háttérzajt a FaceTime, a Zoom, a Google Meet és más hívások közben. Hol található a Mikrofonmód menü.",
+      "h1": "A Beszédhang izolálása bekapcsolása Macen",
+      "intro": [
+        "A Beszédhang izolálása a macOS beépített zajszűrése. Megtartja az Ön hangját, és eltávolítja a gépelést, a forgalmat, a ventilátorokat és más háttérzajokat, élőben, a Macen.",
+        "Ez az egyik mikrofonmód, és a menüjük csak akkor jelenik meg, amikor egy alkalmazás használja a mikrofont. A legtöbben ezért soha nem találják meg."
+      ],
+      "steps_title": "A Beszédhang izolálása bekapcsolása",
+      "steps": [
+        "Indítson hívást, vagy csatlakozzon egyhez, hogy egy alkalmazás használja a mikrofont.",
+        "Kattintson a kamera vagy a mikrofon ikonjára, amely a hívás közben megjelenik a menüsoron.",
+        "Kattintson a Mikrofonmód lehetőségre, és válassza a Beszédhang izolálása lehetőséget.",
+        "macOS 13 Ventura és macOS 12 Monterey esetén ehelyett nyissa meg a Vezérlőközpontot, és kattintson a Mikrofonmód lehetőségre."
+      ],
+      "tips": [
+        "A macOS alkalmazásonként megjegyzi a módot, ezért válassza ki egyszer minden alkalmazásban, amelyben hívásokat folytat.",
+        "Az elérhető módok az alkalmazástól függenek. Ha egy alkalmazás csak a Szabványos módot kínálja, használja az alkalmazás saját hangbeállításainak zajszűrését.",
+        "A Széles spektrum az ellenkezőjét teszi: megtartja a helyiség hangját, zenéhez vagy ha többen ülnek egy Mac körül.",
+        "A Beszédhang izolálása megtisztítja a hangját. Nem némítja Önt. Ha biztos akar lenni abban, hogy senki sem hallja, kapcsolja ki magát a mikrofont."
+      ],
+      "faq": [
+        {
+          "q": "Miért nem találom a Mikrofonmódot a Macemen?",
+          "a": "A Mikrofonmód menü csak akkor jelenik meg, amikor egy alkalmazás használja a mikrofont. Először csatlakozzon egy híváshoz, majd kattintson a kamera vagy a mikrofon ikonjára a menüsoron. A mikrofonmódokhoz macOS 12 Monterey vagy újabb szükséges."
+        },
+        {
+          "q": "Működik a Beszédhang izolálása a Zoomban, a Google Meetben és a Teamsben?",
+          "a": "Azokban az alkalmazásokban működik, amelyek támogatják a mikrofonmódokat, és ez az alkalmazástól és a verziótól függ. Hívás közben nyissa meg a Mikrofonmód menüt: ha a Beszédhang izolálása szerepel benne, ott működik."
+        },
+        {
+          "q": "A Beszédhang izolálása ugyanaz, mint a némítás?",
+          "a": "Nem. A Beszédhang izolálása beszéd közben eltávolítja a háttérzajt. A némítás a mikrofon minden hangját leállítja. A Muffle magát a mikrofont némítja az AirPodsszal vagy egy billentyűparanccsal, minden alkalmazásban."
         }
       ]
     }

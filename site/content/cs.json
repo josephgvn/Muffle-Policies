@@ -345,6 +345,10 @@
         {
           "q": "Mohu v Zoomu použít podržení pro mluvení?",
           "a": "Ano. Když je mikrofon ztlumený, podržte klávesovou zkratku Muffle a mluvte. Funguje to v Zoomu i v každé další aplikaci."
+        },
+        {
+          "q": "Jaká je vlastní zkratka Zoomu pro ztlumení na Macu?",
+          "a": "Command-Shift-A. Ztlumí vás a zase zapne, když je Zoom aktivní aplikací v popředí. Zkratka Muffle funguje z libovolné aplikace."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Ukážou Teams, že mám ztlumený mikrofon?",
           "a": "Nemusí to tak být. Muffle vypíná mikrofon hardwarově, takže Teams mohou ukazovat aktivní mikrofon, ale účastníci hovoru uslyší jen ticho."
+        },
+        {
+          "q": "Jaká je zkratka pro ztlumení v Teams na Macu?",
+          "a": "Command-Shift-M, když je okno Teams aktivní. Chcete-li při ztlumení mluvit, podržte Option-Mezerník, jakmile tuto zkratku zapnete v nastavení soukromí Teams."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Uvidí kolegové, že mám ztlumený mikrofon?",
           "a": "Slack může stále ukazovat mikrofon jako zapnutý. Dokud vás Muffle drží ztlumené, kolegové slyší naprosté ticho."
+        },
+        {
+          "q": "Jaká je zkratka pro ztlumení Slack huddle na Macu?",
+          "a": "Command-Shift-Mezerník vás v huddle ztlumí a zase zapne, když je Slack v popředí. Zkratka Muffle funguje z libovolné aplikace."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Lze Discord ztlumit pomocí AirPods?",
           "a": "Ano. Během hlasového hovoru stiskněte stopku AirPods pro ztlumení nebo zapnutí mikrofonu."
+        },
+        {
+          "q": "Jaká je zkratka pro ztlumení v Discordu na Macu?",
+          "a": "Command-Shift-M vás v Discordu ztlumí a zase zapne. Pro push to talk vyberte klávesu v nastavení Hlas a video v Discordu, nebo použijte zkratku Muffle, která funguje v každé aplikaci."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Mohu použít jedinou klávesu, třeba F5?",
           "a": "Ano. Funkční klávesy fungují samostatně. Ostatní klávesy vyžadují Control, Option nebo Command."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Zkratky pro ztlumení v Zoomu, Meetu, Teams a dalších na Macu",
+      "description": "Klávesová zkratka pro ztlumení v Zoomu, Google Meet, Microsoft Teams, Slacku a Discordu na Macu v jedné tabulce a jedna zkratka, která funguje ve všech.",
+      "h1": "Zkratky pro ztlumení v každé aplikaci pro hovory na Macu",
+      "intro": [
+        "Každá aplikace pro hovory má vlastní zkratku pro ztlumení a většina z nich funguje jen tehdy, když je okno aplikace v popředí. Tato tabulka je shrnuje pro verze nejpoužívanějších aplikací pro Mac.",
+        "Pokud celý den přecházíte mezi aplikacemi, je jedna zkratka pro všechno pohodlnější. Muffle ztlumí přímo mikrofon, takže stejné klávesy fungují v každé aplikaci i v každém panelu prohlížeče."
+      ],
+      "table": {
+        "title": "Zkratky pro ztlumení na Macu",
+        "head": [
+          "Aplikace",
+          "Ztlumit nebo zapnout",
+          "Podržet a mluvit"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Mezerník"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Mezerník"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Mezerník"
+          ],
+          [
+            "Slack huddle",
+            "⌘ ⇧ Mezerník",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "Klávesa podle vás"
+          ],
+          [
+            "Muffle, v každé aplikaci",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ je Command, ⇧ je Shift, ⌥ je Option a ⌃ je Control. Podržet a mluvit funguje poté, co tuto volbu zapnete v nastavení dané aplikace."
+      },
+      "steps_title": "Používejte jednu zkratku pro ztlumení v každé aplikaci",
+      "steps": [
+        "Nainstalujte Muffle a otevřete Nastavení a potom Klávesnice.",
+        "Ponechte Control-Option-M nebo nahrajte vlastní zkratku.",
+        "Stiskněte ji v libovolné aplikaci a mikrofon se ztlumí. Ikona Muffle v řádku nabídek zčervená.",
+        "Když je mikrofon ztlumený, podržením zkratky můžete mluvit a po uvolnění se znovu ztlumí."
+      ],
+      "tips": [
+        "Vlastní zkratka aplikace potřebuje okno aplikace v popředí. Globální zkratka funguje i tehdy, když sdílíte obrazovku nebo si čtete poznámky v jiné aplikaci.",
+        "Muffle ztlumí mikrofon, ne tlačítko v aplikaci, takže aplikace může mikrofon dál ukazovat jako zapnutý. Dokud je ikona Muffle červená, všichni slyší ticho."
+      ],
+      "faq": [
+        {
+          "q": "Jaká je zkratka pro ztlumení v Zoomu na Macu?",
+          "a": "Command-Shift-A vás v Zoomu ztlumí a zase zapne. Pokud je tato volba zapnutá v nastavení zvuku Zoomu, můžete při ztlumení také podržet mezerník a mluvit."
+        },
+        {
+          "q": "Jaká je zkratka pro ztlumení v Google Meet na Macu?",
+          "a": "Command-D zapne nebo vypne mikrofon v Google Meet. Funguje jen tehdy, když je panel s Meetem v popředí."
+        },
+        {
+          "q": "Jaká je zkratka pro ztlumení v Microsoft Teams na Macu?",
+          "a": "Command-Shift-M vás v Teams ztlumí a zase zapne. Chcete-li při ztlumení mluvit, podržte Option-Mezerník, jakmile tuto zkratku zapnete v nastavení soukromí Teams."
+        },
+        {
+          "q": "Existuje na Macu jedna zkratka pro ztlumení ve všech aplikacích?",
+          "a": "macOS žádnou vestavěnou nemá. Přidává ji Muffle: jedna zkratka, která vypne přímo mikrofon, a proto funguje v každé aplikaci, i když hovor běží na pozadí."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Přepíná Muffle mikrofony automaticky?",
           "a": "Ne. Muffle pouze doporučuje vhodnější mikrofon. Nic se nezmění, dokud nekliknete na Přepnout."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Jak zapnout Izolaci hlasu na Macu",
+      "description": "Zapněte na Macu Izolaci hlasu a potlačte hluk na pozadí ve FaceTimu, Zoomu, Google Meet a dalších hovorech. Kde najdete nabídku Režim mikrofonu.",
+      "h1": "Jak zapnout Izolaci hlasu na Macu",
+      "intro": [
+        "Izolace hlasu je potlačení hluku vestavěné v macOS. Zachová váš hlas a odstraní psaní na klávesnici, dopravu, větráky a další zvuky v pozadí, živě a přímo na Macu.",
+        "Je to jeden z režimů mikrofonu a jejich nabídka se zobrazí jen tehdy, když mikrofon používá některá aplikace. Proto ji většina lidí nikdy nenajde."
+      ],
+      "steps_title": "Zapnutí Izolace hlasu",
+      "steps": [
+        "Zahajte hovor nebo se k němu připojte, aby mikrofon používala některá aplikace.",
+        "Klikněte na ikonu kamery nebo mikrofonu, která se během hovoru zobrazí v řádku nabídek.",
+        "Klikněte na Režim mikrofonu a vyberte „Izolace hlasu“.",
+        "V macOS 13 Ventura a macOS 12 Monterey místo toho otevřete Ovládací centrum a klikněte na Režim mikrofonu."
+      ],
+      "tips": [
+        "macOS si režim pamatuje pro každou aplikaci zvlášť, takže ho vyberte jednou v každé aplikaci, ve které voláte.",
+        "Nabízené režimy závisí na aplikaci. Pokud aplikace nabízí jen režim Standardní, použijte potlačení hluku v jejím vlastním nastavení zvuku.",
+        "Široké spektrum dělá opak: zachová zvuk místnosti, pro hudbu nebo pro více lidí u jednoho Macu.",
+        "Izolace hlasu vyčistí váš zvuk. Neztlumí vás. Chcete-li mít jistotu, že vás nikdo neslyší, vypněte přímo mikrofon."
+      ],
+      "faq": [
+        {
+          "q": "Proč na svém Macu nemohu najít Režim mikrofonu?",
+          "a": "Nabídka Režim mikrofonu se zobrazí jen tehdy, když mikrofon používá některá aplikace. Nejprve se připojte k hovoru a potom klikněte na ikonu kamery nebo mikrofonu v řádku nabídek. Režimy mikrofonu vyžadují macOS 12 Monterey nebo novější."
+        },
+        {
+          "q": "Funguje Izolace hlasu v Zoomu, Google Meet a Teams?",
+          "a": "Funguje v aplikacích, které podporují režimy mikrofonu, a to se liší podle aplikace a její verze. Během hovoru otevřete nabídku Režim mikrofonu: pokud v ní je „Izolace hlasu“, v dané aplikaci funguje."
+        },
+        {
+          "q": "Je Izolace hlasu totéž co ztlumení?",
+          "a": "Ne. Izolace hlasu odstraňuje hluk na pozadí, když mluvíte. Ztlumení zastaví veškerý zvuk z mikrofonu. Muffle ztlumí přímo mikrofon pomocí AirPods nebo jedné zkratky, v každé aplikaci."
         }
       ]
     }

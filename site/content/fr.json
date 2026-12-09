@@ -345,6 +345,10 @@
         {
           "q": "Puis-je parler temporairement en maintenant une touche dans Zoom ?",
           "a": "Oui. En sourdine, maintenez le raccourci de Muffle enfoncé pour parler. Cela fonctionne dans Zoom ainsi que dans toutes vos autres apps."
+        },
+        {
+          "q": "Quel est le raccourci de Zoom pour couper le micro sur Mac ?",
+          "a": "Commande-Maj-A. Il coupe et réactive votre micro tant que Zoom est au premier plan. Le raccourci de Muffle fonctionne depuis n'importe quelle app."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Teams affichera-t-il que je suis en sourdine ?",
           "a": "Pas toujours. Muffle coupe le micro directement : Teams peut afficher le micro comme actif alors que personne ne vous entend dans la conférence."
+        },
+        {
+          "q": "Quel est le raccourci de Teams pour couper le micro sur Mac ?",
+          "a": "Commande-Maj-M, tant que la fenêtre de Teams est active. Pour parler en sourdine, maintenez Option-Espace une fois ce raccourci activé dans les réglages de confidentialité de Teams."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Mes collègues verront-ils que mon micro est coupé ?",
           "a": "Slack peut continuer d'indiquer que votre micro est actif. Vos collègues n'entendent aucun son tant que Muffle garde le micro coupé."
+        },
+        {
+          "q": "Quel est le raccourci pour couper le micro d'un huddle Slack sur Mac ?",
+          "a": "Commande-Maj-Espace coupe et réactive votre micro dans un huddle tant que Slack est au premier plan. Le raccourci de Muffle fonctionne depuis n'importe quelle app."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Puis-je couper Discord avec mes AirPods ?",
           "a": "Oui. Pendant un appel vocal, appuyez sur la tige de vos AirPods pour couper ou activer le micro."
+        },
+        {
+          "q": "Quel est le raccourci de Discord pour couper le micro sur Mac ?",
+          "a": "Commande-Maj-M coupe et réactive votre micro dans Discord. Pour le push to talk, choisissez une touche dans les réglages Voix et vidéo de Discord, ou utilisez le raccourci de Muffle, qui fonctionne dans toutes les apps."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Puis-je utiliser une seule touche, comme F5 ?",
           "a": "Oui. Les touches de fonction fonctionnent seules ; les autres touches nécessitent Contrôle, Option ou Commande."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Raccourcis pour couper le micro sur Zoom, Meet, Teams sur Mac",
+      "description": "Le raccourci clavier pour couper le micro dans Zoom, Google Meet, Teams, Slack et Discord sur Mac, en un tableau, plus un raccourci pour toutes les apps.",
+      "h1": "Les raccourcis pour couper le micro dans chaque app d'appel sur Mac",
+      "intro": [
+        "Chaque app d'appel a son propre raccourci pour couper le micro, et la plupart ne fonctionnent que si la fenêtre de l'app est au premier plan. Ce tableau les réunit pour les versions Mac des apps les plus utilisées.",
+        "Si vous passez d'une app à l'autre toute la journée, un seul raccourci pour tout est plus simple. Muffle coupe le micro lui-même : les mêmes touches fonctionnent dans chaque app et chaque onglet du navigateur."
+      ],
+      "table": {
+        "title": "Raccourcis pour couper le micro sur Mac",
+        "head": [
+          "App",
+          "Couper ou réactiver",
+          "Maintenir pour parler"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Espace"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Espace"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Espace"
+          ],
+          [
+            "Huddles Slack",
+            "⌘ ⇧ Espace",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "Une touche de votre choix"
+          ],
+          [
+            "Muffle, dans toutes les apps",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ est la touche Commande, ⇧ Maj, ⌥ Option et ⌃ Contrôle. « Maintenir pour parler » fonctionne une fois activé dans les réglages de chaque app."
+      },
+      "steps_title": "Utiliser un seul raccourci dans toutes les apps",
+      "steps": [
+        "Installez Muffle et ouvrez les Réglages, puis Clavier.",
+        "Gardez Contrôle-Option-M ou enregistrez votre propre raccourci.",
+        "Appuyez dessus dans n'importe quelle app pour couper le micro. L'icône Muffle de la barre des menus devient rouge.",
+        "En sourdine, maintenez le raccourci pour parler et relâchez-le pour couper à nouveau le micro."
+      ],
+      "tips": [
+        "Le raccourci d'une app exige que sa fenêtre soit au premier plan. Un raccourci global fonctionne aussi pendant que vous partagez votre écran ou lisez vos notes dans une autre app.",
+        "Muffle coupe le micro, pas le bouton de l'app : celle-ci peut donc encore afficher votre micro comme actif. Tout le monde entend le silence tant que l'icône Muffle est rouge."
+      ],
+      "faq": [
+        {
+          "q": "Quel est le raccourci pour couper le micro dans Zoom sur Mac ?",
+          "a": "Commande-Maj-A coupe et réactive votre micro dans Zoom. Si l'option est activée dans les réglages audio de Zoom, vous pouvez aussi maintenir Espace pour parler en sourdine."
+        },
+        {
+          "q": "Quel est le raccourci pour couper le micro dans Google Meet sur Mac ?",
+          "a": "Commande-D active ou désactive votre micro dans Google Meet. Il ne fonctionne que si l'onglet Meet est au premier plan."
+        },
+        {
+          "q": "Quel est le raccourci pour couper le micro dans Microsoft Teams sur Mac ?",
+          "a": "Commande-Maj-M coupe et réactive votre micro dans Teams. Maintenez Option-Espace pour parler en sourdine, une fois ce raccourci activé dans les réglages de confidentialité de Teams."
+        },
+        {
+          "q": "Existe-t-il un raccourci pour couper le micro dans toutes les apps sur Mac ?",
+          "a": "macOS n'en propose pas. Muffle l'ajoute : un raccourci qui éteint le micro lui-même et fonctionne donc dans toutes les apps, même quand l'appel est en arrière-plan."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Muffle change-t-il de micro tout seul ?",
           "a": "Non. Muffle ne fait que vous suggérer un meilleur micro. Rien ne change tant que vous ne cliquez pas sur Changer."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Comment activer l'isolement de la voix sur Mac",
+      "description": "Activez l'isolement de la voix sur Mac pour réduire les bruits de fond dans FaceTime, Zoom, Google Meet et vos autres appels. Où trouver le menu Mode du micro.",
+      "h1": "Comment activer l'isolement de la voix sur Mac",
+      "intro": [
+        "L'isolement de la voix est la réduction de bruit intégrée à macOS. Il garde votre voix et supprime la frappe au clavier, la circulation, les ventilateurs et les autres bruits de fond, en direct, sur votre Mac.",
+        "C'est l'un des modes du micro, et leur menu n'apparaît que lorsqu'une app utilise votre micro. C'est pourquoi la plupart des gens ne le trouvent jamais."
+      ],
+      "steps_title": "Activer l'isolement de la voix",
+      "steps": [
+        "Lancez ou rejoignez un appel, pour qu'une app utilise votre micro.",
+        "Cliquez sur l'icône de caméra ou de micro qui apparaît dans la barre des menus pendant l'appel.",
+        "Cliquez sur « Mode du micro » et choisissez « Isolement de la voix ».",
+        "Sous macOS 13 Ventura et macOS 12 Monterey, ouvrez plutôt le Centre de contrôle et cliquez sur « Mode du micro »."
+      ],
+      "tips": [
+        "macOS mémorise le mode pour chaque app : choisissez-le une fois dans chaque app où vous passez des appels.",
+        "Les modes proposés dépendent de l'app. Si une app n'affiche que Standard, utilisez la réduction de bruit dans ses propres réglages audio.",
+        "« Large spectre » fait l'inverse : il conserve le son de la pièce, pour la musique ou plusieurs personnes autour d'un même Mac.",
+        "L'isolement de la voix nettoie votre son. Il ne coupe pas votre micro. Pour être sûr que personne ne vous entende, coupez le micro lui-même."
+      ],
+      "faq": [
+        {
+          "q": "Pourquoi je ne trouve pas le Mode du micro sur mon Mac ?",
+          "a": "Le menu « Mode du micro » n'apparaît que lorsqu'une app utilise le micro. Rejoignez d'abord un appel, puis cliquez sur l'icône de caméra ou de micro dans la barre des menus. Les modes du micro exigent macOS 12 Monterey ou une version ultérieure."
+        },
+        {
+          "q": "L'isolement de la voix fonctionne-t-il dans Zoom, Google Meet et Teams ?",
+          "a": "Il fonctionne dans les apps qui prennent en charge les modes du micro, ce qui varie selon l'app et sa version. Ouvrez le menu « Mode du micro » pendant un appel : si « Isolement de la voix » y figure, il fonctionne."
+        },
+        {
+          "q": "L'isolement de la voix, est-ce la même chose que couper le micro ?",
+          "a": "Non. L'isolement de la voix supprime les bruits de fond pendant que vous parlez. Couper le micro arrête tout son. Muffle coupe le micro lui-même, avec vos AirPods ou un raccourci, dans toutes les apps."
         }
       ]
     }

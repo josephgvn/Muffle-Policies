@@ -345,6 +345,10 @@
         {
           "q": "Kan jeg bruge tryk for at tale i Zoom?",
           "a": "Ja. Mens du er dæmpet, holder du Muffle-genvejen nede for at tale. Det virker i Zoom og i alle andre apps."
+        },
+        {
+          "q": "Hvad er Zooms egen genvej til at dæmpe på Mac?",
+          "a": "Kommando-Skift-A. Den dæmper dig og slår din lyd til igen, mens Zoom er den forreste app. Muffles genvej virker fra alle apps."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Viser Teams, at jeg er dæmpet?",
           "a": "Ikke altid. Muffle dæmper mikrofonen, så Teams viser måske stadig mikrofonen som tændt, mens alle andre hører stilhed."
+        },
+        {
+          "q": "Hvad er genvejen til at dæmpe i Teams på Mac?",
+          "a": "Kommando-Skift-M, mens Teams-vinduet er aktivt. For at tale, mens du er dæmpet, holder du Alternativ-Mellemrum nede, når den genvej er slået til i Teams' indstillinger for anonymitet."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Kan mine kolleger se, at jeg er dæmpet?",
           "a": "Slack viser måske stadig din mikrofon som aktiv. De hører stilhed, så længe Muffle dæmper dig."
+        },
+        {
+          "q": "Hvad er genvejen til at dæmpe en Slack-huddle på Mac?",
+          "a": "Kommando-Skift-Mellemrum dæmper dig og slår din lyd til igen i en huddle, mens Slack er forrest. Muffles genvej virker fra alle apps."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Kan jeg dæmpe Discord med AirPods?",
           "a": "Ja. Under et stemmeopkald skal du trykke på stilken på dine AirPods for at dæmpe eller slå til."
+        },
+        {
+          "q": "Hvad er genvejen til at dæmpe i Discord på Mac?",
+          "a": "Kommando-Skift-M dæmper dig og slår din lyd til igen i Discord. Til push to talk vælger du en tast i Discords indstillinger for Stemme og video eller bruger Muffles genvej, der virker i alle apps."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Kan jeg bruge en enkelt tast som F5?",
           "a": "Ja. Funktionstaster virker alene. Andre taster kræver Control, Alternativ eller Kommando."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Genveje til at dæmpe Zoom, Meet, Teams og andre på Mac",
+      "description": "Tastaturgenvejen til at dæmpe Zoom, Google Meet, Microsoft Teams, Slack og Discord på Mac, samlet i én tabel, plus én genvej, der virker i dem alle.",
+      "h1": "Genveje til at dæmpe i alle opkaldsapps på Mac",
+      "intro": [
+        "Hver opkaldsapp har sin egen genvej til at dæmpe, og de fleste virker kun, mens appens vindue er forrest. Tabellen viser dem for Mac-versionerne af de mest brugte apps.",
+        "Hvis du skifter mellem apps hele dagen, er én genvej til det hele nemmere. Muffle dæmper selve mikrofonen, så de samme taster virker i alle apps og alle browserfaner."
+      ],
+      "table": {
+        "title": "Genveje til at dæmpe på Mac",
+        "head": [
+          "App",
+          "Dæmp eller slå lyd til",
+          "Hold for at tale"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Mellemrum"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Mellemrum"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Mellemrum"
+          ],
+          [
+            "Slack-huddles",
+            "⌘ ⇧ Mellemrum",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "En tast, du vælger"
+          ],
+          [
+            "Muffle, i alle apps",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ er Kommando, ⇧ er Skift, ⌥ er Alternativ og ⌃ er Control. Hold for at tale virker, når du har slået det til i den enkelte apps indstillinger."
+      },
+      "steps_title": "Brug én genvej til at dæmpe i alle apps",
+      "steps": [
+        "Installer Muffle, og åbn Indstillinger og derefter Tastatur.",
+        "Behold Control-Alternativ-M, eller optag din egen genvej.",
+        "Tryk på den i en hvilken som helst app for at dæmpe. Muffle-symbolet i menulinjen bliver rødt.",
+        "Hold genvejen nede, mens du er dæmpet, for at tale, og slip for at dæmpe igen."
+      ],
+      "tips": [
+        "En apps egen genvej kræver, at dens vindue er forrest. En global genvej virker også, mens du deler din skærm eller læser dine noter i en anden app.",
+        "Muffle dæmper mikrofonen, ikke appens knap, så appen viser måske stadig din mikrofon som tændt. Alle hører stilhed, så længe Muffle-symbolet er rødt."
+      ],
+      "faq": [
+        {
+          "q": "Hvad er genvejen til at dæmpe Zoom på Mac?",
+          "a": "Kommando-Skift-A dæmper dig og slår din lyd til igen i Zoom. Hvis indstillingen er slået til i Zooms lydindstillinger, kan du også holde mellemrumstasten nede for at tale, mens du er dæmpet."
+        },
+        {
+          "q": "Hvad er genvejen til at dæmpe Google Meet på Mac?",
+          "a": "Kommando-D slår din mikrofon til eller fra i Google Meet. Den virker kun, mens Meet-fanen er forrest."
+        },
+        {
+          "q": "Hvad er genvejen til at dæmpe Microsoft Teams på Mac?",
+          "a": "Kommando-Skift-M dæmper dig og slår din lyd til igen i Teams. Hold Alternativ-Mellemrum nede for at tale, mens du er dæmpet, når den genvej er slået til i Teams' indstillinger for anonymitet."
+        },
+        {
+          "q": "Findes der én genvej til at dæmpe i alle apps på Mac?",
+          "a": "macOS har ikke en indbygget. Muffle tilføjer den: én genvej, der slukker selve mikrofonen og derfor virker i alle apps, også når opkaldet ligger i baggrunden."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Skifter Muffle mikrofon af sig selv?",
           "a": "Nej. Muffle foreslår kun den bedste mikrofon. Intet ændres, før du klikker på Skift."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Sådan slår du Stemmeisolering til på Mac",
+      "description": "Slå Stemmeisolering til på din Mac, og fjern baggrundsstøj i FaceTime, Zoom, Google Meet og andre opkald. Her finder du menuen Mikrofontilstand.",
+      "h1": "Sådan slår du Stemmeisolering til på Mac",
+      "intro": [
+        "Stemmeisolering er den støjreduktion, der er indbygget i macOS. Den beholder din stemme og fjerner tastelyde, trafik, blæsere og anden baggrundsstøj, direkte på din Mac.",
+        "Den er en af mikrofontilstandene, og menuen til dem vises kun, mens en app bruger din mikrofon. Derfor finder de fleste den aldrig."
+      ],
+      "steps_title": "Slå Stemmeisolering til",
+      "steps": [
+        "Start et opkald, eller deltag i et, så en app bruger din mikrofon.",
+        "Klik på kamera- eller mikrofonsymbolet, der vises i menulinjen under opkaldet.",
+        "Klik på Mikrofontilstand, og vælg Stemmeisolering.",
+        "I macOS 13 Ventura og macOS 12 Monterey åbner du i stedet Kontrolcenter og klikker på Mikrofontilstand."
+      ],
+      "tips": [
+        "macOS husker tilstanden for hver app, så vælg den én gang i hver app, du har opkald i.",
+        "Hvilke tilstande der er, afhænger af appen. Hvis en app kun viser Standard, skal du bruge støjreduktionen i appens egne lydindstillinger.",
+        "Bredt spektrum gør det modsatte: Det beholder lyden i rummet, til musik eller flere personer omkring én Mac.",
+        "Stemmeisolering renser din lyd. Den dæmper dig ikke. Vil du være sikker på, at ingen hører dig, skal du slukke selve mikrofonen."
+      ],
+      "faq": [
+        {
+          "q": "Hvorfor kan jeg ikke finde Mikrofontilstand på min Mac?",
+          "a": "Menuen Mikrofontilstand vises kun, mens en app bruger mikrofonen. Deltag først i et opkald, og klik derefter på kamera- eller mikrofonsymbolet i menulinjen. Mikrofontilstande kræver macOS 12 Monterey eller nyere."
+        },
+        {
+          "q": "Virker Stemmeisolering i Zoom, Google Meet og Teams?",
+          "a": "Den virker i apps, der understøtter mikrofontilstande, og det afhænger af appen og dens version. Åbn menuen Mikrofontilstand under et opkald: Hvis Stemmeisolering står der, virker den der."
+        },
+        {
+          "q": "Er Stemmeisolering det samme som at dæmpe?",
+          "a": "Nej. Stemmeisolering fjerner baggrundsstøj, mens du taler. At dæmpe stopper al lyd fra din mikrofon. Muffle dæmper selve mikrofonen med dine AirPods eller én genvej, i alle apps."
         }
       ]
     }

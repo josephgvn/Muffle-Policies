@@ -345,6 +345,10 @@
         {
           "q": "Voinko käyttää pikapuhetta (push-to-talk) Zoomissa?",
           "a": "Kyllä. Kun mikrofoni on mykistetty, pidä Mufflen pikanäppäintä painettuna puhuaksesi. Tämä toimii Zoomissa ja kaikissa muissa sovelluksissa."
+        },
+        {
+          "q": "Mikä on Zoomin oma mykistyksen pikanäppäin Macilla?",
+          "a": "Komento-Vaihto-A. Se mykistää sinut ja poistaa mykistyksen, kun Zoom on päällimmäisenä. Mufflen pikanäppäin toimii mistä tahansa sovelluksesta."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Näkyykö Teamsissa, että olen mykistetty?",
           "a": "Ei aina. Muffle mykistää fyysisen mikrofonin, joten Teams saattaa edelleen näyttää mikrofonin olevan auki, vaikka linjalle ei mene mitään ääntä."
+        },
+        {
+          "q": "Mikä on Teamsin mykistyksen pikanäppäin Macilla?",
+          "a": "Komento-Vaihto-M, kun Teams-ikkuna on aktiivinen. Puhu mykistettynä pitämällä Option-Välilyönti painettuna, kun pikanäppäin on otettu käyttöön Teamsin tietosuoja-asetuksissa."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Näkevätkö tiimikaverit, että olen mykistetty?",
           "a": "Slack saattaa yhä näyttää mikrofonisi aktiivisena. Muut kuulevat kuitenkin pelkkää hiljaisuutta, kun Muffle pitää sinut mykistettynä."
+        },
+        {
+          "q": "Millä pikanäppäimellä Slack-huddlen voi mykistää Macilla?",
+          "a": "Komento-Vaihto-Välilyönti mykistää sinut huddlessa ja poistaa mykistyksen, kun Slack on päällimmäisenä. Mufflen pikanäppäin toimii mistä tahansa sovelluksesta."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Voiko Discordin mykistää AirPods-kuulokkeilla?",
           "a": "Kyllä. Paina puhelun aikana AirPods-kuulokkeiden vartta mykistääksesi tai poistaaksesi mykistyksen."
+        },
+        {
+          "q": "Mikä on Discordin mykistyksen pikanäppäin Macilla?",
+          "a": "Komento-Vaihto-M mykistää sinut Discordissa ja poistaa mykistyksen. Valitse push to talk -näppäin Discordin Ääni ja video -asetuksista tai käytä Mufflen pikanäppäintä, joka toimii kaikissa sovelluksissa."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Voinko käyttää yhtä yksittäistä näppäintä, kuten F5?",
           "a": "Kyllä. Funktionäppäimet toimivat yksinään; muut näppäimet vaativat Control-, Option- tai Komento-näppäimen."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Mykistyksen pikanäppäimet: Zoom, Meet, Teams ja muut Macilla",
+      "description": "Pikanäppäin, jolla mykistät Zoomin, Google Meetin, Microsoft Teamsin, Slackin ja Discordin Macilla, yhdessä taulukossa, sekä yksi kaikissa toimiva pikanäppäin.",
+      "h1": "Mykistyksen pikanäppäimet jokaiseen puhelusovellukseen Macilla",
+      "intro": [
+        "Jokaisella puhelusovelluksella on oma mykistyksen pikanäppäin, ja useimmat toimivat vain, kun sovelluksen ikkuna on päällimmäisenä. Tässä taulukossa ne ovat yleisimpien sovellusten Mac-versioille.",
+        "Jos vaihdat sovellusta pitkin päivää, yksi pikanäppäin kaikkeen on helpompi. Muffle mykistää itse mikrofonin, joten samat näppäimet toimivat jokaisessa sovelluksessa ja jokaisella selaimen välilehdellä."
+      ],
+      "table": {
+        "title": "Mykistyksen pikanäppäimet Macilla",
+        "head": [
+          "Sovellus",
+          "Mykistä tai poista mykistys",
+          "Pidä painettuna puhuaksesi"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Välilyönti"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Välilyönti"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Välilyönti"
+          ],
+          [
+            "Slack-huddlet",
+            "⌘ ⇧ Välilyönti",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "Valitsemasi näppäin"
+          ],
+          [
+            "Muffle, kaikissa sovelluksissa",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ on Komento, ⇧ on Vaihto, ⌥ on Optio ja ⌃ on Control. Pidä painettuna puhuaksesi toimii, kun otat sen käyttöön kunkin sovelluksen asetuksissa."
+      },
+      "steps_title": "Käytä yhtä mykistyksen pikanäppäintä kaikissa sovelluksissa",
+      "steps": [
+        "Asenna Muffle ja avaa Asetukset ja sitten Näppäimistö.",
+        "Pidä Control-Option-M tai tallenna oma pikanäppäimesi.",
+        "Mykistä painamalla sitä missä tahansa sovelluksessa. Mufflen kuvake valikkorivillä muuttuu punaiseksi.",
+        "Kun mikrofoni on mykistetty, voit puhua pitämällä pikanäppäintä painettuna ja mykistää taas vapauttamalla sen."
+      ],
+      "tips": [
+        "Sovelluksen oma pikanäppäin vaatii, että sen ikkuna on päällimmäisenä. Yleinen pikanäppäin toimii myös silloin, kun jaat näyttöäsi tai luet muistiinpanojasi toisessa sovelluksessa.",
+        "Muffle mykistää mikrofonin, ei sovelluksen painiketta, joten sovellus voi yhä näyttää mikrofonin olevan päällä. Kaikki kuulevat hiljaisuutta niin kauan kuin Mufflen kuvake on punainen."
+      ],
+      "faq": [
+        {
+          "q": "Mikä on Zoomin mykistyksen pikanäppäin Macilla?",
+          "a": "Komento-Vaihto-A mykistää sinut Zoomissa ja poistaa mykistyksen. Jos asetus on päällä Zoomin ääniasetuksissa, voit myös puhua mykistettynä pitämällä välilyöntiä painettuna."
+        },
+        {
+          "q": "Mikä on Google Meetin mykistyksen pikanäppäin Macilla?",
+          "a": "Komento-D kytkee mikrofonin päälle tai pois Google Meetissä. Se toimii vain, kun Meet-välilehti on aktiivisena edessä."
+        },
+        {
+          "q": "Mikä on Microsoft Teamsin mykistyksen pikanäppäin Macilla?",
+          "a": "Komento-Vaihto-M mykistää sinut Teamsissa ja poistaa mykistyksen. Puhu mykistettynä pitämällä Option-Välilyönti painettuna, kun pikanäppäin on otettu käyttöön Teamsin tietosuoja-asetuksissa."
+        },
+        {
+          "q": "Onko Macilla yhtä mykistyksen pikanäppäintä kaikkiin sovelluksiin?",
+          "a": "macOS:ssä ei ole sellaista valmiina. Muffle lisää sen: yksi pikanäppäin, joka kytkee itse mikrofonin pois ja toimii siksi kaikissa sovelluksissa, myös kun puhelu on taustalla."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Vaihtaako Muffle mikrofonin itsestään?",
           "a": "Ei. Muffle vain ehdottaa parempaa mikrofonia. Mikään ei muutu, ennen kuin napsautat Vaihda."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Puheäänen eristys Macilla: näin otat sen käyttöön",
+      "description": "Ota Puheäänen eristys käyttöön Macilla ja suodata taustaäänet pois FaceTimessa, Zoomissa, Google Meetissä ja muissa puheluissa. Mistä Mikrofonitila löytyy.",
+      "h1": "Näin otat Puheäänen eristyksen käyttöön Macilla",
+      "intro": [
+        "Puheäänen eristys on macOS:ään sisäänrakennettu melunvaimennus. Se säilyttää äänesi ja poistaa näppäilyn, liikenteen, tuulettimien ja muut taustaäänet reaaliajassa Macillasi.",
+        "Se on yksi mikrofonitiloista, ja niiden valikko näkyy vain silloin, kun jokin sovellus käyttää mikrofoniasi. Siksi useimmat eivät koskaan löydä sitä."
+      ],
+      "steps_title": "Ota Puheäänen eristys käyttöön",
+      "steps": [
+        "Aloita puhelu tai liity puheluun, jotta jokin sovellus käyttää mikrofoniasi.",
+        "Klikkaa kamera- tai mikrofonikuvaketta, joka näkyy valikkorivillä puhelun aikana.",
+        "Klikkaa Mikrofonitila ja valitse Puheäänen eristys.",
+        "macOS 13 Venturassa ja macOS 12 Montereyssä avaa sen sijaan Ohjauskeskus ja klikkaa Mikrofonitila."
+      ],
+      "tips": [
+        "macOS muistaa tilan sovelluskohtaisesti, joten valitse se kerran jokaisessa sovelluksessa, jolla soitat puheluita.",
+        "Tarjolla olevat tilat riippuvat sovelluksesta. Jos sovellus näyttää vain vaihtoehdon Normaali, käytä sovelluksen omien ääniasetusten melunpoistoa.",
+        "Laaja spektri toimii päinvastoin: se säilyttää huoneen äänet, musiikkia tai usean ihmisen yhteistä Macia varten.",
+        "Puheäänen eristys siistii äänesi. Se ei mykistä sinua. Jos haluat olla varma, ettei kukaan kuule sinua, kytke itse mikrofoni pois."
+      ],
+      "faq": [
+        {
+          "q": "Miksi en löydä Mikrofonitilaa Macistani?",
+          "a": "Mikrofonitila-valikko näkyy vain, kun jokin sovellus käyttää mikrofonia. Liity ensin puheluun ja klikkaa sitten kamera- tai mikrofonikuvaketta valikkorivillä. Mikrofonitilat vaativat macOS 12 Montereyn tai uudemman."
+        },
+        {
+          "q": "Toimiiko Puheäänen eristys Zoomissa, Google Meetissä ja Teamsissa?",
+          "a": "Se toimii sovelluksissa, jotka tukevat mikrofonitiloja, ja tämä vaihtelee sovelluksen ja version mukaan. Avaa Mikrofonitila-valikko puhelun aikana: jos Puheäänen eristys on listalla, se toimii siinä sovelluksessa."
+        },
+        {
+          "q": "Onko Puheäänen eristys sama asia kuin mykistys?",
+          "a": "Ei. Puheäänen eristys poistaa taustaäänet, kun puhut. Mykistys katkaisee kaiken äänen mikrofonistasi. Muffle mykistää itse mikrofonin AirPodeilla tai yhdellä pikanäppäimellä, kaikissa sovelluksissa."
         }
       ]
     }

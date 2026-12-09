@@ -345,6 +345,10 @@
         {
           "q": "Bolehkah saya menggunakan push to talk dalam Zoom?",
           "a": "Boleh. Semasa diredam, tahan pintasan Muffle untuk bercakap. Ini berfungsi dalam Zoom dan dalam setiap aplikasi lain."
+        },
+        {
+          "q": "Apakah pintasan redam Zoom sendiri di Mac?",
+          "a": "Command-Shift-A. Ia meredam dan menyahredam anda semasa Zoom ialah aplikasi di hadapan. Pintasan Muffle berfungsi dari mana-mana aplikasi."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Adakah Teams akan menunjukkan saya sebagai diredam?",
           "a": "Tidak semestinya. Muffle meredam mikrofon, jadi Teams mungkin masih menunjukkan mik aktif sedangkan semua orang mendengar kesenyapan."
+        },
+        {
+          "q": "Apakah pintasan redam Teams di Mac?",
+          "a": "Command-Shift-M, semasa tetingkap Teams aktif. Untuk bercakap semasa diredam, tahan Option-Bar Ruang selepas pintasan itu dihidupkan dalam tetapan privasi Teams."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Adakah rakan sepasukan akan nampak saya diredam?",
           "a": "Slack mungkin masih menunjukkan mik anda aktif. Mereka mendengar kesenyapan semasa Muffle meredam anda."
+        },
+        {
+          "q": "Apakah pintasan untuk meredam Slack huddle di Mac?",
+          "a": "Command-Shift-Bar Ruang meredam dan menyahredam anda dalam huddle semasa Slack berada di hadapan. Pintasan Muffle berfungsi dari mana-mana aplikasi."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Bolehkah saya meredam Discord dengan AirPods?",
           "a": "Ya. Semasa panggilan suara, tekan tangkai AirPods untuk meredam atau nyahredam."
+        },
+        {
+          "q": "Apakah pintasan redam Discord di Mac?",
+          "a": "Command-Shift-M meredam dan menyahredam anda dalam Discord. Untuk tekan untuk bercakap, pilih kekunci dalam tetapan Suara & Video Discord, atau gunakan pintasan Muffle yang berfungsi dalam semua aplikasi."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Bolehkah saya menggunakan satu kekunci sahaja, seperti F5?",
           "a": "Ya. Kekunci fungsi berfungsi dengan sendirinya; kekunci lain memerlukan Kawalan, Pilihan atau Perintah."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Pintasan Redam untuk Zoom, Meet, Teams dan Lain-lain di Mac",
+      "description": "Pintasan papan kekunci untuk meredam Zoom, Google Meet, Microsoft Teams, Slack dan Discord di Mac dalam satu jadual, serta satu pintasan untuk semua aplikasi.",
+      "h1": "Pintasan redam untuk setiap aplikasi panggilan di Mac",
+      "intro": [
+        "Setiap aplikasi panggilan ada pintasan redam sendiri, dan kebanyakannya hanya berfungsi semasa tetingkap aplikasi itu berada di hadapan. Jadual ini mengumpulkannya untuk versi Mac bagi aplikasi yang paling banyak digunakan.",
+        "Jika anda bertukar aplikasi sepanjang hari, satu pintasan untuk semuanya lebih mudah. Muffle meredam mikrofon itu sendiri, jadi kekunci yang sama berfungsi dalam setiap aplikasi dan setiap tab pelayar."
+      ],
+      "table": {
+        "title": "Pintasan redam di Mac",
+        "head": [
+          "Aplikasi",
+          "Redam atau nyahredam",
+          "Tahan untuk bercakap"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Bar Ruang"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Bar Ruang"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Bar Ruang"
+          ],
+          [
+            "Slack huddle",
+            "⌘ ⇧ Bar Ruang",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "Kekunci pilihan anda"
+          ],
+          [
+            "Muffle, dalam semua aplikasi",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ ialah Command, ⇧ ialah Shift, ⌥ ialah Option dan ⌃ ialah Control. Tahan untuk bercakap berfungsi selepas anda menghidupkannya dalam tetapan setiap aplikasi."
+      },
+      "steps_title": "Gunakan satu pintasan redam dalam semua aplikasi",
+      "steps": [
+        "Pasang Muffle dan buka Tetapan, kemudian Papan Kekunci.",
+        "Kekalkan Kawalan-Pilihan-M atau rakam pintasan anda sendiri.",
+        "Tekan dalam mana-mana aplikasi untuk meredam. Ikon Muffle dalam bar menu bertukar menjadi merah.",
+        "Tahan pintasan semasa diredam untuk bercakap, dan lepaskan untuk meredam semula."
+      ],
+      "tips": [
+        "Pintasan aplikasi itu sendiri memerlukan tetingkapnya berada di hadapan. Pintasan global tetap berfungsi semasa anda berkongsi skrin atau membaca nota dalam aplikasi lain.",
+        "Muffle meredam mikrofon, bukan butang dalam aplikasi, jadi aplikasi mungkin masih menunjukkan mikrofon anda hidup. Semua orang mendengar senyap selagi ikon Muffle berwarna merah."
+      ],
+      "faq": [
+        {
+          "q": "Apakah pintasan untuk meredam Zoom di Mac?",
+          "a": "Command-Shift-A meredam dan menyahredam anda dalam Zoom. Jika pilihan itu dihidupkan dalam tetapan audio Zoom, anda juga boleh menahan Bar Ruang untuk bercakap semasa diredam."
+        },
+        {
+          "q": "Apakah pintasan untuk meredam Google Meet di Mac?",
+          "a": "Command-D menghidupkan atau mematikan mikrofon anda dalam Google Meet. Ia hanya berfungsi semasa tab Meet berada di hadapan."
+        },
+        {
+          "q": "Apakah pintasan untuk meredam Microsoft Teams di Mac?",
+          "a": "Command-Shift-M meredam dan menyahredam anda dalam Teams. Tahan Option-Bar Ruang untuk bercakap semasa diredam, selepas pintasan itu dihidupkan dalam tetapan privasi Teams."
+        },
+        {
+          "q": "Adakah satu pintasan redam untuk semua aplikasi di Mac?",
+          "a": "macOS tidak mempunyai pintasan terbina dalam untuknya. Muffle menambahnya: satu pintasan yang mematikan mikrofon itu sendiri, jadi ia berfungsi dalam setiap aplikasi, walaupun panggilan berada di latar belakang."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Adakah Muffle menukar mikrofon dengan sendiri?",
           "a": "Tidak. Muffle hanya mencadangkan mikrofon yang lebih baik. Tiada apa-apa yang berubah sehingga anda mengklik Tukar."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Cara Hidupkan Pengasingan Suara di Mac",
+      "description": "Hidupkan Pengasingan Suara di Mac untuk kurangkan bunyi latar dalam FaceTime, Zoom, Google Meet dan panggilan lain. Di mana menu Mod Mik dan fungsi setiap mod.",
+      "h1": "Cara hidupkan Pengasingan Suara di Mac",
+      "intro": [
+        "Pengasingan Suara ialah pembatalan hingar terbina dalam macOS. Ia mengekalkan suara anda dan membuang bunyi menaip, trafik, kipas dan bunyi latar lain, secara langsung, pada Mac anda.",
+        "Ia salah satu Mod Mik, dan menunya hanya muncul semasa sesebuah aplikasi menggunakan mikrofon anda. Sebab itulah kebanyakan orang tidak pernah menemuinya."
+      ],
+      "steps_title": "Hidupkan Pengasingan Suara",
+      "steps": [
+        "Mulakan atau sertai panggilan, supaya ada aplikasi yang menggunakan mikrofon anda.",
+        "Klik ikon kamera atau mikrofon yang muncul dalam bar menu semasa panggilan.",
+        "Klik Mod Mik dan pilih Pengasingan Suara.",
+        "Pada macOS 13 Ventura dan macOS 12 Monterey, buka Pusat Kawalan dan klik Mod Mik."
+      ],
+      "tips": [
+        "macOS mengingati mod bagi setiap aplikasi, jadi pilih sekali dalam setiap aplikasi yang anda gunakan untuk panggilan.",
+        "Mod yang ditawarkan bergantung pada aplikasi. Jika aplikasi hanya memaparkan Standard, gunakan pembuangan hingar dalam tetapan audio aplikasi itu sendiri.",
+        "Spektrum Lebar melakukan sebaliknya: ia mengekalkan bunyi bilik, untuk muzik atau beberapa orang di sekeliling satu Mac.",
+        "Pengasingan Suara membersihkan bunyi anda. Ia tidak meredam anda. Untuk memastikan tiada sesiapa mendengar anda, matikan mikrofon itu sendiri."
+      ],
+      "faq": [
+        {
+          "q": "Mengapa saya tidak jumpa Mod Mik pada Mac saya?",
+          "a": "Menu Mod Mik hanya dipaparkan semasa aplikasi menggunakan mikrofon. Sertai panggilan dahulu, kemudian klik ikon kamera atau mikrofon dalam bar menu. Mod Mik memerlukan macOS 12 Monterey atau lebih baharu."
+        },
+        {
+          "q": "Adakah Pengasingan Suara berfungsi dalam Zoom, Google Meet dan Teams?",
+          "a": "Ia berfungsi dalam aplikasi yang menyokong Mod Mik, dan ini berbeza mengikut aplikasi serta versinya. Buka menu Mod Mik semasa panggilan: jika Pengasingan Suara disenaraikan, ia berfungsi di situ."
+        },
+        {
+          "q": "Adakah Pengasingan Suara sama dengan meredam?",
+          "a": "Tidak. Pengasingan Suara membuang bunyi latar semasa anda bercakap. Meredam menghentikan semua bunyi daripada mikrofon anda. Muffle meredam mikrofon itu sendiri dengan AirPods atau satu pintasan, dalam semua aplikasi."
         }
       ]
     }

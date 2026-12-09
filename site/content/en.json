@@ -345,6 +345,10 @@
         {
           "q": "Can I use push to talk in Zoom?",
           "a": "Yes. While muted, hold the Muffle shortcut to talk. This works in Zoom and in every other app."
+        },
+        {
+          "q": "What is Zoom's own mute shortcut on a Mac?",
+          "a": "Command-Shift-A. It mutes and unmutes you while Zoom is the app in front. Muffle's shortcut works from any app."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Will Teams show me as muted?",
           "a": "Not always. Muffle mutes the microphone, so Teams may still show the mic as on while everyone hears silence."
+        },
+        {
+          "q": "What is the Teams mute shortcut on a Mac?",
+          "a": "Command-Shift-M, while the Teams window is active. To talk while muted, hold Option-Space once that shortcut is on in the Teams privacy settings."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Will teammates see that I'm muted?",
           "a": "Slack may still show your mic as on. They hear silence while Muffle has you muted."
+        },
+        {
+          "q": "What is the shortcut to mute a Slack huddle on a Mac?",
+          "a": "Command-Shift-Space mutes and unmutes you in a huddle while Slack is in front. Muffle's shortcut works from any app."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Can I mute Discord with AirPods?",
           "a": "Yes. During a voice call, press the AirPods stem to mute or unmute."
+        },
+        {
+          "q": "What is the Discord mute shortcut on a Mac?",
+          "a": "Command-Shift-M mutes and unmutes you in Discord. For push to talk, choose a key in Discord's Voice and Video settings, or use Muffle's shortcut, which works in every app."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Can I use a single key, like F5?",
           "a": "Yes. Function keys work on their own; other keys need Control, Option or Command."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Mute Shortcuts for Zoom, Meet, Teams and More on Mac",
+      "description": "The keyboard shortcut to mute Zoom, Google Meet, Microsoft Teams, Slack and Discord on a Mac, in one table, plus one shortcut that works in all of them.",
+      "h1": "Mute shortcuts for every call app on a Mac",
+      "intro": [
+        "Every call app has its own mute shortcut, and most of them only work while that app's window is in front. This table lists them for the Mac versions of the apps people use most.",
+        "If you move between apps all day, one shortcut for everything is easier. Muffle mutes the microphone itself, so the same keys work in every app and every browser tab."
+      ],
+      "table": {
+        "title": "Mute shortcuts on a Mac",
+        "head": [
+          "App",
+          "Mute or unmute",
+          "Hold to talk"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Space"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Space"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Space"
+          ],
+          [
+            "Slack huddles",
+            "⌘ ⇧ Space",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "A key you choose"
+          ],
+          [
+            "Muffle, in every app",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ is Command, ⇧ is Shift, ⌥ is Option and ⌃ is Control. Hold to talk works after you turn it on in each app's settings."
+      },
+      "steps_title": "Use one mute shortcut in every app",
+      "steps": [
+        "Install Muffle and open Settings, then Keyboard.",
+        "Keep Control-Option-M or record a shortcut of your own.",
+        "Press it in any app to mute. The Muffle icon in the menu bar turns red.",
+        "While muted, hold the shortcut to talk and let go to mute again."
+      ],
+      "tips": [
+        "An app's own shortcut needs its window in front. A global shortcut still works while you share your screen or read your notes in another app.",
+        "Muffle silences the microphone, not the app's button, so the app may still show your mic as on. Everyone hears silence while the Muffle icon is red."
+      ],
+      "faq": [
+        {
+          "q": "What is the shortcut to mute Zoom on a Mac?",
+          "a": "Command-Shift-A mutes and unmutes you in Zoom. If the option is on in Zoom's audio settings, you can also hold Space to talk while muted."
+        },
+        {
+          "q": "What is the shortcut to mute Google Meet on a Mac?",
+          "a": "Command-D turns your microphone on or off in Google Meet. It works only while the Meet tab is in front."
+        },
+        {
+          "q": "What is the shortcut to mute Microsoft Teams on a Mac?",
+          "a": "Command-Shift-M mutes and unmutes you in Teams. Hold Option-Space to talk while muted, once that shortcut is on in the Teams privacy settings."
+        },
+        {
+          "q": "Is there one mute shortcut for every app on a Mac?",
+          "a": "macOS has no built-in one. Muffle adds it: one shortcut that turns the microphone itself off, so it works in every app, even when the call is in the background."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Does Muffle switch microphones by itself?",
           "a": "No. Muffle only suggests the better microphone. Nothing changes until you click Switch."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "How to Turn On Voice Isolation on a Mac",
+      "description": "Turn on Voice Isolation on your Mac to cut background noise in FaceTime, Zoom, Google Meet and other calls. Where the Mic Mode menu is and what each mode does.",
+      "h1": "How to turn on Voice Isolation on a Mac",
+      "intro": [
+        "Voice Isolation is the noise cancellation built into macOS. It keeps your voice and removes typing, traffic, fans and other background noise, live, on your Mac.",
+        "It is one of the Mic Modes, and the menu for them only appears while an app is using your microphone. That is why most people never find it."
+      ],
+      "steps_title": "Turn on Voice Isolation",
+      "steps": [
+        "Start or join a call, so an app is using your microphone.",
+        "Click the camera or microphone icon that appears in the menu bar during the call.",
+        "Click Mic Mode and choose Voice Isolation.",
+        "On macOS 13 Ventura and macOS 12 Monterey, open Control Center instead and click Mic Mode."
+      ],
+      "tips": [
+        "macOS remembers the mode for each app, so choose it once in every app you take calls in.",
+        "The modes on offer depend on the app. If an app only lists Standard, use the noise removal in that app's own audio settings.",
+        "Wide Spectrum does the opposite: it keeps the sound of the room, for music or for several people around one Mac.",
+        "Voice Isolation cleans up your sound. It does not mute you. To be sure nobody hears you, turn the microphone itself off."
+      ],
+      "faq": [
+        {
+          "q": "Why can't I find Mic Mode on my Mac?",
+          "a": "The Mic Mode menu only shows while an app is using the microphone. Join a call first, then click the camera or microphone icon in the menu bar. Mic Modes need macOS 12 Monterey or later."
+        },
+        {
+          "q": "Does Voice Isolation work in Zoom, Google Meet and Teams?",
+          "a": "It works in apps that support Mic Modes, and that changes with the app and its version. Open the Mic Mode menu during a call: if Voice Isolation is listed, it works there."
+        },
+        {
+          "q": "Is Voice Isolation the same as muting?",
+          "a": "No. Voice Isolation removes background noise while you talk. Muting stops all sound from your microphone. Muffle mutes the microphone itself with your AirPods or one shortcut, in every app."
         }
       ]
     }

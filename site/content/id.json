@@ -345,6 +345,10 @@
         {
           "q": "Bisakah saya menggunakan fitur push to talk di Zoom?",
           "a": "Bisa. Saat dibisukan, tahan pintasan Muffle untuk berbicara. Fitur ini berfungsi di Zoom dan di semua app lainnya."
+        },
+        {
+          "q": "Apa pintasan bisukan bawaan Zoom di Mac?",
+          "a": "Command-Shift-A. Pintasan ini membisukan dan membunyikan Anda saat Zoom berada di depan. Pintasan Muffle berfungsi dari app mana pun."
         }
       ]
     },
@@ -376,6 +380,10 @@
         {
           "q": "Apakah Teams akan menampilkan bahwa saya dibisukan?",
           "a": "Tidak selalu. Muffle membisukan mikrofon perangkat keras, jadi Teams mungkin tetap menampilkan mik aktif meskipun orang lain tidak mendengar suara apa pun."
+        },
+        {
+          "q": "Apa pintasan bisukan Teams di Mac?",
+          "a": "Command-Shift-M, saat jendela Teams aktif. Untuk berbicara saat dibisukan, tahan Option-Spasi setelah pintasan itu diaktifkan di pengaturan privasi Teams."
         }
       ]
     },
@@ -407,6 +415,10 @@
         {
           "q": "Apakah rekan kerja akan melihat bahwa saya dibisukan?",
           "a": "Slack mungkin masih menampilkan mik Anda aktif. Mereka tidak akan mendengar suara apa pun selama Muffle membisukan Anda."
+        },
+        {
+          "q": "Apa pintasan untuk membisukan huddle Slack di Mac?",
+          "a": "Command-Shift-Spasi membisukan dan membunyikan Anda di huddle saat Slack berada di depan. Pintasan Muffle berfungsi dari app mana pun."
         }
       ]
     },
@@ -438,6 +450,10 @@
         {
           "q": "Bisakah saya membisukan Discord dengan AirPods?",
           "a": "Bisa. Saat panggilan suara, tekan batang AirPods untuk membisukan atau mengaktifkan suara."
+        },
+        {
+          "q": "Apa pintasan bisukan Discord di Mac?",
+          "a": "Command-Shift-M membisukan dan membunyikan Anda di Discord. Untuk push to talk, pilih tombol di pengaturan Suara & Video Discord, atau gunakan pintasan Muffle yang berfungsi di semua app."
         }
       ]
     },
@@ -562,6 +578,86 @@
         {
           "q": "Bisakah saya menggunakan satu tombol saja, seperti F5?",
           "a": "Ya. Tombol fungsi dapat digunakan sendiri, sedangkan tombol lain membutuhkan Control, Option, atau Command."
+        }
+      ]
+    },
+    {
+      "slug": "mute-shortcuts-mac",
+      "title": "Pintasan Bisukan Zoom, Meet, Teams, dan Lainnya di Mac",
+      "description": "Pintasan keyboard untuk membisukan Zoom, Google Meet, Microsoft Teams, Slack, dan Discord di Mac dalam satu tabel, plus satu pintasan untuk semua app.",
+      "h1": "Pintasan bisukan untuk setiap app panggilan di Mac",
+      "intro": [
+        "Setiap app panggilan punya pintasan bisukan sendiri, dan sebagian besar hanya berfungsi saat jendela app itu berada di depan. Tabel ini merangkumnya untuk versi Mac dari app yang paling banyak dipakai.",
+        "Jika Anda berpindah app sepanjang hari, satu pintasan untuk semuanya lebih mudah. Muffle membisukan mikrofon itu sendiri, jadi tombol yang sama berfungsi di setiap app dan setiap tab browser."
+      ],
+      "table": {
+        "title": "Pintasan bisukan di Mac",
+        "head": [
+          "App",
+          "Bisukan atau bunyikan",
+          "Tahan untuk bicara"
+        ],
+        "rows": [
+          [
+            "Zoom",
+            "⌘ ⇧ A",
+            "Spasi"
+          ],
+          [
+            "Google Meet",
+            "⌘ D",
+            "Spasi"
+          ],
+          [
+            "Microsoft Teams",
+            "⌘ ⇧ M",
+            "⌥ Spasi"
+          ],
+          [
+            "Huddle Slack",
+            "⌘ ⇧ Spasi",
+            "-"
+          ],
+          [
+            "Discord",
+            "⌘ ⇧ M",
+            "Tombol pilihan Anda"
+          ],
+          [
+            "Muffle, di semua app",
+            "⌃ ⌥ M",
+            "⌃ ⌥ M"
+          ]
+        ],
+        "note": "⌘ adalah Command, ⇧ adalah Shift, ⌥ adalah Option, dan ⌃ adalah Control. Tahan untuk bicara berfungsi setelah Anda mengaktifkannya di pengaturan tiap app."
+      },
+      "steps_title": "Gunakan satu pintasan bisukan di semua app",
+      "steps": [
+        "Instal Muffle dan buka Pengaturan, lalu Keyboard.",
+        "Pertahankan Control-Option-M atau rekam pintasan Anda sendiri.",
+        "Tekan di app mana pun untuk membisukan. Ikon Muffle di bilah menu berubah merah.",
+        "Tahan pintasan saat dibisukan untuk berbicara, lalu lepaskan untuk membisukan lagi."
+      ],
+      "tips": [
+        "Pintasan bawaan sebuah app memerlukan jendelanya berada di depan. Pintasan global tetap berfungsi saat Anda membagikan layar atau membaca catatan di app lain.",
+        "Muffle membisukan mikrofon, bukan tombol di app, jadi app mungkin masih menampilkan mikrofon Anda menyala. Semua orang mendengar hening selama ikon Muffle berwarna merah."
+      ],
+      "faq": [
+        {
+          "q": "Apa pintasan untuk membisukan Zoom di Mac?",
+          "a": "Command-Shift-A membisukan dan membunyikan Anda di Zoom. Jika opsinya aktif di pengaturan audio Zoom, Anda juga bisa menahan Spasi untuk berbicara saat dibisukan."
+        },
+        {
+          "q": "Apa pintasan untuk membisukan Google Meet di Mac?",
+          "a": "Command-D menyalakan atau mematikan mikrofon Anda di Google Meet. Pintasan ini hanya berfungsi saat tab Meet berada di depan."
+        },
+        {
+          "q": "Apa pintasan untuk membisukan Microsoft Teams di Mac?",
+          "a": "Command-Shift-M membisukan dan membunyikan Anda di Teams. Tahan Option-Spasi untuk berbicara saat dibisukan, setelah pintasan itu diaktifkan di pengaturan privasi Teams."
+        },
+        {
+          "q": "Adakah satu pintasan bisukan untuk semua app di Mac?",
+          "a": "macOS tidak punya pintasan bawaan untuk itu. Muffle menambahkannya: satu pintasan yang mematikan mikrofon itu sendiri, jadi berfungsi di setiap app, bahkan saat panggilan ada di latar belakang."
         }
       ]
     },
@@ -716,6 +812,43 @@
         {
           "q": "Apakah Muffle mengalihkan mikrofon secara otomatis?",
           "a": "Tidak. Muffle hanya menyarankan mikrofon yang lebih baik. Tidak ada yang berubah sampai Anda mengeklik Alihkan."
+        }
+      ]
+    },
+    {
+      "slug": "voice-isolation-mac",
+      "title": "Cara Menyalakan Isolasi Suara di Mac",
+      "description": "Nyalakan Isolasi Suara di Mac untuk mengurangi kebisingan latar di FaceTime, Zoom, Google Meet, dan panggilan lain. Letak menu Mode Mik dan fungsi tiap mode.",
+      "h1": "Cara menyalakan Isolasi Suara di Mac",
+      "intro": [
+        "Isolasi Suara adalah peredam bising bawaan macOS. Fitur ini mempertahankan suara Anda dan menghilangkan bunyi ketikan, lalu lintas, kipas, dan kebisingan latar lainnya, secara langsung, di Mac Anda.",
+        "Ini salah satu Mode Mik, dan menunya hanya muncul saat sebuah app sedang memakai mikrofon Anda. Itulah sebabnya kebanyakan orang tidak pernah menemukannya."
+      ],
+      "steps_title": "Menyalakan Isolasi Suara",
+      "steps": [
+        "Mulai atau ikuti panggilan, supaya ada app yang memakai mikrofon Anda.",
+        "Klik ikon kamera atau mikrofon yang muncul di bilah menu selama panggilan.",
+        "Klik Mode Mik dan pilih Isolasi Suara.",
+        "Di macOS 13 Ventura dan macOS 12 Monterey, buka Pusat Kontrol lalu klik Mode Mik."
+      ],
+      "tips": [
+        "macOS mengingat mode untuk tiap app, jadi pilih sekali di setiap app yang Anda pakai untuk panggilan.",
+        "Mode yang tersedia bergantung pada app. Jika sebuah app hanya menampilkan Standar, gunakan peredam bising di pengaturan audio app itu sendiri.",
+        "Spektrum Lebar melakukan sebaliknya: mempertahankan suara ruangan, untuk musik atau beberapa orang di sekitar satu Mac.",
+        "Isolasi Suara membersihkan suara Anda. Fitur ini tidak membisukan Anda. Agar yakin tidak ada yang mendengar, matikan mikrofonnya langsung."
+      ],
+      "faq": [
+        {
+          "q": "Mengapa saya tidak menemukan Mode Mik di Mac saya?",
+          "a": "Menu Mode Mik hanya muncul saat sebuah app sedang memakai mikrofon. Ikuti panggilan dulu, lalu klik ikon kamera atau mikrofon di bilah menu. Mode Mik memerlukan macOS 12 Monterey atau lebih baru."
+        },
+        {
+          "q": "Apakah Isolasi Suara berfungsi di Zoom, Google Meet, dan Teams?",
+          "a": "Fitur ini berfungsi di app yang mendukung Mode Mik, dan itu berbeda menurut app serta versinya. Buka menu Mode Mik saat panggilan: jika Isolasi Suara ada di daftar, fitur itu berfungsi di sana."
+        },
+        {
+          "q": "Apakah Isolasi Suara sama dengan membisukan?",
+          "a": "Tidak. Isolasi Suara menghilangkan kebisingan latar saat Anda berbicara. Membisukan menghentikan semua suara dari mikrofon Anda. Muffle membisukan mikrofon itu sendiri dengan AirPods atau satu pintasan, di semua app."
         }
       ]
     }
