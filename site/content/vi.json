@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Tắt tiếng bằng AirPods trên Mac: Pro, Max và AirPods 4",
+      "description": "Nhấn vào thân AirPods, hoặc Digital Crown trên AirPods Max, để tắt tiếng khi gọi trên Mac. Ứng dụng nào hỗ trợ và cách để thao tác này hoạt động ở mọi ứng dụng.",
+      "h1": "Cách tự tắt tiếng bằng AirPods trên Mac",
+      "intro": [
+        "Từ macOS Sonoma, AirPods có thể tắt tiếng bạn khi đang gọi trên Mac, giống như trên iPhone. Nhấn thân tai nghe một lần trên AirPods Pro, AirPods 3 hoặc AirPods 4, hoặc nhấn Digital Crown trên AirPods Max. Nhấn lại để bật tiếng.",
+        "Nhưng thao tác nhấn chỉ hoạt động trong các ứng dụng gọi chấp nhận nó. FaceTime thì có. Trình duyệt thì không, nên trong Google Meet và các cuộc gọi web khác, bạn nghe một âm báo lỗi và người khác vẫn nghe thấy bạn. Muffle giúp thao tác nhấn tắt tiếng mọi ứng dụng."
+      ],
+      "native": {
+        "title": "Những gì Mac tự làm",
+        "items": [
+          "Trong cuộc gọi, Mac gửi thao tác nhấn đến ứng dụng đang dùng micrô. Nếu ứng dụng hỗ trợ, bạn sẽ bị tắt tiếng và nghe một âm ngắn.",
+          "FaceTime hỗ trợ thao tác nhấn. Zoom và Microsoft Teams có thể hỗ trợ, tùy phiên bản.",
+          "Trình duyệt không chuyển thao tác nhấn đến trang web, nên nó không thể tắt tiếng Google Meet hay cuộc gọi khác trong một tab.",
+          "Ngoài cuộc gọi, cùng thao tác nhấn đó vẫn phát và tạm dừng âm thanh như bình thường."
+        ]
+      },
+      "steps_title": "Tắt tiếng mọi cuộc gọi bằng AirPods",
+      "steps": [
+        "Cài đặt Muffle và cho phép truy cập micrô. macOS chỉ gửi thao tác nhấn đến ứng dụng có thể dùng micrô.",
+        "Kiểm tra xem “Tắt và bật tiếng bằng cách nhấn AirPods” đã bật trong Cài đặt Muffle chưa.",
+        "Tham gia cuộc gọi trong bất kỳ ứng dụng nào, kể cả Google Meet trong Chrome.",
+        "Nhấn thân tai nghe một lần, hoặc Digital Crown trên AirPods Max, để tắt tiếng. Biểu tượng Muffle chuyển sang màu đỏ. Nhấn lại để bật tiếng."
+      ],
+      "tips": [
+        "Trong các ứng dụng tự xử lý thao tác nhấn, như FaceTime, Muffle sẽ nhường lại và cho biết điều đó trong bảng của nó. Phím tắt và biểu tượng trên thanh menu của Muffle vẫn tắt tiếng bạn được.",
+        "Nếu một lần nhấn không tắt tiếng, hãy kiểm tra điều khiển cuộc gọi trong cài đặt AirPods tại Cài đặt hệ thống."
+      ],
+      "faq": [
+        {
+          "q": "AirPods nào có thể tắt tiếng cuộc gọi trên Mac?",
+          "a": "AirPods Pro, AirPods 3 trở lên và AirPods Max, cùng các mẫu Beats có điều khiển cuộc gọi. Trên AirPods Max, bạn nhấn Digital Crown thay cho thân tai nghe."
+        },
+        {
+          "q": "Vì sao nhấn AirPods lại phát âm báo lỗi thay vì tắt tiếng?",
+          "a": "Ứng dụng gọi không chấp nhận thao tác nhấn AirPods, và mọi cuộc gọi trong trình duyệt đều như vậy. Khi Muffle đang chạy, thao tác nhấn sẽ tắt tiếng micrô của Mac thay thế."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Cách tắt tiếng Zoom bằng AirPods hoặc phím tắt trên Mac",
       "description": "Tắt tiếng Zoom trên Mac bằng cách nhấn AirPods hoặc phím tắt toàn hệ thống, ngay cả khi không mở cửa sổ Zoom. Dùng tốt cho ứng dụng Zoom lẫn trình duyệt.",

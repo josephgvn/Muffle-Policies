@@ -2,7 +2,7 @@
 
 > Muffle is a menu bar app for Mac that mutes your microphone in every app with a press of your AirPods or one keyboard shortcut.
 
-Source: https://muffleapp.com/ (the short version of this file is https://muffleapp.com/llms.txt). Last updated 2026-12-09.
+Source: https://muffleapp.com/ (the short version of this file is https://muffleapp.com/llms.txt). Last updated 2026-12-10.
 
 ## Muffle at a glance
 - Name: Muffle. On the App Store: Muffle: Mic Mute Button
@@ -179,6 +179,33 @@ Muffle fixes this for every Meet call. It receives the AirPods press itself and 
 **Why doesn't my AirPods press mute Google Meet?** Chrome doesn't support the macOS AirPods mute gesture for web calls, so macOS has no app to send the press to. Muffle becomes that app.
 
 **Isn't Meet's own shortcut enough?** Meet's Command-D shortcut only works while the Meet tab is in front. Muffle's shortcut and AirPods press work from any app.
+
+## How to mute yourself with AirPods on a Mac
+
+Page: https://muffle.spendryapp.com/guides/mute-with-airpods-on-mac/
+
+Since macOS Sonoma, your AirPods can mute you during a call on a Mac, just like on an iPhone. Press the stem once on AirPods Pro, AirPods 3 or AirPods 4, or press the Digital Crown on AirPods Max. Press again to unmute.
+
+The press only works in call apps that accept it. FaceTime does. Browsers don't, so Google Meet and other web calls answer with an error chime and keep hearing you. Muffle makes the press mute every app.
+
+### What your Mac does on its own
+- During a call, your Mac sends the press to the app that is using the microphone. If that app supports it, you're muted and hear a short chime.
+- FaceTime supports the press. Zoom and Microsoft Teams can, depending on the version.
+- Browsers don't pass the press to web pages, so it can't mute Google Meet or any other call in a browser tab.
+- Outside a call, the same press plays and pauses audio as usual.
+
+### Mute any call with your AirPods
+1. Install Muffle and allow microphone access. macOS only sends the press to an app that can use the microphone.
+2. Check that “Mute and unmute with an AirPods press” is on in Muffle Settings.
+3. Join a call in any app, including Google Meet in Chrome.
+4. Press the stem once, or the Digital Crown on AirPods Max, to mute. The Muffle icon turns red. Press again to unmute.
+
+- In apps that take the press themselves, such as FaceTime, Muffle steps aside and its panel says so. Its shortcut and menu bar button still mute you.
+- If one press doesn't mute you, check the call controls in your AirPods settings in System Settings.
+
+**Which AirPods can mute a call on a Mac?** AirPods Pro, AirPods 3 and later, and AirPods Max, plus Beats models with call controls. On AirPods Max you press the Digital Crown instead of a stem.
+
+**Why does pressing my AirPods play an error sound instead of muting?** The call app doesn't accept the AirPods press, which is the case for every call in a browser. With Muffle running, the press mutes your Mac's microphone instead.
 
 ## How to mute Zoom with AirPods or a shortcut on a Mac
 

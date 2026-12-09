@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Silenciar-te amb els AirPods al Mac: Pro, Max i AirPods 4",
+      "description": "Prem la vareta dels AirPods, o la Digital Crown dels AirPods Max, per silenciar-te en una trucada al Mac. Quines apps ho admeten i com fer que funcioni a totes.",
+      "h1": "Com silenciar-te amb els AirPods en un Mac",
+      "intro": [
+        "Des de macOS Sonoma, els AirPods et poden silenciar durant una trucada també al Mac, igual que a l'iPhone. Prem una vegada la vareta dels AirPods Pro, AirPods 3 o AirPods 4, o prem la Digital Crown dels AirPods Max. Torna a prémer per activar el so.",
+        "Però només funciona a les apps de trucades que admeten la premuda. FaceTime l'admet. Els navegadors no, així que a Google Meet i altres trucades web sents un so d'error i els altres et continuen sentint. Muffle fa que la premuda silenciï qualsevol app."
+      ],
+      "native": {
+        "title": "El que fa el Mac tot sol",
+        "items": [
+          "Durant una trucada, el Mac envia la premuda a l'app que fa servir el micròfon. Si l'app l'admet, quedes silenciat i sents un so breu.",
+          "FaceTime admet la premuda. Zoom i Microsoft Teams també poden, segons la versió.",
+          "Els navegadors no passen la premuda a les pàgines web, així que no pot silenciar Google Meet ni cap altra trucada en una pestanya.",
+          "Fora d'una trucada, la mateixa premuda reprodueix i posa en pausa l'àudio com sempre."
+        ]
+      },
+      "steps_title": "Silencia qualsevol trucada amb els AirPods",
+      "steps": [
+        "Instal·la Muffle i permet l'accés al micròfon. macOS només envia la premuda a les apps que poden fer servir el micròfon.",
+        "Comprova que «Silencia i activa el so prement els AirPods» estigui activat a la configuració de Muffle.",
+        "Uneix-te a una trucada en qualsevol app, també a Google Meet a Chrome.",
+        "Prem una vegada la vareta, o la Digital Crown als AirPods Max, per silenciar-te. La icona de Muffle es torna vermella. Torna a prémer per activar el so."
+      ],
+      "tips": [
+        "A les apps que gestionen la premuda pel seu compte, com FaceTime, Muffle s'aparta i ho indica al seu tauler. La seva drecera i la icona de la barra de menús et continuen silenciant.",
+        "Si una premuda no et silencia, revisa els controls de trucada a la configuració dels AirPods, a Configuració del Sistema."
+      ],
+      "faq": [
+        {
+          "q": "Quins AirPods poden silenciar una trucada al Mac?",
+          "a": "Els AirPods Pro, els AirPods 3 i posteriors i els AirPods Max, a més dels models Beats amb controls de trucada. Als AirPods Max es prem la Digital Crown en lloc d'una vareta."
+        },
+        {
+          "q": "Per què els AirPods fan un so d'error en lloc de silenciar?",
+          "a": "L'app de la trucada no admet la premuda dels AirPods, i això passa amb totes les trucades en un navegador. Amb Muffle obert, la premuda silencia el micròfon del Mac."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Com silenciar Zoom amb els AirPods o una drecera al Mac",
       "description": "Silencia el micròfon a Zoom al Mac prement els AirPods o amb una drecera global, fins i tot si la finestra no està activa. Funciona a l'app i al navegador.",

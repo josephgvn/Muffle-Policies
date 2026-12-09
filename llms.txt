@@ -52,6 +52,7 @@ Muffle is made by an independent developer and sold on the Mac App Store. It nee
 
 ## Guides
 - [How to Mute Google Meet with AirPods on Mac](https://muffle.spendryapp.com/guides/mute-google-meet-with-airpods/): The AirPods press doesn't mute Google Meet in Chrome on a Mac. Here's how to mute Meet with your AirPods, a shortcut or the menu bar, in any tab.
+- [How to Mute with AirPods on Mac: Pro, Max and AirPods 4](https://muffle.spendryapp.com/guides/mute-with-airpods-on-mac/): Press the AirPods stem, or the Digital Crown on AirPods Max, to mute a call on your Mac. Which apps accept the press, and how to make it work in all of them.
 - [How to Mute Zoom with AirPods or a Shortcut on Mac](https://muffle.spendryapp.com/guides/mute-zoom-with-airpods/): Mute Zoom on your Mac with an AirPods press or one global shortcut, even when Zoom isn't the active window. Works in the Zoom app and in the browser.
 - [How to Mute Microsoft Teams with AirPods on Mac](https://muffle.spendryapp.com/guides/mute-microsoft-teams-with-airpods/): Mute Microsoft Teams on your Mac with your AirPods, a global shortcut or the menu bar. Works in the Teams app and in Teams in the browser.
 - [How to Mute Slack Huddles with a Shortcut on Mac](https://muffle.spendryapp.com/guides/mute-slack-huddles/): Mute Slack huddles on your Mac from any app with one global shortcut or your AirPods. No need to find the huddle window.

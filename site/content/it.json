@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Come disattivare il microfono con gli AirPods su Mac",
+      "description": "Premi lo stelo degli AirPods, o la Digital Crown degli AirPods Max, per disattivare il microfono in una chiamata sul Mac. Quali app lo supportano e come farlo funzionare ovunque.",
+      "h1": "Come disattivare il microfono con gli AirPods su un Mac",
+      "intro": [
+        "Da macOS Sonoma, gli AirPods possono disattivare il tuo microfono durante una chiamata sul Mac, proprio come su iPhone. Premi una volta lo stelo degli AirPods Pro, AirPods 3 o AirPods 4, oppure la Digital Crown degli AirPods Max. Premi di nuovo per riattivarlo.",
+        "Però funziona solo nelle app di chiamata che supportano la pressione. FaceTime la supporta. I browser no: con Google Meet e le altre chiamate web senti un suono di errore e gli altri continuano a sentirti. Muffle fa sì che la pressione disattivi il microfono in tutte le app."
+      ],
+      "native": {
+        "title": "Cosa fa il Mac da solo",
+        "items": [
+          "Durante una chiamata, il Mac invia la pressione all'app che sta usando il microfono. Se l'app la supporta, il microfono si disattiva e senti un breve suono.",
+          "FaceTime supporta la pressione. Zoom e Microsoft Teams possono farlo, a seconda della versione.",
+          "I browser non passano la pressione alle pagine web, quindi non può disattivare Google Meet né altre chiamate in una scheda.",
+          "Fuori da una chiamata, la stessa pressione avvia e mette in pausa l'audio come sempre."
+        ]
+      },
+      "steps_title": "Disattiva il microfono in ogni chiamata con gli AirPods",
+      "steps": [
+        "Installa Muffle e consenti l'accesso al microfono. macOS invia la pressione solo alle app che possono usare il microfono.",
+        "Controlla che «Disattiva e attiva con una pressione degli AirPods» sia attivo nelle Impostazioni di Muffle.",
+        "Partecipa a una chiamata in qualsiasi app, anche Google Meet in Chrome.",
+        "Premi una volta lo stelo, o la Digital Crown sugli AirPods Max, per disattivare il microfono. L'icona di Muffle diventa rossa. Premi di nuovo per riattivarlo."
+      ],
+      "tips": [
+        "Nelle app che gestiscono da sole la pressione, come FaceTime, Muffle si fa da parte e lo segnala nel suo pannello. La sua scorciatoia e l'icona nella barra dei menu disattivano comunque il microfono.",
+        "Se una pressione non disattiva il microfono, controlla i comandi di chiamata nelle impostazioni degli AirPods, in Impostazioni di Sistema."
+      ],
+      "faq": [
+        {
+          "q": "Quali AirPods possono disattivare il microfono in una chiamata sul Mac?",
+          "a": "AirPods Pro, AirPods 3 e successivi e AirPods Max, oltre ai modelli Beats con comandi di chiamata. Sugli AirPods Max si preme la Digital Crown invece dello stelo."
+        },
+        {
+          "q": "Perché premendo gli AirPods sento un suono di errore invece di disattivare il microfono?",
+          "a": "L'app della chiamata non supporta la pressione degli AirPods, e questo vale per tutte le chiamate nel browser. Con Muffle attivo, la pressione disattiva invece il microfono del Mac."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Disattivare Zoom con AirPods o scorciatoia su Mac",
       "description": "Disattiva il microfono su Zoom da Mac con gli AirPods o una scorciatoia globale, anche se la finestra non è attiva. Funziona sia nell'app che nel browser.",

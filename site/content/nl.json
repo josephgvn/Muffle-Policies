@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Dempen met AirPods op je Mac: Pro, Max en AirPods 4",
+      "description": "Druk op het steeltje van je AirPods, of op de Digital Crown van AirPods Max, om jezelf te dempen in een gesprek op je Mac. Welke apps dat ondersteunen en hoe het overal werkt.",
+      "h1": "Zo demp je jezelf met AirPods op een Mac",
+      "intro": [
+        "Sinds macOS Sonoma kunnen je AirPods je ook op een Mac dempen tijdens een gesprek, net als op een iPhone. Druk één keer op het steeltje van AirPods Pro, AirPods 3 of AirPods 4, of op de Digital Crown van AirPods Max. Druk nogmaals om het dempen op te heffen.",
+        "Dat werkt alleen in gespreksapps die de druk accepteren. FaceTime doet dat. Browsers niet, dus bij Google Meet en andere webgesprekken hoor je een fouttoon en blijft iedereen je horen. Met Muffle dempt de druk elke app."
+      ],
+      "native": {
+        "title": "Wat je Mac zelf doet",
+        "items": [
+          "Tijdens een gesprek stuurt je Mac de druk naar de app die de microfoon gebruikt. Ondersteunt die app het, dan ben je gedempt en hoor je een korte toon.",
+          "FaceTime ondersteunt de druk. Zoom en Microsoft Teams kunnen het, afhankelijk van de versie.",
+          "Browsers geven de druk niet door aan webpagina's, dus Google Meet of een ander gesprek in een browsertabblad wordt er niet mee gedempt.",
+          "Buiten een gesprek start en pauzeert dezelfde druk gewoon het afspelen."
+        ]
+      },
+      "steps_title": "Elk gesprek dempen met je AirPods",
+      "steps": [
+        "Installeer Muffle en geef microfoontoegang. macOS stuurt de druk alleen naar apps die de microfoon mogen gebruiken.",
+        "Controleer of „Dempen en inschakelen met een druk op je AirPods” aan staat in de instellingen van Muffle.",
+        "Neem deel aan een gesprek in welke app dan ook, ook Google Meet in Chrome.",
+        "Druk één keer op het steeltje, of op de Digital Crown van AirPods Max, om te dempen. Het Muffle-symbool wordt rood. Druk nogmaals om het dempen op te heffen."
+      ],
+      "tips": [
+        "In apps die de druk zelf afhandelen, zoals FaceTime, doet Muffle een stap opzij en meldt dat in het paneel. De sneltoets en het menubalksymbool dempen je nog steeds.",
+        "Dempt één druk je niet, controleer dan de gespreksbediening in de AirPods-instellingen in Systeeminstellingen."
+      ],
+      "faq": [
+        {
+          "q": "Met welke AirPods kun je een gesprek op een Mac dempen?",
+          "a": "AirPods Pro, AirPods 3 en nieuwer en AirPods Max, plus Beats-modellen met gespreksbediening. Op AirPods Max druk je op de Digital Crown in plaats van op een steeltje."
+        },
+        {
+          "q": "Waarom hoor ik een fouttoon als ik op mijn AirPods druk, in plaats van dat ik gedempt word?",
+          "a": "De gespreksapp accepteert de druk van je AirPods niet, en dat geldt voor elk gesprek in een browser. Als Muffle draait, dempt de druk in plaats daarvan de microfoon van je Mac."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Zoom dempen met AirPods of sneltoets op Mac | Muffle",
       "description": "Demp Zoom op je Mac met je AirPods of één globale sneltoets, ook als Zoom op de achtergrond staat. Werkt in de Zoom-app en in de browser.",

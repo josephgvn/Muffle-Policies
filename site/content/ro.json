@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Microfonul pe mut cu AirPods pe Mac: Pro, Max și AirPods 4",
+      "description": "Apăsați tija AirPods sau Digital Crown de pe AirPods Max pentru a dezactiva microfonul într-un apel pe Mac. Ce aplicații acceptă apăsarea și cum funcționează peste tot.",
+      "h1": "Cum vă dezactivați microfonul cu AirPods pe un Mac",
+      "intro": [
+        "Începând cu macOS Sonoma, AirPods vă pot dezactiva microfonul în timpul unui apel și pe Mac, la fel ca pe iPhone. Apăsați o dată tija la AirPods Pro, AirPods 3 sau AirPods 4 ori Digital Crown la AirPods Max. Apăsați din nou pentru a-l reactiva.",
+        "Însă apăsarea funcționează doar în aplicațiile de apel care o acceptă. FaceTime o acceptă. Browserele nu, așa că în Google Meet și în alte apeluri web auziți un sunet de eroare, iar ceilalți vă aud în continuare. Muffle face ca apăsarea să dezactiveze microfonul în orice aplicație."
+      ],
+      "native": {
+        "title": "Ce face Mac-ul singur",
+        "items": [
+          "În timpul unui apel, Mac-ul trimite apăsarea aplicației care folosește microfonul. Dacă aplicația o acceptă, microfonul se dezactivează și auziți un sunet scurt.",
+          "FaceTime acceptă apăsarea. Zoom și Microsoft Teams o pot accepta, în funcție de versiune.",
+          "Browserele nu transmit apăsarea paginilor web, așa că aceasta nu poate dezactiva microfonul în Google Meet sau în alt apel dintr-o filă.",
+          "În afara apelurilor, aceeași apăsare pornește și pune pe pauză redarea, ca de obicei."
+        ]
+      },
+      "steps_title": "Dezactivați microfonul în orice apel cu AirPods",
+      "steps": [
+        "Instalați Muffle și permiteți accesul la microfon. macOS trimite apăsarea doar aplicațiilor care pot folosi microfonul.",
+        "Verificați dacă opțiunea „Dezactivați și activați cu o apăsare AirPods” este activată în Configurările Muffle.",
+        "Intrați într-un apel în orice aplicație, inclusiv Google Meet în Chrome.",
+        "Apăsați o dată tija, sau Digital Crown la AirPods Max, pentru a dezactiva microfonul. Pictograma Muffle devine roșie. Apăsați din nou pentru a-l reactiva."
+      ],
+      "tips": [
+        "În aplicațiile care gestionează singure apăsarea, cum ar fi FaceTime, Muffle se retrage și vă spune acest lucru în panoul său. Scurtătura și pictograma din bara de meniu vă dezactivează în continuare microfonul.",
+        "Dacă o apăsare nu dezactivează microfonul, verificați comenzile pentru apeluri din configurările AirPods, în Configurări sistem."
+      ],
+      "faq": [
+        {
+          "q": "Ce AirPods pot dezactiva microfonul într-un apel pe Mac?",
+          "a": "AirPods Pro, AirPods 3 și modelele ulterioare și AirPods Max, plus modelele Beats cu comenzi pentru apeluri. La AirPods Max se apasă Digital Crown în loc de tijă."
+        },
+        {
+          "q": "De ce AirPods redau un sunet de eroare în loc să dezactiveze microfonul?",
+          "a": "Aplicația de apel nu acceptă apăsarea AirPods, iar acest lucru e valabil pentru orice apel din browser. Când Muffle rulează, apăsarea dezactivează în schimb microfonul Mac-ului."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Cum dezactivați Zoom cu AirPods sau o comandă pe Mac",
       "description": "Puneți Zoom pe mut pe Mac printr-o apăsare pe AirPods sau o comandă rapidă, chiar dacă fereastra nu este activă. Funcționează în aplicație și în browser.",

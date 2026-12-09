@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Mac'te AirPods ile sessize alma: Pro, Max ve AirPods 4",
+      "description": "Mac'te bir görüşmede sessize almak için AirPods sapına ya da AirPods Max'te Digital Crown'a bas. Hangi uygulamalar bunu destekliyor ve her uygulamada nasıl çalışır.",
+      "h1": "Mac'te AirPods ile kendini sessize alma",
+      "intro": [
+        "macOS Sonoma'dan beri AirPods, Mac'te de görüşme sırasında seni sessize alabiliyor, tıpkı iPhone'daki gibi. AirPods Pro, AirPods 3 ya da AirPods 4'te sapa bir kez bas, AirPods Max'te Digital Crown'a bas. Sesi açmak için tekrar bas.",
+        "Ama bu yalnızca basışı kabul eden görüşme uygulamalarında çalışır. FaceTime kabul ediyor. Tarayıcılar etmiyor; bu yüzden Google Meet ve diğer web görüşmelerinde bir hata sesi duyarsın ve karşı taraf seni duymaya devam eder. Muffle, basışın her uygulamada sessize almasını sağlar."
+      ],
+      "native": {
+        "title": "Mac'in kendi başına yaptığı",
+        "items": [
+          "Görüşme sırasında Mac, basışı mikrofonu kullanan uygulamaya gönderir. Uygulama destekliyorsa sessize alınırsın ve kısa bir ses duyarsın.",
+          "FaceTime basışı destekler. Zoom ve Microsoft Teams sürüme bağlı olarak destekleyebilir.",
+          "Tarayıcılar basışı web sayfalarına iletmez, bu yüzden Google Meet'i ya da bir sekmedeki başka bir görüşmeyi sessize alamaz.",
+          "Görüşme dışında aynı basış, her zamanki gibi sesi oynatır ve duraklatır."
+        ]
+      },
+      "steps_title": "AirPods ile her görüşmeyi sessize al",
+      "steps": [
+        "Muffle'ı yükle ve mikrofon izni ver. macOS basışı yalnızca mikrofonu kullanabilen uygulamalara gönderir.",
+        "Muffle Ayarları'nda “AirPods sapına basarak sustur ve aç” seçeneğinin açık olduğundan emin ol.",
+        "Chrome'daki Google Meet dahil, herhangi bir uygulamada bir görüşmeye katıl.",
+        "Sessize almak için sapa, AirPods Max'te Digital Crown'a bir kez bas. Muffle simgesi kırmızıya döner. Sesi açmak için tekrar bas."
+      ],
+      "tips": [
+        "FaceTime gibi basışı kendisi karşılayan uygulamalarda Muffle kenara çekilir ve bunu panelinde gösterir. Kısayolu ve menü çubuğu simgesi seni yine de sessize alır.",
+        "Bir basış seni sessize almıyorsa Sistem Ayarları'nda AirPods ayarlarındaki arama denetimlerine bak."
+      ],
+      "faq": [
+        {
+          "q": "Hangi AirPods modelleri Mac'te görüşmeyi sessize alabilir?",
+          "a": "AirPods Pro, AirPods 3 ve sonrası ile AirPods Max, ayrıca arama denetimi olan Beats modelleri. AirPods Max'te sap yerine Digital Crown'a basılır."
+        },
+        {
+          "q": "AirPods'a basınca neden sessize almak yerine hata sesi geliyor?",
+          "a": "Görüşme uygulaması AirPods basışını kabul etmiyor; tarayıcıdaki her görüşmede durum bu. Muffle açıkken basış bunun yerine Mac'inin mikrofonunu sessize alır."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Mac'te AirPods veya Kısayolla Zoom Nasıl Susturulur?",
       "description": "Zoom penceresi arka plandayken bile AirPods sapı veya tek bir kısayolla Zoom'u sustur. Uygulamada ve tarayıcıda çalışan pratik susturma çözümü.",

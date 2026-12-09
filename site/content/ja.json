@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "AirPodsでMacの通話をミュートする方法（Pro・Max・AirPods 4）",
+      "description": "AirPodsのステム、またはAirPods MaxのDigital Crownを押して、Macの通話をミュートする方法。押す操作に対応するAppと、すべてのAppで使えるようにする方法を解説します。",
+      "h1": "AirPodsでMacの通話をミュートする方法",
+      "intro": [
+        "macOS Sonoma以降は、iPhoneと同じようにMacでもAirPodsで通話中に自分をミュートできます。AirPods Pro、AirPods（第3世代）、AirPods 4ではステムを1回押し、AirPods MaxではDigital Crownを押します。もう一度押すとミュートが解除されます。",
+        "ただし、この操作が使えるのは対応している通話Appだけです。FaceTimeは対応しています。ブラウザは対応していないため、Google Meetなどのブラウザ上の通話ではエラー音が鳴り、声は相手に聞こえたままです。Muffleを使えば、どのAppでも押すだけでミュートできます。"
+      ],
+      "native": {
+        "title": "Macが標準で行うこと",
+        "items": [
+          "通話中、Macはマイクを使用しているAppに押す操作を伝えます。そのAppが対応していればミュートされ、短い音が鳴ります。",
+          "FaceTimeは対応しています。ZoomとMicrosoft Teamsはバージョンによって対応しています。",
+          "ブラウザは押す操作をWebページに伝えないため、Google Meetやタブ内のほかの通話はミュートできません。",
+          "通話中でなければ、同じ操作でいつもどおりオーディオの再生と一時停止ができます。"
+        ]
+      },
+      "steps_title": "AirPodsでどの通話もミュートする手順",
+      "steps": [
+        "Muffleをインストールし、マイクへのアクセスを許可します。macOSはマイクを使用できるAppにしか押す操作を伝えません。",
+        "Muffleの設定で「AirPodsを押してミュートと解除を切り替え」がオンになっていることを確認します。",
+        "どのAppでも通話に参加します。ChromeのGoogle Meetでも使えます。",
+        "ステム（AirPods MaxではDigital Crown）を1回押すとミュートされ、Muffleのアイコンが赤くなります。もう一度押すと解除されます。"
+      ],
+      "tips": [
+        "FaceTimeのように押す操作を自分で処理するAppでは、Muffleは手を出さず、そのことをパネルに表示します。その場合もMuffleのショートカットとメニューバーのアイコンでミュートできます。",
+        "押してもミュートされない場合は、「システム設定」のAirPodsの設定で通話コントロールを確認してください。"
+      ],
+      "faq": [
+        {
+          "q": "Macで通話をミュートできるAirPodsはどれですか？",
+          "a": "AirPods Pro、AirPods（第3世代）以降、AirPods Max、および通話コントロールに対応したBeatsの各モデルです。AirPods Maxではステムの代わりにDigital Crownを押します。"
+        },
+        {
+          "q": "AirPodsを押すとミュートされずにエラー音が鳴るのはなぜですか？",
+          "a": "通話AppがAirPodsの押す操作に対応していないためで、ブラウザでの通話はすべてこれに当たります。Muffleが起動していれば、代わりにMacのマイクがミュートされます。"
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "MacでAirPodsやショートカットを使ってZoomをミュートする方法",
       "description": "Zoomが最前面になくても、AirPodsや共通ショートカットキーでMacのマイクをミュート。Zoomアプリとブラウザ版の両方に対応。",

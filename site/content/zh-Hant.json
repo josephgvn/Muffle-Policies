@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "在 Mac 上用 AirPods 靜音：Pro、Max 與 AirPods 4",
+      "description": "按壓 AirPods 耳機柄，或按下 AirPods Max 的數位錶冠，就能在 Mac 通話中靜音。了解哪些 App 支援這個操作，以及如何讓它在所有 App 中生效。",
+      "h1": "如何在 Mac 上用 AirPods 將自己靜音",
+      "intro": [
+        "從 macOS Sonoma 起，AirPods 也能在 Mac 通話中為你靜音，就像在 iPhone 上一樣。在 AirPods Pro、AirPods（第 3 代）或 AirPods 4 上按壓一次耳機柄，或在 AirPods Max 上按下數位錶冠。再按一次即可取消靜音。",
+        "不過這個操作只在支援它的通話 App 中有效。FaceTime 支援，瀏覽器則不支援，所以在 Google Meet 等網頁通話中，你會聽到錯誤提示音，對方仍聽得到你的聲音。Muffle 讓按壓操作在所有 App 中都能靜音。"
+      ],
+      "native": {
+        "title": "Mac 本身能做到什麼",
+        "items": [
+          "通話時，Mac 會把按壓操作傳給正在使用麥克風的 App。如果該 App 支援，你就會被靜音並聽到一聲短促的提示音。",
+          "FaceTime 支援按壓靜音。Zoom 和 Microsoft Teams 視版本而定。",
+          "瀏覽器不會把按壓操作傳給網頁，因此無法用它將 Google Meet 或分頁中的其他通話靜音。",
+          "不在通話中時，同樣的按壓會照常播放和暫停音訊。"
+        ]
+      },
+      "steps_title": "用 AirPods 將任何通話靜音",
+      "steps": [
+        "安裝 Muffle 並允許取用麥克風。macOS 只會把按壓操作傳給可以使用麥克風的 App。",
+        "在 Muffle 設定中確認已開啟「按壓 AirPods 即可切換靜音」。",
+        "在任何 App 中加入通話，包括 Chrome 中的 Google Meet。",
+        "按壓一次耳機柄（AirPods Max 則按數位錶冠）即可靜音，Muffle 圖像會變成紅色。再按一次即可取消靜音。"
+      ],
+      "tips": [
+        "在 FaceTime 等自行處理按壓操作的 App 中，Muffle 會主動讓開，並在面板中說明。此時 Muffle 的快速鍵和選單列圖像仍可為你靜音。",
+        "如果按壓後沒有靜音，請在「系統設定」的 AirPods 設定中檢查通話控制。"
+      ],
+      "faq": [
+        {
+          "q": "哪些 AirPods 可以在 Mac 上將通話靜音？",
+          "a": "AirPods Pro、AirPods（第 3 代）及後續機型、AirPods Max，以及支援通話控制的 Beats 機型。在 AirPods Max 上按的是數位錶冠，而不是耳機柄。"
+        },
+        {
+          "q": "為什麼按壓 AirPods 時會響起錯誤提示音，而不是靜音？",
+          "a": "因為通話 App 不接受 AirPods 的按壓操作，瀏覽器中的所有通話都是如此。Muffle 執行時，按壓操作會改為將 Mac 的麥克風靜音。"
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "如何在 Mac 上用 AirPods 或快速鍵將 Zoom 靜音",
       "description": "即使 Zoom 視窗不在最上層，也能在 Mac 上按壓 AirPods 或使用全域快速鍵將 Zoom 靜音。支援 Zoom 應用程式與瀏覽器網頁版。",

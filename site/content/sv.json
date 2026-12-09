@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Stäng av mikrofonen med AirPods på Mac: Pro, Max, AirPods 4",
+      "description": "Tryck på skaftet på dina AirPods, eller på Digital Crown på AirPods Max, för att stänga av mikrofonen i ett samtal på din Mac. Vilka appar som stöder det och hur det fungerar överallt.",
+      "h1": "Så stänger du av mikrofonen med AirPods på en Mac",
+      "intro": [
+        "Sedan macOS Sonoma kan dina AirPods stänga av mikrofonen under ett samtal på en Mac, precis som på en iPhone. Tryck en gång på skaftet på AirPods Pro, AirPods 3 eller AirPods 4, eller tryck på Digital Crown på AirPods Max. Tryck igen för att slå på den.",
+        "Men det fungerar bara i samtalsappar som tar emot tryckningen. FaceTime gör det. Webbläsare gör det inte, så i Google Meet och andra webbsamtal hör du en felsignal och alla hör dig fortfarande. Muffle gör att tryckningen stänger av mikrofonen i alla appar."
+      ],
+      "native": {
+        "title": "Det här gör din Mac på egen hand",
+        "items": [
+          "Under ett samtal skickar din Mac tryckningen till appen som använder mikrofonen. Om appen stöder det stängs mikrofonen av och du hör en kort signal.",
+          "FaceTime stöder tryckningen. Zoom och Microsoft Teams kan göra det, beroende på version.",
+          "Webbläsare skickar inte vidare tryckningen till webbsidor, så den kan inte stänga av Google Meet eller andra samtal i en flik.",
+          "Utanför ett samtal spelar och pausar samma tryckning ljud som vanligt."
+        ]
+      },
+      "steps_title": "Stäng av mikrofonen i alla samtal med dina AirPods",
+      "steps": [
+        "Installera Muffle och tillåt mikrofonåtkomst. macOS skickar bara tryckningen till appar som får använda mikrofonen.",
+        "Kontrollera att ”Stäng av och slå på med en tryckning på dina AirPods” är på i Muffles inställningar.",
+        "Gå med i ett samtal i valfri app, även Google Meet i Chrome.",
+        "Tryck en gång på skaftet, eller på Digital Crown på AirPods Max, för att stänga av mikrofonen. Muffle-symbolen blir röd. Tryck igen för att slå på den."
+      ],
+      "tips": [
+        "I appar som hanterar tryckningen själva, till exempel FaceTime, kliver Muffle åt sidan och visar det i sin panel. Kortkommandot och symbolen i menyraden stänger ändå av mikrofonen.",
+        "Om en tryckning inte stänger av mikrofonen, kontrollera samtalsreglagen i AirPods-inställningarna i Systeminställningar."
+      ],
+      "faq": [
+        {
+          "q": "Vilka AirPods kan stänga av mikrofonen i ett samtal på en Mac?",
+          "a": "AirPods Pro, AirPods 3 och senare samt AirPods Max, plus Beats-modeller med samtalsreglage. På AirPods Max trycker du på Digital Crown i stället för ett skaft."
+        },
+        {
+          "q": "Varför hörs en felsignal när jag trycker på mina AirPods i stället för att mikrofonen stängs av?",
+          "a": "Samtalsappen tar inte emot tryckningen från AirPods, och det gäller alla samtal i en webbläsare. När Muffle körs stänger tryckningen i stället av mikrofonen på din Mac."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Så stänger du av Zoom med AirPods eller kortkommando på Mac",
       "description": "Stäng av Zoom på Mac med AirPods eller ett globalt kortkommando, även i bakgrunden. Fungerar i Zoom-appen och direkt i webbläsaren.",

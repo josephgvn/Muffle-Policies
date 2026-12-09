@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Mac에서 AirPods로 음소거하는 방법: Pro, Max, AirPods 4",
+      "description": "AirPods 스템이나 AirPods Max의 Digital Crown을 눌러 Mac 통화에서 음소거하세요. 이 기능을 지원하는 앱과 모든 앱에서 작동하게 하는 방법을 알아봅니다.",
+      "h1": "Mac에서 AirPods로 나를 음소거하는 방법",
+      "intro": [
+        "macOS Sonoma부터는 iPhone처럼 Mac에서도 통화 중에 AirPods로 음소거할 수 있습니다. AirPods Pro, AirPods 3세대, AirPods 4에서는 스템을 한 번 누르고, AirPods Max에서는 Digital Crown을 누릅니다. 다시 누르면 음소거가 해제됩니다.",
+        "다만 이 동작은 이를 받아들이는 통화 앱에서만 작동합니다. FaceTime은 지원합니다. 브라우저는 지원하지 않아서 Google Meet 같은 웹 통화에서는 오류음이 나고 상대방에게 계속 목소리가 들립니다. Muffle을 쓰면 누르기만으로 모든 앱에서 음소거됩니다."
+      ],
+      "native": {
+        "title": "Mac이 기본으로 하는 일",
+        "items": [
+          "통화 중에 Mac은 마이크를 사용하는 앱으로 누름 신호를 보냅니다. 앱이 지원하면 음소거되고 짧은 알림음이 들립니다.",
+          "FaceTime은 누름을 지원합니다. Zoom과 Microsoft Teams는 버전에 따라 지원할 수 있습니다.",
+          "브라우저는 누름 신호를 웹 페이지로 전달하지 않으므로 Google Meet나 탭에서 진행되는 다른 통화는 음소거할 수 없습니다.",
+          "통화 중이 아닐 때는 같은 누름으로 평소처럼 오디오를 재생하고 일시정지합니다."
+        ]
+      },
+      "steps_title": "AirPods로 모든 통화를 음소거하는 방법",
+      "steps": [
+        "Muffle을 설치하고 마이크 접근을 허용합니다. macOS는 마이크를 사용할 수 있는 앱에만 누름 신호를 보냅니다.",
+        "Muffle 설정에서 “AirPods을 눌러 음소거 전환” 옵션이 켜져 있는지 확인합니다.",
+        "Chrome의 Google Meet를 포함해 어떤 앱에서든 통화에 참여합니다.",
+        "스템을, AirPods Max에서는 Digital Crown을 한 번 누르면 음소거됩니다. Muffle 아이콘이 빨간색으로 바뀝니다. 다시 누르면 해제됩니다."
+      ],
+      "tips": [
+        "FaceTime처럼 누름을 직접 처리하는 앱에서는 Muffle이 물러나 있고 패널에 그 사실을 표시합니다. 이때도 Muffle의 단축키와 메뉴 막대 아이콘으로 음소거할 수 있습니다.",
+        "누름으로 음소거되지 않으면 시스템 설정의 AirPods 설정에서 통화 제어를 확인하세요."
+      ],
+      "faq": [
+        {
+          "q": "Mac에서 통화를 음소거할 수 있는 AirPods는 어떤 모델인가요?",
+          "a": "AirPods Pro, AirPods 3세대 이후 모델, AirPods Max, 그리고 통화 제어를 지원하는 Beats 모델입니다. AirPods Max에서는 스템 대신 Digital Crown을 누릅니다."
+        },
+        {
+          "q": "AirPods를 누르면 음소거 대신 오류음이 나는 이유는 무엇인가요?",
+          "a": "통화 앱이 AirPods 누름을 받아들이지 않기 때문이며, 브라우저에서 하는 모든 통화가 이에 해당합니다. Muffle이 실행 중이면 누름이 대신 Mac의 마이크를 음소거합니다."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Mac에서 AirPods이나 단축키로 Zoom 음소거하는 방법",
       "description": "Zoom 창이 맨 앞에 없어도 AirPods을 누르거나 전역 단축키 하나로 Zoom 마이크를 음소거하세요. Zoom 앱과 웹 브라우저 모두 지원합니다.",

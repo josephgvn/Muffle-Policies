@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Mykistä mikrofoni AirPodseilla Macissa: Pro, Max ja AirPods 4",
+      "description": "Paina AirPodsien vartta tai AirPods Maxin Digital Crownia mykistääksesi puhelun Macissa. Mitkä sovellukset tukevat painallusta ja miten se saadaan toimimaan kaikissa.",
+      "h1": "Näin mykistät itsesi AirPodseilla Macissa",
+      "intro": [
+        "macOS Sonomasta lähtien AirPodsit voivat mykistää sinut puhelun aikana myös Macissa, aivan kuten iPhonessa. Paina kerran AirPods Pron, AirPods 3:n tai AirPods 4:n vartta tai AirPods Maxin Digital Crownia. Poista mykistys painamalla uudelleen.",
+        "Painallus toimii kuitenkin vain puhelusovelluksissa, jotka ottavat sen vastaan. FaceTime ottaa. Selaimet eivät, joten Google Meetissä ja muissa verkkopuheluissa kuuluu virheääni ja sinut kuullaan edelleen. Muffle saa painalluksen mykistämään kaikki sovellukset."
+      ],
+      "native": {
+        "title": "Mitä Mac tekee itse",
+        "items": [
+          "Puhelun aikana Mac lähettää painalluksen sovellukselle, joka käyttää mikrofonia. Jos sovellus tukee sitä, sinut mykistetään ja kuulet lyhyen äänen.",
+          "FaceTime tukee painallusta. Zoom ja Microsoft Teams voivat tukea sitä versiosta riippuen.",
+          "Selaimet eivät välitä painallusta verkkosivuille, joten se ei mykistä Google Meetiä eikä muita välilehdessä käytäviä puheluita.",
+          "Puhelujen ulkopuolella sama painallus toistaa ja keskeyttää äänen tavalliseen tapaan."
+        ]
+      },
+      "steps_title": "Mykistä mikä tahansa puhelu AirPodseilla",
+      "steps": [
+        "Asenna Muffle ja salli mikrofonin käyttö. macOS lähettää painalluksen vain sovelluksille, jotka voivat käyttää mikrofonia.",
+        "Tarkista, että ”Mykistä ja poista mykistys AirPodsia painamalla” on päällä Mufflen asetuksissa.",
+        "Liity puheluun missä tahansa sovelluksessa, myös Google Meetissä Chromessa.",
+        "Mykistä painamalla kerran vartta tai AirPods Maxissa Digital Crownia. Mufflen kuvake muuttuu punaiseksi. Poista mykistys painamalla uudelleen."
+      ],
+      "tips": [
+        "Sovelluksissa, jotka käsittelevät painalluksen itse, kuten FaceTimessa, Muffle väistyy ja kertoo siitä paneelissaan. Sen pikanäppäin ja valikkorivin kuvake mykistävät sinut silti.",
+        "Jos painallus ei mykistä, tarkista puheluohjaimet AirPodsien asetuksista Järjestelmäasetuksissa."
+      ],
+      "faq": [
+        {
+          "q": "Millä AirPodseilla puhelun voi mykistää Macissa?",
+          "a": "AirPods Prolla, AirPods 3:lla ja uudemmilla sekä AirPods Maxilla, lisäksi Beats-malleilla, joissa on puheluohjaimet. AirPods Maxissa painetaan Digital Crownia varren sijaan."
+        },
+        {
+          "q": "Miksi AirPodsit soittavat virheäänen eivätkä mykistä?",
+          "a": "Puhelusovellus ei ota AirPodsien painallusta vastaan, ja näin on kaikissa selaimessa käytävissä puheluissa. Kun Muffle on käynnissä, painallus mykistää sen sijaan Macin mikrofonin."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Zoomin mykistys AirPodsilla tai pikanäppäimellä Macilla",
       "description": "Mykistä Zoom Macilla AirPodsia painamalla tai yhdellä pikanäppäimellä, vaikka ikkuna ei olisi aktiivinen. Toimii Zoom-sovelluksessa ja selaimessa.",

@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Cómo silenciarte con AirPods en Mac: Pro, Max y AirPods 4",
+      "description": "Pulsa la varilla de los AirPods, o la Digital Crown de los AirPods Max, para silenciar una llamada en tu Mac. Qué apps lo admiten y cómo hacer que funcione en todas.",
+      "h1": "Cómo silenciarte con los AirPods en un Mac",
+      "intro": [
+        "Desde macOS Sonoma, tus AirPods pueden silenciarte durante una llamada en el Mac, igual que en el iPhone. Pulsa una vez la varilla de los AirPods Pro, AirPods 3 o AirPods 4, o la Digital Crown de los AirPods Max. Vuelve a pulsar para activar el micrófono.",
+        "El problema es que solo funciona en las apps de llamadas que lo admiten. FaceTime lo admite. Los navegadores no, así que en Google Meet y otras llamadas web suena un tono de error y te siguen oyendo. Muffle hace que la pulsación silencie cualquier app."
+      ],
+      "native": {
+        "title": "Lo que hace tu Mac por sí solo",
+        "items": [
+          "Durante una llamada, el Mac envía la pulsación a la app que está usando el micrófono. Si la app la admite, quedas silenciado y oyes un tono breve.",
+          "FaceTime admite la pulsación. Zoom y Microsoft Teams también pueden, según la versión.",
+          "Los navegadores no pasan la pulsación a las páginas web, así que no silencia Google Meet ni ninguna otra llamada en una pestaña.",
+          "Fuera de una llamada, la misma pulsación reproduce y pausa el audio como siempre."
+        ]
+      },
+      "steps_title": "Silencia cualquier llamada con tus AirPods",
+      "steps": [
+        "Instala Muffle y permite el acceso al micrófono. macOS solo envía la pulsación a las apps que pueden usar el micrófono.",
+        "Comprueba que «Silencia y activa con una pulsación de AirPods» esté activado en los Ajustes de Muffle.",
+        "Únete a una llamada en cualquier app, también en Google Meet en Chrome.",
+        "Pulsa una vez la varilla, o la Digital Crown en los AirPods Max, para silenciarte. El icono de Muffle se pone rojo. Vuelve a pulsar para activar el micrófono."
+      ],
+      "tips": [
+        "En las apps que gestionan la pulsación por su cuenta, como FaceTime, Muffle se aparta y lo indica en su panel. Su atajo y su icono de la barra de menús te siguen silenciando.",
+        "Si una pulsación no te silencia, revisa los controles de llamada en los ajustes de tus AirPods, en Ajustes del Sistema."
+      ],
+      "faq": [
+        {
+          "q": "¿Qué AirPods pueden silenciar una llamada en un Mac?",
+          "a": "Los AirPods Pro, los AirPods 3 y posteriores y los AirPods Max, además de los modelos Beats con controles de llamada. En los AirPods Max se pulsa la Digital Crown en lugar de una varilla."
+        },
+        {
+          "q": "¿Por qué mis AirPods emiten un sonido de error en vez de silenciar?",
+          "a": "La app de la llamada no admite la pulsación de los AirPods, y eso pasa con todas las llamadas en un navegador. Con Muffle abierto, la pulsación silencia el micrófono de tu Mac."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Cómo silenciar Zoom con AirPods o un atajo en el Mac",
       "description": "Silencia Zoom en tu Mac pulsando los AirPods o con un atajo global, aunque Zoom no esté en primer plano. Válido para la app y reuniones en el navegador.",

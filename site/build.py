@@ -767,21 +767,22 @@ def guide_native(g):
 
 # The guides to offer under each guide, closest topic first. A guide without an entry gets the next ones in the list.
 RELATED = {
+    "mute-with-airpods-on-mac": ["airpods-mute-not-working-on-mac", "mute-google-meet-with-airpods", "mute-zoom-with-airpods", "airpods-sound-quality-mac-calls"],
     "mute-google-meet-with-airpods": ["mute-browser-calls", "airpods-mute-not-working-on-mac", "mute-shortcuts-mac", "airpods-sound-quality-mac-calls"],
     "mute-zoom-with-airpods": ["mute-shortcuts-mac", "push-to-talk-on-mac", "airpods-mute-not-working-on-mac", "stop-apps-changing-mic-volume"],
-    "mute-microsoft-teams-with-airpods": ["mute-shortcuts-mac", "push-to-talk-on-mac", "airpods-mute-not-working-on-mac", "youre-muted-reminder"],
+    "mute-microsoft-teams-with-airpods": ["mute-with-airpods-on-mac", "mute-shortcuts-mac", "push-to-talk-on-mac", "airpods-mute-not-working-on-mac"],
     "mute-slack-huddles": ["mute-shortcuts-mac", "mute-discord-on-mac", "youre-muted-reminder", "mute-microphone-keyboard-shortcut-mac"],
     "mute-discord-on-mac": ["push-to-talk-on-mac", "mute-shortcuts-mac", "stop-apps-changing-mic-volume", "mute-microphone-keyboard-shortcut-mac"],
     "mute-webex-on-mac": ["mute-zoom-with-airpods", "mute-microsoft-teams-with-airpods", "mute-microphone-keyboard-shortcut-mac", "youre-muted-reminder"],
     "mute-browser-calls": ["mute-google-meet-with-airpods", "airpods-mute-not-working-on-mac", "mute-microphone-on-mac", "voice-isolation-mac"],
-    "airpods-mute-not-working-on-mac": ["mute-google-meet-with-airpods", "airpods-sound-quality-mac-calls", "mute-browser-calls", "mute-microphone-on-mac"],
+    "airpods-mute-not-working-on-mac": ["mute-with-airpods-on-mac", "mute-google-meet-with-airpods", "airpods-sound-quality-mac-calls", "mute-browser-calls"],
     "mute-microphone-keyboard-shortcut-mac": ["mute-shortcuts-mac", "push-to-talk-on-mac", "mute-microphone-on-mac", "mute-discord-on-mac"],
     "mute-shortcuts-mac": ["mute-microphone-keyboard-shortcut-mac", "push-to-talk-on-mac", "mute-zoom-with-airpods", "mute-microsoft-teams-with-airpods"],
     "push-to-talk-on-mac": ["mute-discord-on-mac", "mute-microphone-keyboard-shortcut-mac", "mute-shortcuts-mac", "mute-zoom-with-airpods"],
     "stop-apps-changing-mic-volume": ["airpods-sound-quality-mac-calls", "voice-isolation-mac", "mute-microphone-on-mac", "mute-discord-on-mac"],
-    "mute-microphone-on-mac": ["mute-microphone-keyboard-shortcut-mac", "mute-shortcuts-mac", "airpods-mute-not-working-on-mac", "youre-muted-reminder"],
+    "mute-microphone-on-mac": ["mute-with-airpods-on-mac", "mute-microphone-keyboard-shortcut-mac", "mute-shortcuts-mac", "airpods-mute-not-working-on-mac"],
     "youre-muted-reminder": ["mute-microphone-on-mac", "mute-microphone-keyboard-shortcut-mac", "mute-google-meet-with-airpods", "voice-isolation-mac"],
-    "airpods-sound-quality-mac-calls": ["voice-isolation-mac", "airpods-mute-not-working-on-mac", "stop-apps-changing-mic-volume", "mute-google-meet-with-airpods"],
+    "airpods-sound-quality-mac-calls": ["mute-with-airpods-on-mac", "voice-isolation-mac", "airpods-mute-not-working-on-mac", "stop-apps-changing-mic-volume"],
     "voice-isolation-mac": ["airpods-sound-quality-mac-calls", "stop-apps-changing-mic-volume", "youre-muted-reminder", "mute-microphone-on-mac"],
 }
 

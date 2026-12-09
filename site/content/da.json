@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Slå mikrofonen fra med AirPods på Mac: Pro, Max og AirPods 4",
+      "description": "Tryk på stilken på dine AirPods, eller på Digital Crown på AirPods Max, for at dæmpe et opkald på din Mac. Hvilke apps der understøtter det, og hvordan det virker overalt.",
+      "h1": "Sådan dæmper du dig selv med AirPods på en Mac",
+      "intro": [
+        "Siden macOS Sonoma kan dine AirPods dæmpe dig under et opkald på en Mac, ligesom på en iPhone. Tryk én gang på stilken på AirPods Pro, AirPods 3 eller AirPods 4, eller tryk på Digital Crown på AirPods Max. Tryk igen for at slå lyden til.",
+        "Men det virker kun i opkaldsapps, der tager imod trykket. Det gør FaceTime. Browsere gør ikke, så i Google Meet og andre webopkald hører du en fejltone, og de andre hører dig stadig. Med Muffle dæmper trykket alle apps."
+      ],
+      "native": {
+        "title": "Det gør din Mac af sig selv",
+        "items": [
+          "Under et opkald sender din Mac trykket til den app, der bruger mikrofonen. Understøtter appen det, bliver du dæmpet og hører en kort tone.",
+          "FaceTime understøtter trykket. Zoom og Microsoft Teams kan, afhængigt af versionen.",
+          "Browsere sender ikke trykket videre til websider, så det kan ikke dæmpe Google Meet eller andre opkald i en fane.",
+          "Uden for et opkald afspiller og sætter det samme tryk lyd på pause som normalt."
+        ]
+      },
+      "steps_title": "Dæmp alle opkald med dine AirPods",
+      "steps": [
+        "Installer Muffle, og tillad mikrofonadgang. macOS sender kun trykket videre til apps, der må bruge mikrofonen.",
+        "Tjek, at ”Dæmp og slå til med et tryk på dine AirPods” er slået til i Muffles indstillinger.",
+        "Deltag i et opkald i en hvilken som helst app, også Google Meet i Chrome.",
+        "Tryk én gang på stilken, eller på Digital Crown på AirPods Max, for at dæmpe. Muffle-symbolet bliver rødt. Tryk igen for at slå lyden til."
+      ],
+      "tips": [
+        "I apps, der selv håndterer trykket, fx FaceTime, træder Muffle til side og viser det i sit panel. Genvejen og symbolet i menulinjen dæmper dig stadig.",
+        "Hvis et tryk ikke dæmper dig, så tjek opkaldsbetjeningen i AirPods-indstillingerne i Systemindstillinger."
+      ],
+      "faq": [
+        {
+          "q": "Hvilke AirPods kan dæmpe et opkald på en Mac?",
+          "a": "AirPods Pro, AirPods 3 og nyere samt AirPods Max, plus Beats-modeller med opkaldsbetjening. På AirPods Max trykker du på Digital Crown i stedet for en stilk."
+        },
+        {
+          "q": "Hvorfor spiller mine AirPods en fejltone i stedet for at dæmpe?",
+          "a": "Opkaldsappen tager ikke imod trykket fra AirPods, og det gælder alle opkald i en browser. Når Muffle kører, dæmper trykket i stedet mikrofonen på din Mac."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Dæmp Zoom med AirPods eller en genvej på Mac",
       "description": "Dæmp mikrofonen i Zoom på Mac med AirPods eller en global genvej, også når Zoom er i baggrunden. Virker i Zoom-appen og i browseren.",

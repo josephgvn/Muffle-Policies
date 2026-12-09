@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Wyciszanie mikrofonu AirPods na Macu: Pro, Max i AirPods 4",
+      "description": "Naciśnij trzonek AirPods lub Digital Crown w AirPods Max, aby wyciszyć się podczas rozmowy na Macu. Które aplikacje to obsługują i jak sprawić, by działało wszędzie.",
+      "h1": "Jak wyciszyć mikrofon za pomocą AirPods na Macu",
+      "intro": [
+        "Od macOS Sonoma AirPods mogą wyciszyć cię podczas rozmowy także na Macu, tak jak na iPhonie. Naciśnij raz trzonek AirPods Pro, AirPods 3 lub AirPods 4 albo Digital Crown w AirPods Max. Naciśnij ponownie, aby włączyć mikrofon.",
+        "Działa to jednak tylko w aplikacjach do rozmów, które przyjmują naciśnięcie. FaceTime je przyjmuje. Przeglądarki nie, więc w Google Meet i innych rozmowach w sieci słychać dźwięk błędu, a rozmówcy nadal cię słyszą. Muffle sprawia, że naciśnięcie wycisza każdą aplikację."
+      ],
+      "native": {
+        "title": "Co Mac robi sam",
+        "items": [
+          "Podczas rozmowy Mac wysyła naciśnięcie do aplikacji, która korzysta z mikrofonu. Jeśli aplikacja to obsługuje, mikrofon się wycisza i słychać krótki dźwięk.",
+          "FaceTime obsługuje naciśnięcie. Zoom i Microsoft Teams mogą je obsługiwać, zależnie od wersji.",
+          "Przeglądarki nie przekazują naciśnięcia stronom internetowym, więc nie wyciszy ono Google Meet ani innej rozmowy w karcie.",
+          "Poza rozmową to samo naciśnięcie jak zwykle odtwarza i wstrzymuje dźwięk."
+        ]
+      },
+      "steps_title": "Wycisz każdą rozmowę za pomocą AirPods",
+      "steps": [
+        "Zainstaluj Muffle i zezwól na dostęp do mikrofonu. macOS wysyła naciśnięcie tylko do aplikacji, które mogą korzystać z mikrofonu.",
+        "Sprawdź, czy opcja „Wyciszanie i włączanie mikrofonu naciśnięciem AirPods” jest włączona w ustawieniach Muffle.",
+        "Dołącz do rozmowy w dowolnej aplikacji, także w Google Meet w Chrome.",
+        "Naciśnij raz trzonek lub Digital Crown w AirPods Max, aby się wyciszyć. Ikona Muffle zmieni kolor na czerwony. Naciśnij ponownie, aby włączyć mikrofon."
+      ],
+      "tips": [
+        "W aplikacjach, które same obsługują naciśnięcie, takich jak FaceTime, Muffle usuwa się na bok i informuje o tym w swoim panelu. Jego skrót i ikona na pasku menu nadal cię wyciszą.",
+        "Jeśli naciśnięcie nie wycisza, sprawdź sterowanie połączeniami w ustawieniach AirPods w Ustawieniach systemowych."
+      ],
+      "faq": [
+        {
+          "q": "Które AirPods mogą wyciszyć rozmowę na Macu?",
+          "a": "AirPods Pro, AirPods 3 i nowsze oraz AirPods Max, a także modele Beats ze sterowaniem połączeniami. W AirPods Max naciska się Digital Crown zamiast trzonka."
+        },
+        {
+          "q": "Dlaczego AirPods wydają dźwięk błędu zamiast wyciszyć mikrofon?",
+          "a": "Aplikacja do rozmów nie przyjmuje naciśnięcia AirPods i tak jest w przypadku każdej rozmowy w przeglądarce. Gdy Muffle działa, naciśnięcie wycisza mikrofon Maca."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Wyciszenie Zoom z AirPods lub skrótem na Macu",
       "description": "Wycisz mikrofon w Zoom na Macu przez AirPods lub globalny skrót klawiszowy, nawet gdy okno jest w tle. Idealne rozwiązanie, gdy trwa praca zdalna i konferencja.",

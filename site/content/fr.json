@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Couper le micro avec des AirPods sur Mac : Pro, Max, AirPods 4",
+      "description": "Appuyez sur la tige des AirPods, ou sur la Digital Crown des AirPods Max, pour couper le micro pendant un appel sur Mac. Les apps compatibles, et comment l'étendre à toutes.",
+      "h1": "Comment couper votre micro avec des AirPods sur Mac",
+      "intro": [
+        "Depuis macOS Sonoma, vos AirPods peuvent couper votre micro pendant un appel sur Mac, comme sur iPhone. Appuyez une fois sur la tige des AirPods Pro, AirPods 3 ou AirPods 4, ou sur la Digital Crown des AirPods Max. Appuyez de nouveau pour réactiver le micro.",
+        "Mais l'appui ne fonctionne que dans les apps d'appel qui le prennent en charge. FaceTime, oui. Les navigateurs, non : avec Google Meet et les autres appels sur le web, vous entendez un signal d'erreur et l'on vous entend toujours. Muffle permet à l'appui de couper le micro dans toutes les apps."
+      ],
+      "native": {
+        "title": "Ce que fait votre Mac tout seul",
+        "items": [
+          "Pendant un appel, le Mac transmet l'appui à l'app qui utilise le micro. Si elle le prend en charge, votre micro est coupé et un court signal retentit.",
+          "FaceTime prend l'appui en charge. Zoom et Microsoft Teams aussi, selon la version.",
+          "Les navigateurs ne transmettent pas l'appui aux pages web : il ne peut donc pas couper Google Meet ni aucun autre appel dans un onglet.",
+          "En dehors des appels, le même appui lance et met en pause l'audio, comme d'habitude."
+        ]
+      },
+      "steps_title": "Couper n'importe quel appel avec vos AirPods",
+      "steps": [
+        "Installez Muffle et autorisez l'accès au micro. macOS ne transmet l'appui qu'aux apps autorisées à utiliser le micro.",
+        "Vérifiez que l'option « Couper et activer le micro avec un appui AirPods » est activée dans les Réglages de Muffle.",
+        "Rejoignez un appel dans n'importe quelle app, y compris Google Meet dans Chrome.",
+        "Appuyez une fois sur la tige, ou sur la Digital Crown des AirPods Max, pour couper le micro. L'icône de Muffle devient rouge. Appuyez de nouveau pour le réactiver."
+      ],
+      "tips": [
+        "Dans les apps qui gèrent l'appui elles-mêmes, comme FaceTime, Muffle s'efface et l'indique dans son panneau. Son raccourci et son icône dans la barre des menus coupent toujours votre micro.",
+        "Si un appui ne coupe pas le micro, vérifiez les commandes d'appel dans les réglages de vos AirPods, dans Réglages Système."
+      ],
+      "faq": [
+        {
+          "q": "Quels AirPods peuvent couper le micro pendant un appel sur Mac ?",
+          "a": "Les AirPods Pro, les AirPods 3 et modèles ultérieurs, les AirPods Max, ainsi que les modèles Beats avec commandes d'appel. Sur les AirPods Max, on appuie sur la Digital Crown au lieu d'une tige."
+        },
+        {
+          "q": "Pourquoi l'appui sur mes AirPods émet-il un son d'erreur au lieu de couper le micro ?",
+          "a": "L'app d'appel ne prend pas en charge l'appui des AirPods, et c'est le cas de tous les appels dans un navigateur. Lorsque Muffle est ouvert, l'appui coupe le micro de votre Mac à la place."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Couper le micro Zoom avec des AirPods ou raccourci sur Mac",
       "description": "Mettez Zoom en sourdine sur Mac avec vos AirPods ou un raccourci global, même en arrière-plan. Fonctionne dans l'app Zoom et sur le navigateur web.",

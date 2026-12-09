@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Redam Panggilan dengan AirPods pada Mac: Pro, Max, AirPods 4",
+      "description": "Tekan tangkai AirPods, atau Digital Crown pada AirPods Max, untuk meredam diri semasa panggilan pada Mac. Aplikasi mana yang menyokongnya dan cara menjadikannya berfungsi di semua aplikasi.",
+      "h1": "Cara meredam diri dengan AirPods pada Mac",
+      "intro": [
+        "Sejak macOS Sonoma, AirPods boleh meredam anda semasa panggilan pada Mac juga, sama seperti pada iPhone. Tekan tangkai sekali pada AirPods Pro, AirPods 3 atau AirPods 4, atau tekan Digital Crown pada AirPods Max. Tekan sekali lagi untuk nyahredam.",
+        "Tetapi tekanan itu hanya berfungsi dalam aplikasi panggilan yang menerimanya. FaceTime menerimanya. Pelayar tidak, jadi dalam Google Meet dan panggilan web lain anda mendengar nada ralat dan orang lain masih mendengar anda. Muffle menjadikan tekanan itu meredam semua aplikasi."
+      ],
+      "native": {
+        "title": "Apa yang Mac lakukan dengan sendirinya",
+        "items": [
+          "Semasa panggilan, Mac menghantar tekanan kepada aplikasi yang sedang menggunakan mikrofon. Jika aplikasi menyokongnya, anda diredam dan mendengar nada pendek.",
+          "FaceTime menyokong tekanan ini. Zoom dan Microsoft Teams boleh menyokongnya, bergantung pada versi.",
+          "Pelayar tidak menghantar tekanan kepada halaman web, jadi ia tidak dapat meredam Google Meet atau panggilan lain dalam tab.",
+          "Di luar panggilan, tekanan yang sama memainkan dan menjeda audio seperti biasa."
+        ]
+      },
+      "steps_title": "Redam sebarang panggilan dengan AirPods anda",
+      "steps": [
+        "Pasang Muffle dan benarkan akses mikrofon. macOS hanya menghantar tekanan kepada aplikasi yang boleh menggunakan mikrofon.",
+        "Pastikan “Redam dan nyahredam dengan tekanan AirPods” dihidupkan dalam Tetapan Muffle.",
+        "Sertai panggilan dalam mana-mana aplikasi, termasuk Google Meet dalam Chrome.",
+        "Tekan tangkai sekali, atau Digital Crown pada AirPods Max, untuk meredam. Ikon Muffle bertukar merah. Tekan sekali lagi untuk nyahredam."
+      ],
+      "tips": [
+        "Dalam aplikasi yang mengendalikan tekanan sendiri, seperti FaceTime, Muffle berundur dan memaklumkannya dalam panelnya. Pintasan dan ikon bar menunya masih boleh meredam anda.",
+        "Jika satu tekanan tidak meredam anda, semak kawalan panggilan dalam tetapan AirPods di Tetapan Sistem."
+      ],
+      "faq": [
+        {
+          "q": "AirPods mana yang boleh meredam panggilan pada Mac?",
+          "a": "AirPods Pro, AirPods 3 dan yang lebih baharu serta AirPods Max, termasuk model Beats dengan kawalan panggilan. Pada AirPods Max, anda menekan Digital Crown dan bukannya tangkai."
+        },
+        {
+          "q": "Mengapa AirPods mengeluarkan bunyi ralat dan bukannya meredam?",
+          "a": "Aplikasi panggilan tidak menerima tekanan AirPods, dan ini berlaku untuk setiap panggilan dalam pelayar. Apabila Muffle berjalan, tekanan itu meredam mikrofon Mac anda."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Cara Redam Zoom Guna AirPods atau Pintasan di Mac",
       "description": "Redam Zoom di Mac dengan tekanan AirPods atau satu pintasan global, walaupun Zoom bukan tetingkap aktif. Berfungsi dalam aplikasi Zoom dan pelayar.",

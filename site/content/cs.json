@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Ztlumení mikrofonu pomocí AirPods na Macu: Pro, Max, AirPods 4",
+      "description": "Stiskněte stopku AirPods nebo Digital Crown na AirPods Max a ztlumte se během hovoru na Macu. Které aplikace to podporují a jak to zprovoznit všude.",
+      "h1": "Jak se ztlumit pomocí AirPods na Macu",
+      "intro": [
+        "Od macOS Sonoma vás AirPods mohou ztlumit během hovoru i na Macu, stejně jako na iPhonu. Stiskněte jednou stopku AirPods Pro, AirPods 3 nebo AirPods 4, nebo stiskněte Digital Crown na AirPods Max. Dalším stisknutím mikrofon znovu zapnete.",
+        "Funguje to ale jen v aplikacích pro hovory, které stisknutí přijímají. FaceTime ano. Prohlížeče ne, takže v Google Meet a dalších webových hovorech uslyšíte chybový tón a ostatní vás dál slyší. Muffle zajistí, že stisknutí ztlumí každou aplikaci."
+      ],
+      "native": {
+        "title": "Co Mac udělá sám",
+        "items": [
+          "Během hovoru posílá Mac stisknutí aplikaci, která používá mikrofon. Pokud ho aplikace podporuje, budete ztlumeni a uslyšíte krátký tón.",
+          "FaceTime stisknutí podporuje. Zoom a Microsoft Teams mohou, podle verze.",
+          "Prohlížeče stisknutí webovým stránkám nepředávají, takže neztlumí Google Meet ani jiný hovor na panelu prohlížeče.",
+          "Mimo hovor totéž stisknutí jako obvykle spouští a pozastavuje přehrávání."
+        ]
+      },
+      "steps_title": "Ztlumte jakýkoli hovor pomocí AirPods",
+      "steps": [
+        "Nainstalujte Muffle a povolte přístup k mikrofonu. macOS posílá stisknutí jen aplikacím, které mohou mikrofon používat.",
+        "Zkontrolujte, že je v Nastavení Muffle zapnutá volba „Ztlumujte a zapínejte stisknutím AirPods“.",
+        "Připojte se k hovoru v libovolné aplikaci, i v Google Meet v Chromu.",
+        "Jedním stisknutím stopky, nebo Digital Crown na AirPods Max, se ztlumíte. Ikona Muffle zčervená. Dalším stisknutím mikrofon zapnete."
+      ],
+      "tips": [
+        "V aplikacích, které stisknutí obsluhují samy, například ve FaceTimu, Muffle ustoupí a oznámí to ve svém panelu. Jeho zkratka a ikona v řádku nabídek vás přesto ztlumí.",
+        "Pokud vás stisknutí neztlumí, zkontrolujte ovládání hovorů v nastavení AirPods v Nastavení systému."
+      ],
+      "faq": [
+        {
+          "q": "Které AirPods dokážou ztlumit hovor na Macu?",
+          "a": "AirPods Pro, AirPods 3 a novější a AirPods Max, a také modely Beats s ovládáním hovorů. Na AirPods Max se místo stopky mačká Digital Crown."
+        },
+        {
+          "q": "Proč AirPods po stisknutí přehrají chybový tón místo ztlumení?",
+          "a": "Aplikace pro hovor stisknutí AirPods nepřijímá a tak je to u každého hovoru v prohlížeči. Když běží Muffle, stisknutí místo toho ztlumí mikrofon vašeho Macu."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Jak ztlumit Zoom na Macu pomocí AirPods či zkratky",
       "description": "Ztlumte Zoom na Macu stisknutím AirPods nebo globální klávesovou zkratkou, i když máte otevřené jiné okno. Funguje v aplikaci Zoom i v prohlížeči.",

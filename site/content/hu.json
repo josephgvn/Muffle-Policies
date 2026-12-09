@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Némítás AirPods-szal Macen: Pro, Max és AirPods 4",
+      "description": "Nyomja meg az AirPods szárát, vagy AirPods Maxen a Digital Crownt, hogy elnémítsa magát egy hívásban a Macen. Mely alkalmazások támogatják, és hogyan működik mindenhol.",
+      "h1": "Így némíthatja el magát AirPods-szal Macen",
+      "intro": [
+        "A macOS Sonoma óta az AirPods a Macen is elnémíthatja Önt hívás közben, akárcsak iPhone-on. Nyomja meg egyszer az AirPods Pro, AirPods 3 vagy AirPods 4 szárát, AirPods Maxen pedig a Digital Crownt. A némítás feloldásához nyomja meg újra.",
+        "Ez azonban csak olyan hívásalkalmazásokban működik, amelyek fogadják a megnyomást. A FaceTime fogadja. A böngészők nem, ezért a Google Meetben és más webes hívásokban hibahangot hall, a többiek pedig továbbra is hallják Önt. A Muffle-lel a megnyomás minden alkalmazást elnémít."
+      ],
+      "native": {
+        "title": "Amit a Mac magától tesz",
+        "items": [
+          "Hívás közben a Mac a megnyomást a mikrofont használó alkalmazásnak küldi. Ha az alkalmazás támogatja, Ön el van némítva, és rövid hangot hall.",
+          "A FaceTime támogatja a megnyomást. A Zoom és a Microsoft Teams a verziótól függően szintén.",
+          "A böngészők nem adják tovább a megnyomást a weboldalaknak, így az nem némítja el a Google Meetet és más, böngészőlapon futó hívást sem.",
+          "Híváson kívül ugyanaz a megnyomás a szokásos módon lejátssza és szünetelteti a hangot."
+        ]
+      },
+      "steps_title": "Bármely hívás némítása AirPods-szal",
+      "steps": [
+        "Telepítse a Muffle-t, és engedélyezze a mikrofonhozzáférést. A macOS csak olyan alkalmazásoknak küldi a megnyomást, amelyek használhatják a mikrofont.",
+        "Ellenőrizze, hogy a Muffle beállításaiban be van-e kapcsolva a „Némítás és visszakapcsolás AirPods-megnyomással” lehetőség.",
+        "Csatlakozzon egy híváshoz bármely alkalmazásban, akár a Google Meetben is a Chrome-ban.",
+        "A némításhoz nyomja meg egyszer a szárat, AirPods Maxen a Digital Crownt. A Muffle ikonja pirosra vált. A feloldáshoz nyomja meg újra."
+      ],
+      "tips": [
+        "Azokban az alkalmazásokban, amelyek maguk kezelik a megnyomást, például a FaceTime-ban, a Muffle félreáll, és ezt a paneljén jelzi. A billentyűparancsa és a menüsori ikonja ekkor is elnémítja Önt.",
+        "Ha egy megnyomás nem némítja el, ellenőrizze a hívásvezérlést az AirPods beállításaiban a Rendszerbeállításokban."
+      ],
+      "faq": [
+        {
+          "q": "Mely AirPods tud elnémítani egy hívást Macen?",
+          "a": "Az AirPods Pro, az AirPods 3 és újabb, valamint az AirPods Max, továbbá a hívásvezérléssel rendelkező Beats modellek. AirPods Maxen szár helyett a Digital Crownt kell megnyomni."
+        },
+        {
+          "q": "Miért ad ki az AirPods hibahangot némítás helyett?",
+          "a": "A hívásalkalmazás nem fogadja az AirPods megnyomását, és ez minden böngészőben folyó hívásra igaz. Ha a Muffle fut, a megnyomás ehelyett a Mac mikrofonját némítja el."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Zoom némítása Macen AirPods vagy billentyűparancs révén",
       "description": "Némítsa a Zoomot a Macen AirPods-megnyomással vagy globális billentyűparanccsal, akár a háttérből is. Működik az alkalmazásban és a böngészőben is.",

@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Bisukan Panggilan dengan AirPods di Mac: Pro, Max, AirPods 4",
+      "description": "Tekan batang AirPods, atau Digital Crown di AirPods Max, untuk membisukan diri saat panggilan di Mac. App mana yang mendukungnya dan cara membuatnya berfungsi di semua app.",
+      "h1": "Cara membisukan diri dengan AirPods di Mac",
+      "intro": [
+        "Sejak macOS Sonoma, AirPods bisa membisukan Anda saat panggilan di Mac juga, sama seperti di iPhone. Tekan batangnya sekali di AirPods Pro, AirPods 3, atau AirPods 4, atau tekan Digital Crown di AirPods Max. Tekan lagi untuk mengaktifkan suara.",
+        "Masalahnya, tekanan itu hanya berfungsi di app panggilan yang menerimanya. FaceTime menerimanya. Browser tidak, jadi di Google Meet dan panggilan web lainnya Anda mendengar nada galat dan orang lain tetap mendengar Anda. Muffle membuat tekanan itu membisukan semua app."
+      ],
+      "native": {
+        "title": "Yang dilakukan Mac dengan sendirinya",
+        "items": [
+          "Saat panggilan, Mac mengirim tekanan ke app yang sedang menggunakan mikrofon. Jika app mendukungnya, Anda dibisukan dan mendengar nada singkat.",
+          "FaceTime mendukung tekanan ini. Zoom dan Microsoft Teams bisa mendukungnya, tergantung versinya.",
+          "Browser tidak meneruskan tekanan ke halaman web, jadi tekanan tidak bisa membisukan Google Meet atau panggilan lain di sebuah tab.",
+          "Di luar panggilan, tekanan yang sama memutar dan menjeda audio seperti biasa."
+        ]
+      },
+      "steps_title": "Bisukan panggilan apa pun dengan AirPods",
+      "steps": [
+        "Instal Muffle dan izinkan akses mikrofon. macOS hanya mengirim tekanan ke app yang bisa menggunakan mikrofon.",
+        "Pastikan “Bisukan dan aktifkan suara dengan menekan AirPods” aktif di Pengaturan Muffle.",
+        "Bergabunglah dengan panggilan di app apa pun, termasuk Google Meet di Chrome.",
+        "Tekan batangnya sekali, atau Digital Crown di AirPods Max, untuk membisukan. Ikon Muffle berubah merah. Tekan lagi untuk mengaktifkan suara."
+      ],
+      "tips": [
+        "Di app yang menangani tekanan sendiri, seperti FaceTime, Muffle menyingkir dan memberitahukannya di panelnya. Pintasan dan ikon bar menunya tetap bisa membisukan Anda.",
+        "Jika satu tekanan tidak membisukan Anda, periksa kontrol panggilan di pengaturan AirPods di Pengaturan Sistem."
+      ],
+      "faq": [
+        {
+          "q": "AirPods mana yang bisa membisukan panggilan di Mac?",
+          "a": "AirPods Pro, AirPods 3 dan yang lebih baru, serta AirPods Max, ditambah model Beats dengan kontrol panggilan. Di AirPods Max, Anda menekan Digital Crown, bukan batang."
+        },
+        {
+          "q": "Mengapa AirPods mengeluarkan bunyi galat alih-alih membisukan?",
+          "a": "App panggilan tidak menerima tekanan AirPods, dan itu berlaku untuk setiap panggilan di browser. Saat Muffle berjalan, tekanan itu membisukan mikrofon Mac Anda."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Cara Bisukan Zoom dengan AirPods atau Pintasan di Mac",
       "description": "Bisukan mikrofon Zoom di Mac dengan AirPods atau pintasan global, bahkan saat jendela Zoom tidak aktif. Berfungsi di app Zoom dan di browser.",

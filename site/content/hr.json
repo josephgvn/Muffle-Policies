@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Utišavanje mikrofona s AirPods na Macu: Pro, Max i AirPods 4",
+      "description": "Pritisnite stapku AirPods ili Digital Crown na AirPods Max da biste se utišali tijekom poziva na Macu. Koje aplikacije to podržavaju i kako da radi svugdje.",
+      "h1": "Kako se utišati s AirPods na Macu",
+      "intro": [
+        "Od macOS Sonome AirPods vas mogu utišati tijekom poziva i na Macu, baš kao na iPhoneu. Jednom pritisnite stapku na AirPods Pro, AirPods 3 ili AirPods 4, ili pritisnite Digital Crown na AirPods Max. Ponovno pritisnite da biste uključili mikrofon.",
+        "No to radi samo u aplikacijama za pozive koje prihvaćaju pritisak. FaceTime ga prihvaća. Preglednici ne, pa u Google Meetu i drugim web-pozivima čujete zvuk pogreške, a sugovornici vas i dalje čuju. Muffle omogućuje da pritisak utiša svaku aplikaciju."
+      ],
+      "native": {
+        "title": "Što Mac radi sam",
+        "items": [
+          "Tijekom poziva Mac šalje pritisak aplikaciji koja upotrebljava mikrofon. Ako ga aplikacija podržava, utišani ste i čujete kratak zvuk.",
+          "FaceTime podržava pritisak. Zoom i Microsoft Teams mogu, ovisno o verziji.",
+          "Preglednici ne prosljeđuju pritisak web-stranicama, pa on ne može utišati Google Meet ni drugi poziv u kartici preglednika.",
+          "Izvan poziva isti pritisak pokreće i pauzira reprodukciju kao i obično."
+        ]
+      },
+      "steps_title": "Utišajte bilo koji poziv s AirPods",
+      "steps": [
+        "Instalirajte Muffle i dopustite pristup mikrofonu. macOS šalje pritisak samo aplikacijama koje mogu upotrebljavati mikrofon.",
+        "Provjerite je li u postavkama aplikacije Muffle uključena opcija „Utišajte i uključujte pritiskom na AirPods”.",
+        "Pridružite se pozivu u bilo kojoj aplikaciji, i u Google Meetu u Chromeu.",
+        "Jednom pritisnite stapku, ili Digital Crown na AirPods Max, da biste se utišali. Ikona aplikacije Muffle postaje crvena. Ponovno pritisnite da biste uključili mikrofon."
+      ],
+      "tips": [
+        "U aplikacijama koje same obrađuju pritisak, poput FaceTimea, Muffle se povlači i to prikazuje na svojoj ploči. Njegov prečac i ikona na traci izbornika i dalje vas utišavaju.",
+        "Ako vas pritisak ne utiša, provjerite upravljanje pozivima u postavkama AirPods u Postavkama sustava."
+      ],
+      "faq": [
+        {
+          "q": "Koje AirPods mogu utišati poziv na Macu?",
+          "a": "AirPods Pro, AirPods 3 i noviji te AirPods Max, kao i Beats modeli s upravljanjem pozivima. Na AirPods Max umjesto stapke pritišćete Digital Crown."
+        },
+        {
+          "q": "Zašto AirPods pri pritisku puštaju zvuk pogreške umjesto da utišaju mikrofon?",
+          "a": "Aplikacija za poziv ne prihvaća pritisak AirPods, a tako je sa svakim pozivom u pregledniku. Dok Muffle radi, pritisak umjesto toga utišava mikrofon vašeg Maca."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Kako utišati Zoom uz AirPods ili prečac na Macu",
       "description": "Utišajte Zoom na Macu pritiskom na AirPods ili globalnim prečacem, čak i kada prozor nije aktivan. Radi u aplikaciji Zoom i u pregledniku.",

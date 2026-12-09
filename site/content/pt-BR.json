@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Mutar o microfone com AirPods no Mac: Pro, Max e AirPods 4",
+      "description": "Pressione a haste dos AirPods, ou a Digital Crown dos AirPods Max, para silenciar uma chamada no Mac. Quais apps aceitam o comando e como fazer funcionar em todos.",
+      "h1": "Como silenciar o microfone com AirPods no Mac",
+      "intro": [
+        "Desde o macOS Sonoma, os AirPods podem silenciar você durante uma chamada no Mac, assim como no iPhone. Pressione a haste uma vez nos AirPods Pro, AirPods 3 ou AirPods 4, ou pressione a Digital Crown nos AirPods Max. Pressione de novo para ativar o microfone.",
+        "O problema é que isso só funciona nos apps de chamada que aceitam o comando. O FaceTime aceita. Os navegadores não, então no Google Meet e em outras chamadas na web você ouve um som de erro e continua sendo ouvido. O Muffle faz a pressão silenciar qualquer app."
+      ],
+      "native": {
+        "title": "O que o Mac faz sozinho",
+        "items": [
+          "Durante uma chamada, o Mac envia a pressão para o app que está usando o microfone. Se o app aceitar, você fica silenciado e ouve um som curto.",
+          "O FaceTime aceita a pressão. O Zoom e o Microsoft Teams podem aceitar, dependendo da versão.",
+          "Os navegadores não repassam a pressão para as páginas da web, então ela não silencia o Google Meet nem outras chamadas em uma aba.",
+          "Fora de uma chamada, a mesma pressão reproduz e pausa o áudio, como sempre."
+        ]
+      },
+      "steps_title": "Silencie qualquer chamada com seus AirPods",
+      "steps": [
+        "Instale o Muffle e permita o acesso ao microfone. O macOS só envia a pressão para apps que podem usar o microfone.",
+        "Confira se a opção “Silencie e ative com uma pressão no AirPods” está ativada nos Ajustes do Muffle.",
+        "Entre em uma chamada em qualquer app, inclusive no Google Meet no Chrome.",
+        "Pressione a haste uma vez, ou a Digital Crown nos AirPods Max, para silenciar. O ícone do Muffle fica vermelho. Pressione de novo para ativar."
+      ],
+      "tips": [
+        "Nos apps que tratam a pressão por conta própria, como o FaceTime, o Muffle sai do caminho e avisa isso no painel. O atalho e o ícone na barra de menus continuam silenciando você.",
+        "Se uma pressão não silenciar, confira os controles de chamada nos ajustes dos AirPods, em Ajustes do Sistema."
+      ],
+      "faq": [
+        {
+          "q": "Quais AirPods conseguem silenciar uma chamada no Mac?",
+          "a": "AirPods Pro, AirPods 3 e posteriores e AirPods Max, além dos modelos Beats com controles de chamada. Nos AirPods Max, você pressiona a Digital Crown em vez da haste."
+        },
+        {
+          "q": "Por que os AirPods tocam um som de erro em vez de silenciar?",
+          "a": "O app da chamada não aceita a pressão dos AirPods, e isso vale para todas as chamadas no navegador. Com o Muffle aberto, a pressão silencia o microfone do Mac."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Como silenciar o Zoom com AirPods ou atalho no Mac",
       "description": "Silencie o Zoom no Mac com um toque no AirPods ou um atalho global, mesmo em segundo plano. Funciona no app do Zoom e em reuniões pelo navegador.",

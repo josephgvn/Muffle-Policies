@@ -326,6 +326,46 @@
       ]
     },
     {
+      "slug": "mute-with-airpods-on-mac",
+      "title": "Mit AirPods am Mac stummschalten: Pro, Max und AirPods 4",
+      "description": "Drück den AirPods-Stiel oder bei AirPods Max die Digital Crown, um einen Anruf am Mac stummzuschalten. Welche Apps den Druck annehmen und wie er überall funktioniert.",
+      "h1": "So schaltest du dich mit AirPods am Mac stumm",
+      "intro": [
+        "Seit macOS Sonoma können dich deine AirPods auch am Mac während eines Anrufs stummschalten, genau wie am iPhone. Drück den Stiel einmal bei AirPods Pro, AirPods 3 oder AirPods 4 oder die Digital Crown bei AirPods Max. Ein weiterer Druck schaltet dich wieder frei.",
+        "Das klappt aber nur in Anruf-Apps, die den Druck annehmen. FaceTime tut das. Browser nicht: Bei Google Meet und anderen Web-Calls hörst du einen Fehlerton, und das Gespräch hört dich weiter. Muffle sorgt dafür, dass der Druck jede App stummschaltet."
+      ],
+      "native": {
+        "title": "Was dein Mac von sich aus macht",
+        "items": [
+          "Während eines Anrufs schickt dein Mac den Druck an die App, die gerade das Mikrofon nutzt. Unterstützt sie ihn, bist du stumm und hörst einen kurzen Ton.",
+          "FaceTime unterstützt den Druck. Zoom und Microsoft Teams können es, je nach Version.",
+          "Browser geben den Druck nicht an Webseiten weiter. Google Meet und andere Anrufe in einem Browser-Tab lassen sich so nicht stummschalten.",
+          "Außerhalb eines Anrufs startet und pausiert derselbe Druck wie gewohnt die Wiedergabe."
+        ]
+      },
+      "steps_title": "Jeden Anruf mit deinen AirPods stummschalten",
+      "steps": [
+        "Installiere Muffle und erlaube den Mikrofonzugriff. macOS schickt den Druck nur an Apps, die das Mikrofon nutzen dürfen.",
+        "Prüfe, ob „Mit einem AirPods-Druck stumm- und freischalten“ in den Muffle-Einstellungen aktiviert ist.",
+        "Tritt in einer beliebigen App einem Anruf bei, auch bei Google Meet in Chrome.",
+        "Drück den Stiel einmal, bei AirPods Max die Digital Crown, um dich stummzuschalten. Das Muffle-Symbol wird rot. Drück erneut, um dich freizuschalten."
+      ],
+      "tips": [
+        "In Apps, die den Druck selbst übernehmen, etwa FaceTime, hält sich Muffle heraus und zeigt das in seinem Fenster an. Kurzbefehl und Menüleistensymbol schalten dich trotzdem stumm.",
+        "Schaltet dich ein Druck nicht stumm, prüf die Anrufsteuerung in den AirPods-Einstellungen in den Systemeinstellungen."
+      ],
+      "faq": [
+        {
+          "q": "Welche AirPods können am Mac einen Anruf stummschalten?",
+          "a": "AirPods Pro, AirPods 3 und neuer sowie AirPods Max, außerdem Beats-Modelle mit Anrufsteuerung. Bei AirPods Max drückst du statt eines Stiels die Digital Crown."
+        },
+        {
+          "q": "Warum spielen meine AirPods beim Drücken einen Fehlerton, statt stummzuschalten?",
+          "a": "Die Anruf-App nimmt den AirPods-Druck nicht an, und das gilt für jeden Anruf im Browser. Läuft Muffle, schaltet der Druck stattdessen das Mikrofon deines Mac stumm."
+        }
+      ]
+    },
+    {
       "slug": "mute-zoom-with-airpods",
       "title": "Zoom mit AirPods oder Tastenkürzel auf dem Mac stummschalten",
       "description": "Schalte Zoom auf dem Mac per AirPods-Druck oder globalem Tastenkürzel stumm, auch im Hintergrund. Funktioniert in der Zoom App und im Browser.",
