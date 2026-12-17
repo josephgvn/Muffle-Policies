@@ -986,6 +986,205 @@
           "a": "Nie. Izolácia hlasu odstraňuje hluk na pozadí, keď hovoríte. Stlmenie zastaví všetok zvuk z mikrofónu. Muffle stlmí priamo mikrofón pomocou AirPods alebo jednej skratky, v každej aplikácii."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Ktorá aplikácia používa mikrofón na Macu? Oranžová bodka",
+      "description": "Oranžová bodka v lište s ponukami znamená, že nejaká aplikácia používa mikrofón vášho Macu. Ako zistiť ktorá, zastaviť ju a stlmiť mikrofón pre všetky aplikácie.",
+      "h1": "Ktorá aplikácia používa mikrofón na vašom Macu?",
+      "intro": [
+        "Keď aplikácia zapne mikrofón Macu, vpravo hore v lište s ponukami sa zobrazí oranžová bodka. Zostane tam, kým sa mikrofón používa.",
+        "Bodka vám povie, že niečo počúva, ale nie čo. Takto aplikáciu nájdete, zastavíte ju a zaistíte, aby vás žiadna aplikácia nepočula, keď nechcete."
+      ],
+      "native": {
+        "title": "Overte to len pomocou macOS",
+        "items": [
+          "Kliknite na oranžovú bodku. Je súčasťou Ovládacieho centra a ukáže, ktorá aplikácia práve používa váš mikrofón.",
+          "Zelená bodka znamená, že aplikácia používa kameru.",
+          "Ak chcete aplikáciu zastaviť natrvalo, otvorte Systémové nastavenia, potom Súkromie a bezpečnosť a Mikrofón a vypnite ju. Tento zoznam ukazuje, ktoré aplikácie smú mikrofón používať, nie ktorá ho používa práve teraz.",
+          "Ak bodka zostane aj po hovore, mikrofón môže mať stále karta prehliadača alebo aplikácia na hovory. Zatvorte kartu alebo ukončite aplikáciu."
+        ]
+      },
+      "steps_title": "Zistite to a stlmte sa v Muffle",
+      "steps": [
+        "Nainštalujte Muffle a kliknite na jeho ikonu v lište s ponukami.",
+        "V hornej časti panela je uvedené, ktorá aplikácia má váš mikrofón, napríklad „Google Chrome používa mikrofón“, spolu so živým ukazovateľom úrovne.",
+        "Stlmte sa stlačením Control-Option-M. Muffle vypne samotný mikrofón, takže tá aplikácia aj všetky ostatné počujú len ticho.",
+        "Zapnite voľbu „Stlmiť pri uzamknutí obrazovky“, aby váš mikrofón nikdy nezostal zapnutý, keď ste preč."
+      ],
+      "tips": [
+        "Počas hovorov drží aj Muffle s mikrofónom tiché spojenie, aby prijal stlačenie AirPods. Nič sa nenahráva a spojenie sa končí s hovorom.",
+        "Ikona Muffle je červená, kým je mikrofón vypnutý, nech ste v akejkoľvek aplikácii."
+      ],
+      "faq": [
+        {
+          "q": "Čo znamená oranžová bodka na mojom Macu?",
+          "a": "Nejaká aplikácia používa váš mikrofón. Kliknite na bodku a uvidíte ktorá."
+        },
+        {
+          "q": "Ako zariadiť, aby ma nepočula žiadna aplikácia?",
+          "a": "Stlmte samotný mikrofón. V Muffle jedna skratka alebo stlačenie AirPods vypne všetky mikrofóny, kým ich znova nezapnete."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Ako vypnúť vstavaný mikrofón na MacBooku",
+      "description": "macOS nemá vypínač pre vstavaný mikrofón. Čo jednotlivé možnosti naozaj robia, od vstupnej hlasitosti po zatvorené veko, a ako stlmiť všetky mikrofóny naraz.",
+      "h1": "Ako vypnúť vstavaný mikrofón na MacBooku",
+      "intro": [
+        "V macOS nie je žiadne nastavenie, ktoré by vstavaný mikrofón vyplo. Môžete ho stíšiť, zablokovať pre jednotlivé aplikácie alebo používať iný mikrofón, ale nič z toho nie je skutočný vypínač.",
+        "Tu je, čo jednotlivé možnosti naozaj robia, a ako jedným klávesom stlmiť vstavaný mikrofón aj všetky ostatné."
+      ],
+      "native": {
+        "title": "Vaše možnosti v macOS",
+        "items": [
+          "Stíšiť: otvorte Systémové nastavenia, potom Zvuk a Vstup, vyberte mikrofón MacBooku a potiahnite posuvník vstupnej hlasitosti úplne doľava. Je to úroveň, nie vypínač, a aplikácie ju môžu znova zvýšiť.",
+          "Zablokovať pre jednu aplikáciu: v Systémových nastaveniach otvorte Súkromie a bezpečnosť, potom Mikrofón, a aplikáciu vypnite. Potom nemôže používať žiadny mikrofón.",
+          "Používať iný mikrofón: v nastaveniach zvuku vyberte ako vstup AirPods alebo externý mikrofón. Aplikácie, ktoré používajú predvolené zariadenie systému, sa prepnú s ním.",
+          "Zatvoriť veko: pri MacBookoch s čipom Apple alebo čipom T2 sa vstavaný mikrofón pri zatvorenom veku hardvérovo odpojí."
+        ]
+      },
+      "steps_title": "Stlmte ho vo všetkých aplikáciách pomocou Muffle",
+      "steps": [
+        "Nainštalujte Muffle a povoľte prístup k mikrofónu.",
+        "Stlačte Control-Option-M. Muffle stlmí všetky mikrofóny vrátane vstavaného, takže všetky aplikácie počujú len ticho.",
+        "Ikona v lište s ponukami je červená, kým je mikrofón vypnutý. Ďalším stlačením skratky ho zapnete.",
+        "Zapnite voľbu „Začínať každý hovor so stlmeným mikrofónom“, aby ste sa ku každému hovoru pripájali s vypnutým mikrofónom."
+      ],
+      "tips": [
+        "Keď Muffle ukončíte, mikrofón sa vždy znova zapne.",
+        "Niektoré mikrofóny zachytia zvuk aj pri najnižšej vstupnej hlasitosti. Stlmenie zastaví všetok zvuk z mikrofónu."
+      ],
+      "faq": [
+        {
+          "q": "Dá sa vstavaný mikrofón na Macu vypnúť natrvalo?",
+          "a": "Nastavením v macOS nie. Môžete zablokovať každú aplikáciu v časti Súkromie a bezpečnosť alebo stlmiť všetky mikrofóny pomocou Muffle. Zostanú stlmené, kým ich nezapnete alebo aplikáciu neukončíte."
+        },
+        {
+          "q": "Vypne zatvorenie veka MacBooku mikrofón?",
+          "a": "Áno. Pri MacBookoch s čipom Apple alebo čipom T2 sa vstavaný mikrofón pri zatvorenom veku hardvérovo odpojí. AirPods alebo externý mikrofón fungujú ďalej."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Ako sa stlmiť vo FaceTime na Macu: tlačidlo, AirPods, skratka",
+      "description": "Stlmte sa v hovore FaceTime na Macu tlačidlom v okne hovoru, stlačením AirPods alebo skratkou, ktorá funguje, aj keď je FaceTime na pozadí.",
+      "h1": "Ako sa stlmiť vo FaceTime na Macu",
+      "intro": [
+        "Vo FaceTime na Macu sa tlačidlo na stlmenie zobrazí, až keď prejdete ukazovateľom na okno hovoru. Ak počas hovoru pracujete v inej aplikácii, musíte to okno najprv nájsť.",
+        "Muffle vám dá kláves na stlmenie, ktorý funguje z každej aplikácie, a pripomenie vám, keď hovoríte so stlmeným mikrofónom. Stlačenie AirPods vo FaceTime funguje ďalej ako predtým."
+      ],
+      "native": {
+        "title": "Vlastné spôsoby stlmenia vo FaceTime",
+        "items": [
+          "Prejdite ukazovateľom na okno hovoru a kliknite na tlačidlo na stlmenie. Ďalším kliknutím mikrofón zapnete. Ostatní vás nepočujú, ale vy ich počujete ďalej.",
+          "S AirPods Pro, AirPods 3 alebo novšími alebo AirPods Max stlačte počas hovoru stopku alebo Digital Crown. FaceTime stlačenie podporuje od macOS Sonoma.",
+          "Ak chcete odfiltrovať hluk v pozadí, kliknite počas hovoru na ikonu kamery alebo mikrofónu v lište s ponukami a v ponuke Režim mikrofónu vyberte Izolácia hlasu."
+        ]
+      },
+      "steps_title": "Stlmte FaceTime z akejkoľvek aplikácie",
+      "steps": [
+        "Nainštalujte Muffle a povoľte prístup k mikrofónu.",
+        "Začnite hovor FaceTime alebo sa k nemu pripojte.",
+        "Stlmte sa stlačením Control-Option-M v ľubovoľnej aplikácii. Ikona Muffle sčervenie a FaceTime počuje len ticho.",
+        "Ďalším stlačením mikrofón zapnete, alebo klávesy pri stlmení podržte, keď chcete hovoriť."
+      ],
+      "tips": [
+        "Počas hovorov FaceTime zostáva stlačenie AirPods pri FaceTime: Muffle ustúpi a ukáže to vo svojom paneli. Skratka a ikona v lište s ponukami vás stlmia aj tak.",
+        "Ak začnete hovoriť so stlmeným mikrofónom, Muffle zobrazí pripomienku „Máte stlmený mikrofón“."
+      ],
+      "faq": [
+        {
+          "q": "Existuje na Macu klávesová skratka na stlmenie FaceTime?",
+          "a": "Návod Apple k FaceTime opisuje len tlačidlo na stlmenie v okne hovoru. Skratka Control-Option-M v Muffle vás stlmí vo FaceTime aj vo všetkých ostatných aplikáciách, aj keď je FaceTime na pozadí."
+        },
+        {
+          "q": "Môžem FaceTime na Macu stlmiť pomocou AirPods?",
+          "a": "Áno. Od macOS Sonoma stlačte počas hovoru stopku AirPods alebo Digital Crown na AirPods Max."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods s Discordom na Macu: mikrofón, zvuk a stlmenie",
+      "description": "Nastavte AirPods v Discorde na Macu, opravte plochý zvuk po zapnutí ich mikrofónu a stlmte sa stlačením alebo jedným klávesom z ľubovoľnej aplikácie.",
+      "h1": "Ako používať AirPods s Discordom na Macu",
+      "intro": [
+        "AirPods v Discorde na Macu fungujú, ale dve veci mnohých prekvapia: Discord môže ďalej používať iný mikrofón a hneď ako sa zapne mikrofón AirPods, všetko, čo počujete, znie plocho.",
+        "Takto ich nastavíte, vrátite si plnú kvalitu zvuku a stlmíte sa pomocou AirPods alebo jedného klávesu."
+      ],
+      "native": {
+        "title": "Nastavenie AirPods v Discorde",
+        "items": [
+          "Najprv pripojte AirPods k Macu. Ak hrajú z iPhonu, vyberte ich na Macu v Ovládacom centre alebo v nastaveniach Bluetooth.",
+          "V Discorde otvorte Používateľské nastavenia, potom časť s hlasom a videom, a vyberte AirPods ako vstupné aj výstupné zariadenie.",
+          "Keď sa mikrofón AirPods používa, Bluetooth ich prepne do režimu hovoru a zvuk sa zhorší. Pre plnú kvalitu vyberte ako vstup mikrofón Macu a AirPods ponechajte ako výstup.",
+          "Vlastná skratka Discordu na stlmenie na Macu je Command-Shift-M."
+        ]
+      },
+      "steps_title": "Stlmte Discord pomocou AirPods",
+      "steps": [
+        "Nainštalujte Muffle a povoľte prístup k mikrofónu.",
+        "Pripojte sa k hlasovému kanálu v Discorde.",
+        "Stlmte sa stlačením stopky AirPods alebo Digital Crown na AirPods Max. Ďalším stlačením mikrofón zapnete.",
+        "Alebo stlačte Control-Option-M v ľubovoľnej aplikácii a pri stlmení klávesy podržte, keď chcete hovoriť."
+      ],
+      "tips": [
+        "Nechajte zapnutú voľbu „Navrhnúť najlepší mikrofón pre miestnosť“: v tichej miestnosti Muffle navrhne mikrofón Macu, takže AirPods ďalej hrajú v plnej kvalite.",
+        "Zamknite úroveň mikrofónu, aby ju automatické zosilnenie Discordu neustále nemenilo."
+      ],
+      "faq": [
+        {
+          "q": "Prečo Discord s AirPods na Macu znie zle?",
+          "a": "Keď aplikácia používa mikrofón AirPods, Bluetooth ich prepne do režimu hovoru s nižšou kvalitou. Používajte ako vstup mikrofón Macu, aby ste si zachovali plný zvuk."
+        },
+        {
+          "q": "Môžem Discord stlmiť stlačením AirPods?",
+          "a": "Áno, s Muffle. Počas hlasového hovoru stlačte stopku, aby ste sa stlmili alebo mikrofón zapli, aj keď je Discord na pozadí."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Teams nepoužíva mikrofón AirPods na Macu? Ako to opraviť",
+      "description": "Microsoft Teams na Macu vás cez AirPods nepočuje? Skontrolujte pripojenie, zariadenia v Teams a prístup k mikrofónu a potom sa stlmte stlačením.",
+      "h1": "Teams nepoužíva mikrofón vašich AirPods na Macu?",
+      "intro": [
+        "Keď vás Teams cez AirPods nepočuje, takmer vždy je to kvôli jednej z troch vecí: AirPods sú pripojené k inému zariadeniu, Teams má nastavený iný mikrofón, alebo Teams nesmie mikrofón používať.",
+        "Takto skontrolujete každú z nich a takto budete Teams stlmovať pomocou AirPods, keď už všetko funguje."
+      ],
+      "native": {
+        "title": "Opravte to krok za krokom",
+        "items": [
+          "Uistite sa, že AirPods sú pripojené k Macu, a nie k iPhonu. Vyberte ich v Ovládacom centre alebo v nastaveniach Bluetooth.",
+          "V Teams otvorte Nastavenia, potom časť so zariadeniami, a vyberte AirPods ako mikrofón. Ak v zozname nie sú, ukončite Teams a znova ho otvorte.",
+          "Otvorte Systémové nastavenia, potom Súkromie a bezpečnosť a Mikrofón, a skontrolujte, či je Microsoft Teams zapnutý.",
+          "Teams v prehliadači namiesto toho potrebuje povolenie prehliadača. Povoľte mikrofón, keď sa prehliadač opýta."
+        ]
+      },
+      "steps_title": "Stlmte Teams pomocou AirPods",
+      "steps": [
+        "Nainštalujte Muffle a povoľte prístup k mikrofónu.",
+        "Pripojte sa k schôdzi v Teams s pripojenými AirPods.",
+        "Stlmte sa stlačením stopky AirPods alebo Control-Option-M v ľubovoľnej aplikácii. Ikona v lište s ponukami sčervenie.",
+        "Ďalším stlačením mikrofón zapnete. Panel Muffle tiež ukazuje, ktorý mikrofón sa používa."
+      ],
+      "tips": [
+        "Ak AirPods na schôdzi znejú plocho, je to ich režim hovoru, nie porucha. S mikrofónom Macu ako vstupom sa plná kvalita vráti.",
+        "Teams môže ďalej ukazovať mikrofón ako zapnutý, pretože Muffle stlmí samotný mikrofón, a nie tlačidlo v Teams. Všetci počujú ticho, kým je ikona Muffle červená."
+      ],
+      "faq": [
+        {
+          "q": "Prečo Teams na Macu nerozpozná mikrofón mojich AirPods?",
+          "a": "Zvyčajne sú AirPods pripojené k inému zariadeniu, Teams má nastavený iný mikrofón, alebo nemá prístup k mikrofónu. Skontrolujte tieto tri veci a Teams reštartujte."
+        },
+        {
+          "q": "Stlmí stlačenie AirPods Teams?",
+          "a": "Závisí to od verzie Teams, pretože Teams môže stlačenie obslúžiť sám. Skratka a ikona Muffle v lište s ponukami vás stlmia v každom prípade."
+        }
+      ]
     }
   ],
   "support": {

@@ -986,6 +986,205 @@
           "a": "Ei. Puheäänen eristys poistaa taustaäänet, kun puhut. Mykistys katkaisee kaiken äänen mikrofonistasi. Muffle mykistää itse mikrofonin AirPodeilla tai yhdellä pikanäppäimellä, kaikissa sovelluksissa."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Mikä sovellus käyttää Macin mikrofonia? Oranssi piste selitettynä",
+      "description": "Oranssi piste valikkorivillä tarkoittaa, että jokin sovellus käyttää Macin mikrofonia. Näin näet, mikä se on, pysäytät sen ja mykistät mikrofonin kaikilta sovelluksilta.",
+      "h1": "Mikä sovellus käyttää Macisi mikrofonia?",
+      "intro": [
+        "Kun sovellus ottaa Macin mikrofonin käyttöön, valikkorivin oikeaan yläkulmaan tulee oranssi piste. Se pysyy näkyvissä niin kauan kuin mikrofoni on käytössä.",
+        "Piste kertoo, että jokin kuuntelee, mutta ei sitä, mikä. Näin löydät sovelluksen, pysäytät sen ja varmistat, ettei mikään sovellus kuule sinua silloin, kun et halua."
+      ],
+      "native": {
+        "title": "Tarkista pelkällä macOS:llä",
+        "items": [
+          "Klikkaa oranssia pistettä. Se kuuluu Ohjauskeskukseen ja näyttää, mikä sovellus käyttää mikrofoniasi juuri nyt.",
+          "Vihreä piste tarkoittaa, että jokin sovellus käyttää kameraa.",
+          "Jos haluat estää sovelluksen pysyvästi, avaa Järjestelmäasetukset, sitten Tietosuoja ja suojaus ja Mikrofoni, ja laita sovellus pois päältä. Luettelo näyttää, mitkä sovellukset saavat käyttää mikrofonia, ei sitä, mikä käyttää sitä nyt.",
+          "Jos piste jää näkyviin puhelun jälkeen, selaimen välilehti tai puhelusovellus voi yhä pitää mikrofonia. Sulje välilehti tai lopeta sovellus."
+        ]
+      },
+      "steps_title": "Näe ja mykistä Mufflella",
+      "steps": [
+        "Asenna Muffle ja klikkaa sen kuvaketta valikkorivillä.",
+        "Paneelin yläosassa lukee, millä sovelluksella mikrofonisi on, esimerkiksi ”Google Chrome käyttää mikrofoniasi”, ja sen vieressä on reaaliaikainen tasomittari.",
+        "Mykistä painamalla Control-Option-M. Muffle kytkee itse mikrofonin pois, joten se sovellus ja kaikki muut kuulevat vain hiljaisuutta.",
+        "Laita asetus ”Mykistä, kun näyttö lukittuu” päälle, niin mikrofoni ei koskaan jää auki, kun olet poissa."
+      ],
+      "tips": [
+        "Puhelujen aikana myös Muffle pitää mikrofoniin hiljaisen yhteyden, jotta se saa AirPodsien painalluksen. Mitään ei tallenneta, ja yhteys päättyy puhelun mukana.",
+        "Mufflen kuvake muuttuu punaiseksi, kun mikrofoni on pois päältä, missä sovelluksessa tahansa oletkin."
+      ],
+      "faq": [
+        {
+          "q": "Mitä oranssi piste Macissani tarkoittaa?",
+          "a": "Jokin sovellus käyttää mikrofoniasi. Klikkaa pistettä, niin näet, mikä."
+        },
+        {
+          "q": "Miten estän kaikkia sovelluksia kuulemasta minua kerralla?",
+          "a": "Mykistä itse mikrofoni. Mufflessa yksi pikanäppäin tai AirPodsien painallus kytkee kaikki mikrofonit pois, kunnes otat ne taas käyttöön."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Näin kytket MacBookin sisäisen mikrofonin pois päältä",
+      "description": "macOS:ssä ei ole katkaisinta sisäiselle mikrofonille. Mitä kukin vaihtoehto oikeasti tekee, äänenvoimakkuudesta suljettuun kanteen, ja miten mykistät kaikki mikrofonit kerralla.",
+      "h1": "Näin kytket MacBookin sisäisen mikrofonin pois päältä",
+      "intro": [
+        "macOS:ssä ei ole asetusta, joka kytkisi sisäisen mikrofonin pois. Voit laskea sen äänenvoimakkuutta, estää sen yksittäisiltä sovelluksilta tai käyttää toista mikrofonia, mutta mikään näistä ei ole oikea katkaisin.",
+        "Näin kukin vaihtoehto oikeasti toimii, ja näin mykistät sisäisen mikrofonin ja kaikki muut yhdellä näppäimellä."
+      ],
+      "native": {
+        "title": "Vaihtoehtosi macOS:ssä",
+        "items": [
+          "Laske äänenvoimakkuutta: avaa Järjestelmäasetukset, sitten Ääni ja Äänen sisääntulo, valitse MacBookin mikrofoni ja vedä sisääntulon äänenvoimakkuuden liukusäädin kokonaan vasemmalle. Tämä on taso eikä katkaisin, ja sovellukset voivat nostaa sitä taas.",
+          "Estä se yhdeltä sovellukselta: avaa Järjestelmäasetuksista Tietosuoja ja suojaus, sitten Mikrofoni, ja laita sovellus pois päältä. Sen jälkeen se ei voi käyttää mitään mikrofonia.",
+          "Käytä toista mikrofonia: valitse ääniasetuksissa sisääntuloksi AirPodsit tai ulkoinen mikrofoni. Järjestelmän oletusta seuraavat sovellukset vaihtavat mukana.",
+          "Sulje kansi: Apple-sirullisissa ja T2-sirullisissa MacBookeissa sisäinen mikrofoni irrotetaan laitteistotasolla, kun kansi on kiinni."
+        ]
+      },
+      "steps_title": "Mykistä se kaikissa sovelluksissa Mufflella",
+      "steps": [
+        "Asenna Muffle ja salli mikrofonin käyttö.",
+        "Paina Control-Option-M. Muffle mykistää kaikki mikrofonit, myös sisäisen, joten kaikki sovellukset kuulevat vain hiljaisuutta.",
+        "Valikkorivin kuvake muuttuu punaiseksi, kun mikrofoni on pois päältä. Ota mikrofoni käyttöön painamalla pikanäppäintä uudelleen.",
+        "Laita asetus ”Aloita jokainen puhelu mykistettynä” päälle, niin liityt jokaiseen puheluun mikrofoni pois päältä."
+      ],
+      "tips": [
+        "Kun lopetat Mufflen, mikrofoni on aina taas päällä.",
+        "Jotkin mikrofonit poimivat ääntä vielä pienimmälläkin sisääntulon tasolla. Mykistys pysäyttää kaiken äänen mikrofonista."
+      ],
+      "faq": [
+        {
+          "q": "Voiko Macin sisäisen mikrofonin poistaa käytöstä pysyvästi?",
+          "a": "Ei macOS:n asetuksella. Voit estää jokaisen sovelluksen kohdassa Tietosuoja ja suojaus tai mykistää kaikki mikrofonit Mufflella, jolloin ne pysyvät mykistettyinä, kunnes otat ne käyttöön tai lopetat sovelluksen."
+        },
+        {
+          "q": "Kytkeytyykö mikrofoni pois, kun suljen MacBookin kannen?",
+          "a": "Kyllä. Apple-sirullisissa ja T2-sirullisissa MacBookeissa sisäinen mikrofoni irrotetaan laitteistotasolla, kun kansi on kiinni. AirPodsit tai ulkoinen mikrofoni toimivat edelleen."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "FaceTimen mykistys Macissa: painike, AirPods tai pikanäppäin",
+      "description": "Mykistä itsesi FaceTime-puhelussa Macilla puheluikkunan painikkeella, AirPodsien painalluksella tai pikanäppäimellä, joka toimii, vaikka FaceTime olisi taustalla.",
+      "h1": "Näin mykistät itsesi FaceTimessa Macilla",
+      "intro": [
+        "Macin FaceTimessa mykistyspainike tulee näkyviin vasta, kun viet osoittimen puheluikkunan päälle. Jos työskentelet puhelun aikana toisessa sovelluksessa, sinun pitää ensin löytää se ikkuna.",
+        "Muffle antaa sinulle mykistysnäppäimen, joka toimii kaikista sovelluksista, ja muistuttaa sinua, jos puhut mykistettynä. AirPodsien painallus toimii FaceTimessa kuten ennenkin."
+      ],
+      "native": {
+        "title": "FaceTimen omat mykistystavat",
+        "items": [
+          "Vie osoitin puheluikkunan päälle ja klikkaa mykistyspainiketta. Poista mykistys klikkaamalla uudelleen. Muut eivät kuule sinua, mutta sinä kuulet heidät edelleen.",
+          "AirPods Prolla, AirPods 3:lla tai uudemmilla tai AirPods Maxilla painat puhelun aikana vartta tai Digital Crownia. FaceTime tukee painallusta macOS Sonomasta alkaen.",
+          "Jos haluat suodattaa taustamelun, klikkaa puhelun aikana valikkorivin kamera- tai mikrofonikuvaketta ja valitse Mikrofonitila-kohdasta Puheäänen eristys."
+        ]
+      },
+      "steps_title": "Mykistä FaceTime mistä tahansa sovelluksesta",
+      "steps": [
+        "Asenna Muffle ja salli mikrofonin käyttö.",
+        "Aloita FaceTime-puhelu tai liity siihen.",
+        "Mykistä painamalla Control-Option-M missä tahansa sovelluksessa. Mufflen kuvake muuttuu punaiseksi, ja FaceTime kuulee vain hiljaisuutta.",
+        "Poista mykistys painamalla uudelleen, tai pidä näppäimiä painettuna mykistettynä, kun haluat puhua."
+      ],
+      "tips": [
+        "FaceTime-puheluissa AirPodsien painallus jää FaceTimelle: Muffle väistää ja kertoo siitä paneelissaan. Pikanäppäin ja valikkorivin kuvake mykistävät sinut silti.",
+        "Jos alat puhua mykistettynä, Muffle näyttää muistutuksen ”Olet mykistetty”."
+      ],
+      "faq": [
+        {
+          "q": "Onko Macissa pikanäppäintä FaceTimen mykistämiseen?",
+          "a": "Applen FaceTime-ohje kuvaa vain puheluikkunan mykistyspainikkeen. Mufflen Control-Option-M mykistää sinut FaceTimessa ja kaikissa muissa sovelluksissa, vaikka FaceTime olisi taustalla."
+        },
+        {
+          "q": "Voinko mykistää FaceTimen AirPodseilla Macissa?",
+          "a": "Kyllä. macOS Sonomasta alkaen paina puhelun aikana AirPodsien vartta tai AirPods Maxin Digital Crownia."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods ja Discord Macissa: mikrofoni, ääni ja mykistys",
+      "description": "Ota AirPodsit käyttöön Discordissa Macilla, korjaa vaimea ääni, kun niiden mikrofoni menee päälle, ja mykistä painalluksella tai yhdellä näppäimellä mistä tahansa sovelluksesta.",
+      "h1": "Näin käytät AirPodseja Discordissa Macilla",
+      "intro": [
+        "AirPodsit toimivat Discordissa Macilla, mutta kaksi asiaa yllättää monet: Discord voi jatkaa toisen mikrofonin käyttöä, ja heti kun AirPodsien mikrofoni on päällä, kaikki kuulemasi kuulostaa vaimealta.",
+        "Näin otat ne käyttöön, saat täyden äänenlaadun takaisin ja mykistät AirPodseilla tai yhdellä näppäimellä."
+      ],
+      "native": {
+        "title": "AirPodsien käyttöönotto Discordissa",
+        "items": [
+          "Yhdistä AirPodsit ensin Maciin. Jos ne soivat iPhonesta, valitse ne Macissa Ohjauskeskuksesta tai Bluetooth-asetuksista.",
+          "Avaa Discordissa Käyttäjäasetukset, sitten puhetta ja videota koskeva osio, ja valitse AirPodsit sisääntulo- ja ulostulolaitteeksi.",
+          "Kun AirPodsien mikrofoni on käytössä, Bluetooth vaihtaa ne puhelutilaan ja ääni heikkenee. Täyden laadun saat, kun valitset sisääntuloksi Macin mikrofonin ja pidät AirPodsit ulostulona.",
+          "Discordin oma mykistyksen pikanäppäin Macissa on Komento-Vaihto-M."
+        ]
+      },
+      "steps_title": "Mykistä Discord AirPodseilla",
+      "steps": [
+        "Asenna Muffle ja salli mikrofonin käyttö.",
+        "Liity Discordin puhekanavalle.",
+        "Mykistä painamalla AirPodsien vartta tai AirPods Maxin Digital Crownia. Poista mykistys painamalla uudelleen.",
+        "Tai paina Control-Option-M missä tahansa sovelluksessa, ja pidä näppäimiä painettuna mykistettynä, kun haluat puhua."
+      ],
+      "tips": [
+        "Pidä asetus ”Ehdota huoneeseen parasta mikrofonia” päällä: hiljaisessa huoneessa Muffle ehdottaa Macin mikrofonia, jotta AirPodsit soivat edelleen täydellä laadulla.",
+        "Lukitse mikrofonin taso, jotta Discordin automaattinen vahvistus ei muuta sitä jatkuvasti."
+      ],
+      "faq": [
+        {
+          "q": "Miksi Discord kuulostaa huonolta AirPodseilla Macissa?",
+          "a": "Kun sovellus käyttää AirPodsien mikrofonia, Bluetooth vaihtaa ne heikompilaatuiseen puhelutilaan. Käytä sisääntulona Macin mikrofonia, niin ääni pysyy täytenä."
+        },
+        {
+          "q": "Voinko mykistää Discordin AirPodsien painalluksella?",
+          "a": "Kyllä, Mufflella. Paina vartta puhepuhelun aikana mykistääksesi tai poistaaksesi mykistyksen, vaikka Discord olisi taustalla."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Teams ei käytä AirPodsien mikrofonia Macissa? Näin korjaat sen",
+      "description": "Eikö Microsoft Teams kuule sinua AirPodsien kautta Macilla? Tarkista yhteys, Teamsin laiteasetukset ja mikrofonin käyttölupa, ja mykistä sitten painalluksella.",
+      "h1": "Eikö Teams käytä AirPodsiesi mikrofonia Macissa?",
+      "intro": [
+        "Kun Teams ei kuule sinua AirPodsien kautta, syy on lähes aina yksi kolmesta: AirPodsit ovat yhteydessä toiseen laitteeseen, Teamsissa on valittu toinen mikrofoni tai Teamsilla ei ole lupaa käyttää mikrofonia.",
+        "Näin tarkistat jokaisen kohdan, ja näin mykistät Teamsin AirPodseilla, kun kaikki toimii."
+      ],
+      "native": {
+        "title": "Korjaa vaihe vaiheelta",
+        "items": [
+          "Varmista, että AirPodsit ovat yhteydessä Maciin eivätkä iPhoneen. Valitse ne Ohjauskeskuksesta tai Bluetooth-asetuksista.",
+          "Avaa Teamsissa Asetukset, sitten laitteita koskeva osio, ja valitse mikrofoniksi AirPodsit. Jos niitä ei ole luettelossa, lopeta Teams ja avaa se uudelleen.",
+          "Avaa Järjestelmäasetukset, sitten Tietosuoja ja suojaus ja Mikrofoni, ja tarkista, että Microsoft Teams on päällä.",
+          "Selaimessa toimiva Teams tarvitsee sen sijaan selaimen luvan. Salli mikrofoni, kun selain kysyy."
+        ]
+      },
+      "steps_title": "Mykistä Teams AirPodseilla",
+      "steps": [
+        "Asenna Muffle ja salli mikrofonin käyttö.",
+        "Liity Teams-kokoukseen AirPodsit yhdistettyinä.",
+        "Mykistä painamalla AirPodsien vartta tai Control-Option-M missä tahansa sovelluksessa. Valikkorivin kuvake muuttuu punaiseksi.",
+        "Poista mykistys painamalla uudelleen. Mufflen paneeli näyttää myös, mikä mikrofoni on käytössä."
+      ],
+      "tips": [
+        "Jos AirPodsit kuulostavat kokouksessa vaimeilta, kyse on niiden puhelutilasta eikä viasta. Kun käytät sisääntulona Macin mikrofonia, täysi laatu palaa.",
+        "Teams voi yhä näyttää mikrofonisi päällä olevana, koska Muffle mykistää itse mikrofonin eikä Teamsin painiketta. Kaikki kuulevat hiljaisuutta niin kauan kuin Mufflen kuvake on punainen."
+      ],
+      "faq": [
+        {
+          "q": "Miksi Teams ei tunnista AirPodsieni mikrofonia Macissa?",
+          "a": "Yleensä AirPodsit ovat yhteydessä toiseen laitteeseen, Teamsissa on valittu toinen mikrofoni tai Teamsilla ei ole mikrofonin käyttölupaa. Tarkista nämä kolme ja käynnistä Teams uudelleen."
+        },
+        {
+          "q": "Mykistääkö AirPodsien painallus Teamsin?",
+          "a": "Se riippuu Teams-versiostasi, koska Teams voi käsitellä painalluksen itse. Mufflen pikanäppäin ja valikkorivin kuvake mykistävät sinut joka tapauksessa."
+        }
+      ]
     }
   ],
   "support": {

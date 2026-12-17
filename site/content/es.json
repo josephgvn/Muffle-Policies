@@ -986,6 +986,205 @@
           "a": "No. El aislamiento de voz elimina el ruido de fondo mientras hablas. Silenciar corta todo el sonido de tu micrófono. Muffle silencia el propio micrófono con tus AirPods o un atajo, en todas las apps."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "¿Qué app usa mi micrófono en el Mac? El punto naranja",
+      "description": "Un punto naranja en la barra de menús significa que una app usa el micrófono de tu Mac. Cómo ver cuál es, detenerla y silenciar el micrófono para todas las apps.",
+      "h1": "¿Qué app está usando tu micrófono en el Mac?",
+      "intro": [
+        "Cuando una app activa el micrófono de tu Mac, aparece un punto naranja arriba a la derecha de la barra de menús. Se queda ahí mientras el micrófono esté en uso.",
+        "El punto te dice que algo está escuchando, pero no qué. Así encuentras la app, la detienes y te aseguras de que ninguna app te oiga cuando no quieres."
+      ],
+      "native": {
+        "title": "Compruébalo solo con macOS",
+        "items": [
+          "Haz clic en el punto naranja. Forma parte del centro de control y muestra qué app está usando tu micrófono en este momento.",
+          "Un punto verde significa que una app está usando la cámara.",
+          "Para bloquear una app para siempre, abre Ajustes del Sistema, luego Privacidad y seguridad, luego Micrófono, y desactívala. Esa lista muestra qué apps pueden usar el micrófono, no cuál lo usa ahora.",
+          "Si el punto sigue ahí después de una llamada, quizá una pestaña del navegador o una app de llamadas sigue con el micrófono. Cierra la pestaña o sal de la app."
+        ]
+      },
+      "steps_title": "Velo y silencia con Muffle",
+      "steps": [
+        "Instala Muffle y haz clic en su icono de la barra de menús.",
+        "Arriba del panel aparece la app que tiene tu micrófono, por ejemplo «Google Chrome está usando tu micro», con un medidor de nivel en directo.",
+        "Pulsa Control-Opción-M para silenciarte. Muffle apaga el propio micrófono, así que esa app y todas las demás solo oyen silencio.",
+        "Activa «Silenciar al bloquear la pantalla» para que tu micrófono nunca se quede abierto cuando no estás."
+      ],
+      "tips": [
+        "Durante las llamadas, Muffle también mantiene una conexión silenciosa con el micrófono para recibir la pulsación de tus AirPods. No se graba nada y termina con la llamada.",
+        "El icono de Muffle se pone rojo mientras el micrófono está apagado, estés en la app que estés."
+      ],
+      "faq": [
+        {
+          "q": "¿Qué significa el punto naranja de mi Mac?",
+          "a": "Una app está usando tu micrófono. Haz clic en el punto para ver cuál."
+        },
+        {
+          "q": "¿Cómo evito que todas las apps me oigan a la vez?",
+          "a": "Silencia el propio micrófono. Con Muffle, un atajo o una pulsación de los AirPods apaga todos los micrófonos hasta que vuelvas a activarlos."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Cómo apagar el micrófono integrado de un MacBook",
+      "description": "macOS no tiene un interruptor para el micrófono integrado. Qué hace de verdad cada opción, del volumen de entrada a cerrar la tapa, y cómo silenciar todos los micrófonos.",
+      "h1": "Cómo apagar el micrófono integrado de un MacBook",
+      "intro": [
+        "Ningún ajuste de macOS apaga el micrófono integrado. Puedes bajarlo, bloquearlo para algunas apps o usar otro micrófono, pero nada de eso es un interruptor real.",
+        "Esto es lo que hace de verdad cada opción, y cómo silenciar el micrófono integrado, y todos los demás, con una sola tecla."
+      ],
+      "native": {
+        "title": "Tus opciones en macOS",
+        "items": [
+          "Bajarlo: abre Ajustes del Sistema, luego Sonido y luego Entrada, elige el micrófono del MacBook y arrastra Volumen de entrada del todo hacia la izquierda. Es un nivel, no un interruptor, y las apps pueden volver a subirlo.",
+          "Bloquearlo para una app: en Ajustes del Sistema, abre Privacidad y seguridad, luego Micrófono, y desactiva la app. Ya no podrá usar ningún micrófono.",
+          "Usar otro micrófono: elige unos AirPods o un micrófono externo como entrada en los ajustes de Sonido. Las apps que usan el dispositivo del sistema cambian con él.",
+          "Cerrar la tapa: en los MacBook con chip de Apple o chip T2, el micrófono integrado se desconecta por hardware mientras la tapa está cerrada."
+        ]
+      },
+      "steps_title": "Silenciarlo en todas las apps con Muffle",
+      "steps": [
+        "Instala Muffle y permite el acceso al micrófono.",
+        "Pulsa Control-Opción-M. Muffle silencia todos los micrófonos, también el integrado, así que todas las apps solo oyen silencio.",
+        "El icono de la barra de menús se pone rojo mientras el micrófono está apagado. Vuelve a pulsar el atajo para activarlo.",
+        "Activa «Iniciar todas las llamadas silenciado» para entrar en cada llamada con el micrófono apagado."
+      ],
+      "tips": [
+        "Al salir de Muffle, el micrófono siempre vuelve a activarse.",
+        "Algunos micrófonos captan sonido incluso con el nivel de entrada al mínimo. Silenciar detiene todo el sonido del micrófono."
+      ],
+      "faq": [
+        {
+          "q": "¿Puedo desactivar para siempre el micrófono integrado de un Mac?",
+          "a": "No con un ajuste de macOS. Puedes bloquear cada app en Privacidad y seguridad, o silenciar todos los micrófonos con Muffle, que siguen silenciados hasta que los actives o salgas de la app."
+        },
+        {
+          "q": "¿Cerrar la tapa del MacBook apaga el micrófono?",
+          "a": "Sí. En los MacBook con chip de Apple o chip T2, el micrófono integrado se desconecta por hardware mientras la tapa está cerrada. Los AirPods o un micrófono externo siguen funcionando."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Silenciarte en FaceTime en el Mac: botón, AirPods o atajo",
+      "description": "Silénciate en una llamada de FaceTime en el Mac con el botón de la ventana, una pulsación de los AirPods o un atajo que funciona aunque FaceTime esté en segundo plano.",
+      "h1": "Cómo silenciarte en FaceTime en un Mac",
+      "intro": [
+        "En FaceTime para Mac, el botón de silencio solo aparece al mover el puntero sobre la ventana de la llamada. Si estás trabajando en otra app durante la llamada, primero tienes que encontrar esa ventana.",
+        "Muffle te da una tecla de silencio que funciona desde cualquier app y te avisa si hablas estando silenciado. La pulsación de tus AirPods sigue funcionando en FaceTime como siempre."
+      ],
+      "native": {
+        "title": "Las formas de silenciar de FaceTime",
+        "items": [
+          "Mueve el puntero sobre la ventana de la llamada y haz clic en el botón de silencio. Vuelve a hacer clic para activar el micrófono. Los demás no te oyen, pero tú sí los oyes.",
+          "Con unos AirPods Pro, AirPods 3 o posteriores, o AirPods Max, pulsa la varilla o la Digital Crown durante la llamada. FaceTime admite la pulsación desde macOS Sonoma.",
+          "Para filtrar el ruido de fondo, durante la llamada haz clic en el icono de cámara o de micrófono de la barra de menús y elige Aislamiento de voz en Modo de micrófono."
+        ]
+      },
+      "steps_title": "Silencia FaceTime desde cualquier app",
+      "steps": [
+        "Instala Muffle y permite el acceso al micrófono.",
+        "Inicia tu llamada de FaceTime o únete a ella.",
+        "Pulsa Control-Opción-M desde cualquier app para silenciarte. El icono de Muffle se pone rojo y FaceTime solo oye silencio.",
+        "Vuelve a pulsar para activar el micrófono, o mantén pulsadas las teclas estando silenciado para hablar."
+      ],
+      "tips": [
+        "En las llamadas de FaceTime, la pulsación de los AirPods se queda en FaceTime: Muffle se aparta y lo indica en su panel. Su atajo y su icono de la barra de menús te siguen silenciando.",
+        "Si empiezas a hablar estando silenciado, Muffle muestra el aviso «Estás silenciado»."
+      ],
+      "faq": [
+        {
+          "q": "¿Hay un atajo de teclado para silenciar FaceTime en el Mac?",
+          "a": "La guía de FaceTime de Apple solo describe el botón de silencio de la ventana de la llamada. El atajo Control-Opción-M de Muffle te silencia en FaceTime y en cualquier otra app, aunque FaceTime esté en segundo plano."
+        },
+        {
+          "q": "¿Puedo silenciar FaceTime con los AirPods en el Mac?",
+          "a": "Sí. Desde macOS Sonoma, pulsa la varilla de los AirPods, o la Digital Crown de los AirPods Max, durante la llamada."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods con Discord en el Mac: micrófono, sonido y silencio",
+      "description": "Configura los AirPods en Discord en tu Mac, arregla el sonido apagado cuando se activa su micrófono y silénciate con una pulsación o una tecla desde cualquier app.",
+      "h1": "Cómo usar los AirPods con Discord en un Mac",
+      "intro": [
+        "Los AirPods funcionan en Discord en el Mac, pero hay dos cosas que pillan a mucha gente: Discord puede seguir usando otro micrófono, y en cuanto se activa el micrófono de los AirPods, todo lo que oyes suena apagado.",
+        "Así los configuras, recuperas el sonido con toda su calidad y te silencias con los AirPods o con una tecla."
+      ],
+      "native": {
+        "title": "Configura los AirPods en Discord",
+        "items": [
+          "Primero conecta los AirPods al Mac. Si están sonando en tu iPhone, elígelos en el Mac desde el centro de control o los ajustes de Bluetooth.",
+          "En Discord, abre Ajustes de usuario, luego Voz y vídeo, y elige los AirPods como dispositivo de entrada y de salida.",
+          "Mientras se usa el micrófono de los AirPods, el Bluetooth los pasa al modo de llamada y el sonido empeora. Para tener toda la calidad, elige el micrófono del Mac como entrada y deja los AirPods como salida.",
+          "El atajo de Discord para silenciarte en el Mac es Comando-Mayúsculas-M."
+        ]
+      },
+      "steps_title": "Silencia Discord con tus AirPods",
+      "steps": [
+        "Instala Muffle y permite el acceso al micrófono.",
+        "Únete a un canal de voz de Discord.",
+        "Pulsa la varilla de los AirPods, o la Digital Crown de los AirPods Max, para silenciarte. Vuelve a pulsar para activar el micrófono.",
+        "O pulsa Control-Opción-M desde cualquier app, y mantén pulsadas las teclas estando silenciado para hablar."
+      ],
+      "tips": [
+        "Deja activado «Sugerir el mejor micro según la habitación»: en una habitación tranquila, Muffle te sugiere el micrófono del Mac para que los AirPods sigan sonando con toda la calidad.",
+        "Bloquea el nivel de tu micrófono para que la ganancia automática de Discord no lo cambie sin parar."
+      ],
+      "faq": [
+        {
+          "q": "¿Por qué Discord suena mal con AirPods en el Mac?",
+          "a": "Cuando una app usa el micrófono de los AirPods, el Bluetooth los pasa a un modo de llamada de menor calidad. Usa el micrófono del Mac como entrada para mantener el sonido completo."
+        },
+        {
+          "q": "¿Puedo silenciar Discord con una pulsación de los AirPods?",
+          "a": "Sí, con Muffle. Pulsa la varilla durante una llamada de voz para silenciarte o activarte, aunque Discord esté en segundo plano."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "¿Teams no usa el micro de los AirPods en el Mac? Solución",
+      "description": "¿Microsoft Teams en tu Mac no te oye con los AirPods? Revisa la conexión, los dispositivos de Teams y el permiso del micrófono, y luego silénciate con una pulsación.",
+      "h1": "¿Teams no usa el micrófono de tus AirPods en el Mac?",
+      "intro": [
+        "Cuando Teams no te oye con los AirPods, casi siempre es por una de estas tres cosas: los AirPods están conectados a otro dispositivo, Teams tiene elegido otro micrófono o Teams no tiene permiso para usar el micrófono.",
+        "Así compruebas cada una y silencias Teams con tus AirPods cuando ya funcione."
+      ],
+      "native": {
+        "title": "Arréglalo paso a paso",
+        "items": [
+          "Comprueba que los AirPods están conectados al Mac y no al iPhone. Elígelos en el centro de control o en los ajustes de Bluetooth.",
+          "En Teams, abre Configuración, luego Dispositivos, y elige los AirPods como micrófono. Si no aparecen, sal de Teams y vuelve a abrirlo.",
+          "Abre Ajustes del Sistema, luego Privacidad y seguridad, luego Micrófono, y comprueba que Microsoft Teams está activado.",
+          "Teams en un navegador necesita el permiso del navegador. Permite el micrófono cuando el navegador lo pida."
+        ]
+      },
+      "steps_title": "Silencia Teams con tus AirPods",
+      "steps": [
+        "Instala Muffle y permite el acceso al micrófono.",
+        "Únete a tu reunión de Teams con los AirPods conectados.",
+        "Pulsa la varilla de los AirPods, o Control-Opción-M desde cualquier app, para silenciarte. El icono de la barra de menús se pone rojo.",
+        "Vuelve a pulsar para activar el micrófono. El panel de Muffle también muestra qué micrófono se está usando."
+      ],
+      "tips": [
+        "Si los AirPods suenan apagados en la reunión, es su modo de llamada, no una avería. Usar el micrófono del Mac como entrada recupera toda la calidad.",
+        "Puede que Teams siga mostrando tu micrófono activado, porque Muffle silencia el propio micrófono y no el botón de Teams. Todos oyen silencio mientras el icono de Muffle está en rojo."
+      ],
+      "faq": [
+        {
+          "q": "¿Por qué Teams no detecta el micrófono de mis AirPods en el Mac?",
+          "a": "Normalmente los AirPods están conectados a otro dispositivo, Teams tiene otro micrófono elegido o no tiene permiso para usar el micrófono. Revisa esas tres cosas y reinicia Teams."
+        },
+        {
+          "q": "¿La pulsación de los AirPods silencia Teams?",
+          "a": "Depende de tu versión de Teams, porque Teams puede encargarse de la pulsación. El atajo de Muffle y su icono de la barra de menús te silencian en cualquier caso."
+        }
+      ]
     }
   ],
   "support": {

@@ -986,6 +986,205 @@
           "a": "Nije. Izolacija glasa uklanja pozadinsku buku dok govorite. Utišavanje zaustavlja sav zvuk iz mikrofona. Muffle utišava sam mikrofon pomoću AirPodsa ili jednog prečaca, u svakoj aplikaciji."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Koja aplikacija koristi mikrofon na Macu? Narančasta točka",
+      "description": "Narančasta točka u traci s izbornicima znači da neka aplikacija koristi mikrofon vašeg Maca. Kako vidjeti koja, zaustaviti je i utišati mikrofon za sve aplikacije.",
+      "h1": "Koja aplikacija koristi mikrofon na vašem Macu?",
+      "intro": [
+        "Kad aplikacija uključi mikrofon Maca, gore desno u traci s izbornicima pojavi se narančasta točka. Ostaje ondje dok god se mikrofon koristi.",
+        "Točka vam govori da nešto sluša, ali ne i što. Ovako ćete pronaći aplikaciju, zaustaviti je i pobrinuti se da vas nijedna aplikacija ne čuje kad to ne želite."
+      ],
+      "native": {
+        "title": "Provjerite samo pomoću macOS-a",
+        "items": [
+          "Kliknite narančastu točku. Dio je Kontrolnog centra i pokazuje koja aplikacija upravo koristi vaš mikrofon.",
+          "Zelena točka znači da aplikacija koristi kameru.",
+          "Da biste aplikaciju trajno zaustavili, otvorite Postavke sustava, zatim Privatnost i sigurnost pa Mikrofon i isključite je. Taj popis pokazuje koje aplikacije smiju koristiti mikrofon, a ne koja ga koristi upravo sada.",
+          "Ako točka ostane i nakon poziva, mikrofon možda još drži kartica preglednika ili aplikacija za pozive. Zatvorite karticu ili zatvorite aplikaciju."
+        ]
+      },
+      "steps_title": "Pogledajte i utišajte uz Muffle",
+      "steps": [
+        "Instalirajte Muffle i kliknite njegovu ikonu u traci s izbornicima.",
+        "Na vrhu ploče piše koja aplikacija ima vaš mikrofon, na primjer „Google Chrome upotrebljava mikrofon”, uz pokazivač razine uživo.",
+        "Pritisnite Control-Option-M da biste se utišali. Muffle isključuje sam mikrofon, pa ta aplikacija i sve ostale čuju samo tišinu.",
+        "Uključite opciju „Utišaj kada se zaslon zaključa” da vam mikrofon nikad ne ostane uključen dok niste za računalom."
+      ],
+      "tips": [
+        "Tijekom poziva i Muffle drži tihu vezu s mikrofonom kako bi primio pritisak na AirPods. Ništa se ne snima, a veza završava s pozivom.",
+        "Ikona aplikacije Muffle crvena je dok je mikrofon isključen, u kojoj god aplikaciji bili."
+      ],
+      "faq": [
+        {
+          "q": "Što znači narančasta točka na mom Macu?",
+          "a": "Neka aplikacija koristi vaš mikrofon. Kliknite točku da biste vidjeli koja."
+        },
+        {
+          "q": "Kako spriječiti da me sve aplikacije čuju odjednom?",
+          "a": "Utišajte sam mikrofon. U aplikaciji Muffle jedan prečac ili pritisak na AirPods isključuje sve mikrofone dok ih ponovno ne uključite."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Kako isključiti ugrađeni mikrofon na MacBooku",
+      "description": "macOS nema prekidač za ugrađeni mikrofon. Što svaka opcija zapravo radi, od ulazne glasnoće do zatvorenog poklopca, i kako utišati sve mikrofone odjednom.",
+      "h1": "Kako isključiti ugrađeni mikrofon na MacBooku",
+      "intro": [
+        "U macOS-u ne postoji postavka koja isključuje ugrađeni mikrofon. Možete ga stišati, blokirati za pojedine aplikacije ili koristiti drugi mikrofon, ali ništa od toga nije pravi prekidač.",
+        "Evo što svaka opcija zapravo radi i kako jednom tipkom utišati ugrađeni mikrofon i sve ostale."
+      ],
+      "native": {
+        "title": "Vaše mogućnosti u macOS-u",
+        "items": [
+          "Stišajte ga: otvorite Postavke sustava, zatim Zvuk pa Ulaz, odaberite mikrofon MacBooka i povucite kliznik ulazne glasnoće skroz ulijevo. To je razina, a ne prekidač, i aplikacije je mogu ponovno pojačati.",
+          "Blokirajte ga za jednu aplikaciju: u Postavkama sustava otvorite Privatnost i sigurnost, zatim Mikrofon, i isključite aplikaciju. Tada ne može koristiti nijedan mikrofon.",
+          "Koristite drugi mikrofon: u postavkama zvuka odaberite AirPods ili vanjski mikrofon kao ulaz. Aplikacije koje prate zadani uređaj sustava prebacit će se s njim.",
+          "Zatvorite poklopac: na MacBookovima s Apple čipom ili T2 čipom ugrađeni mikrofon hardverski se odspaja dok je poklopac zatvoren."
+        ]
+      },
+      "steps_title": "Utišajte ga u svim aplikacijama uz Muffle",
+      "steps": [
+        "Instalirajte Muffle i dopustite pristup mikrofonu.",
+        "Pritisnite Control-Option-M. Muffle utišava sve mikrofone, i ugrađeni, pa sve aplikacije čuju samo tišinu.",
+        "Ikona u traci s izbornicima crvena je dok je mikrofon isključen. Ponovno pritisnite prečac da biste ga uključili.",
+        "Uključite opciju „Započni svaki poziv s utišanim mikrofonom” da se svakom pozivu pridružujete s isključenim mikrofonom."
+      ],
+      "tips": [
+        "Kad zatvorite Muffle, mikrofon se uvijek ponovno uključuje.",
+        "Neki mikrofoni hvataju zvuk i na najnižoj ulaznoj glasnoći. Utišavanje zaustavlja sav zvuk iz mikrofona."
+      ],
+      "faq": [
+        {
+          "q": "Mogu li trajno isključiti ugrađeni mikrofon na Macu?",
+          "a": "Ne postavkom u macOS-u. Možete blokirati svaku aplikaciju pod Privatnost i sigurnost ili utišati sve mikrofone uz Muffle. Ostaju utišani dok ih ne uključite ili ne zatvorite aplikaciju."
+        },
+        {
+          "q": "Isključuje li zatvaranje poklopca MacBooka mikrofon?",
+          "a": "Da. Na MacBookovima s Apple čipom ili T2 čipom ugrađeni mikrofon hardverski se odspaja dok je poklopac zatvoren. AirPods ili vanjski mikrofon i dalje rade."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Kako se utišati u FaceTimeu na Macu: tipka, AirPods ili prečac",
+      "description": "Utišajte se u FaceTime pozivu na Macu tipkom u prozoru poziva, pritiskom na AirPods ili prečacem koji radi i kad je FaceTime u pozadini.",
+      "h1": "Kako se utišati u FaceTimeu na Macu",
+      "intro": [
+        "U FaceTimeu na Macu tipka za utišavanje pojavljuje se tek kad pokazivač pomaknete preko prozora poziva. Ako tijekom poziva radite u drugoj aplikaciji, najprije morate pronaći taj prozor.",
+        "Muffle vam daje tipku za utišavanje koja radi iz svake aplikacije i podsjeća vas kad govorite dok ste utišani. Pritisak na AirPods u FaceTimeu radi kao i prije."
+      ],
+      "native": {
+        "title": "Načini utišavanja u samom FaceTimeu",
+        "items": [
+          "Pomaknite pokazivač preko prozora poziva i kliknite tipku za utišavanje. Ponovno kliknite da biste uključili mikrofon. Drugi vas ne čuju, ali vi i dalje čujete njih.",
+          "S AirPods Pro, AirPods 3 ili novijima ili AirPods Max pritisnite stapku ili Digital Crown tijekom poziva. FaceTime podržava taj pritisak od macOS-a Sonoma.",
+          "Da biste filtrirali pozadinsku buku, tijekom poziva kliknite ikonu kamere ili mikrofona u traci s izbornicima i pod Način rada mikrofona odaberite Izolaciju glasa."
+        ]
+      },
+      "steps_title": "Utišajte FaceTime iz bilo koje aplikacije",
+      "steps": [
+        "Instalirajte Muffle i dopustite pristup mikrofonu.",
+        "Započnite FaceTime poziv ili mu se pridružite.",
+        "Pritisnite Control-Option-M u bilo kojoj aplikaciji da biste se utišali. Ikona aplikacije Muffle postaje crvena, a FaceTime čuje samo tišinu.",
+        "Ponovno pritisnite da biste uključili mikrofon ili držite tipke dok ste utišani da biste govorili."
+      ],
+      "tips": [
+        "Tijekom FaceTime poziva pritisak na AirPods ostaje FaceTimeu: Muffle se povlači i to prikazuje na svojoj ploči. Prečac i ikona u traci s izbornicima i dalje vas utišavaju.",
+        "Ako počnete govoriti dok ste utišani, Muffle prikazuje podsjetnik „Utišani ste”."
+      ],
+      "faq": [
+        {
+          "q": "Postoji li na Macu tipkovni prečac za utišavanje FaceTimea?",
+          "a": "Appleov vodič za FaceTime opisuje samo tipku za utišavanje u prozoru poziva. Prečac Control-Option-M u aplikaciji Muffle utišava vas u FaceTimeu i u svim ostalim aplikacijama, i kad je FaceTime u pozadini."
+        },
+        {
+          "q": "Mogu li utišati FaceTime s AirPods na Macu?",
+          "a": "Da. Od macOS-a Sonoma tijekom poziva pritisnite stapku na AirPods ili Digital Crown na AirPods Max."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods s Discordom na Macu: mikrofon, zvuk i utišavanje",
+      "description": "Postavite AirPods u Discordu na Macu, popravite plosnat zvuk kad se uključi njihov mikrofon i utišajte se pritiskom ili jednom tipkom iz bilo koje aplikacije.",
+      "h1": "Kako koristiti AirPods s Discordom na Macu",
+      "intro": [
+        "AirPods rade u Discordu na Macu, ali dvije stvari iznenade mnoge: Discord može i dalje koristiti drugi mikrofon, a čim se uključi mikrofon na AirPods, sve što čujete zvuči plosnato.",
+        "Ovako ćete ih postaviti, vratiti punu kvalitetu zvuka i utišavati se pomoću AirPods ili jedne tipke."
+      ],
+      "native": {
+        "title": "Postavljanje AirPods u Discordu",
+        "items": [
+          "Najprije povežite AirPods s Macom. Ako sviraju s iPhonea, odaberite ih na Macu u Kontrolnom centru ili u postavkama Bluetootha.",
+          "U Discordu otvorite Korisničke postavke, zatim odjeljak za glas i video, i odaberite AirPods kao ulazni i izlazni uređaj.",
+          "Dok se koristi mikrofon na AirPods, Bluetooth ih prebacuje u način rada za pozive i zvuk postaje lošiji. Za punu kvalitetu odaberite mikrofon Maca kao ulaz, a AirPods ostavite kao izlaz.",
+          "Discordov vlastiti prečac za utišavanje na Macu je Command-Shift-M."
+        ]
+      },
+      "steps_title": "Utišajte Discord pomoću AirPods",
+      "steps": [
+        "Instalirajte Muffle i dopustite pristup mikrofonu.",
+        "Pridružite se glasovnom kanalu u Discordu.",
+        "Pritisnite stapku na AirPods ili Digital Crown na AirPods Max da biste se utišali. Ponovno pritisnite da biste uključili mikrofon.",
+        "Ili pritisnite Control-Option-M u bilo kojoj aplikaciji i držite tipke dok ste utišani da biste govorili."
+      ],
+      "tips": [
+        "Ostavite uključenu opciju „Predloži najbolji mikrofon za prostoriju”: u tihoj prostoriji Muffle predlaže mikrofon Maca, pa AirPods i dalje sviraju u punoj kvaliteti.",
+        "Zaključajte razinu mikrofona da je Discordovo automatsko pojačanje ne mijenja stalno."
+      ],
+      "faq": [
+        {
+          "q": "Zašto Discord loše zvuči s AirPods na Macu?",
+          "a": "Kad aplikacija koristi mikrofon na AirPods, Bluetooth ih prebacuje u način rada za pozive slabije kvalitete. Koristite mikrofon Maca kao ulaz da biste zadržali pun zvuk."
+        },
+        {
+          "q": "Mogu li utišati Discord pritiskom na AirPods?",
+          "a": "Da, uz Muffle. Pritisnite stapku tijekom glasovnog poziva da biste se utišali ili uključili mikrofon, i kad je Discord u pozadini."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Teams ne koristi mikrofon na AirPods na Macu? Kako to riješiti",
+      "description": "Microsoft Teams na Macu ne čuje vas preko AirPods? Provjerite vezu, uređaje u Teamsu i pristup mikrofonu, a zatim se utišavajte pritiskom.",
+      "h1": "Teams ne koristi mikrofon na vašim AirPods na Macu?",
+      "intro": [
+        "Kad vas Teams ne čuje preko AirPods, gotovo je uvijek riječ o jednoj od tri stvari: AirPods su povezani s drugim uređajem, u Teamsu je odabran drugi mikrofon ili Teams nema dopuštenje za korištenje mikrofona.",
+        "Ovako ćete provjeriti svaku od njih i utišavati Teams pomoću AirPods kad sve proradi."
+      ],
+      "native": {
+        "title": "Riješite to korak po korak",
+        "items": [
+          "Provjerite jesu li AirPods povezani s Macom, a ne s iPhoneom. Odaberite ih u Kontrolnom centru ili u postavkama Bluetootha.",
+          "U Teamsu otvorite Postavke, zatim odjeljak s uređajima, i odaberite AirPods kao mikrofon. Ako ih nema na popisu, zatvorite Teams i ponovno ga otvorite.",
+          "Otvorite Postavke sustava, zatim Privatnost i sigurnost pa Mikrofon i provjerite je li Microsoft Teams uključen.",
+          "Teams u pregledniku umjesto toga treba dopuštenje preglednika. Dopustite mikrofon kad preglednik pita."
+        ]
+      },
+      "steps_title": "Utišajte Teams pomoću AirPods",
+      "steps": [
+        "Instalirajte Muffle i dopustite pristup mikrofonu.",
+        "Pridružite se sastanku u Teamsu s povezanim AirPods.",
+        "Pritisnite stapku na AirPods ili Control-Option-M u bilo kojoj aplikaciji da biste se utišali. Ikona u traci s izbornicima postaje crvena.",
+        "Ponovno pritisnite da biste uključili mikrofon. Ploča aplikacije Muffle pokazuje i koji se mikrofon koristi."
+      ],
+      "tips": [
+        "Ako AirPods na sastanku zvuče plosnato, to je njihov način rada za pozive, a ne kvar. S mikrofonom Maca kao ulazom vraća se puna kvaliteta.",
+        "Teams i dalje može prikazivati mikrofon kao uključen jer Muffle utišava sam mikrofon, a ne tipku u Teamsu. Svi čuju tišinu dok je ikona aplikacije Muffle crvena."
+      ],
+      "faq": [
+        {
+          "q": "Zašto Teams na Macu ne prepoznaje mikrofon na mojim AirPods?",
+          "a": "Obično su AirPods povezani s drugim uređajem, u Teamsu je odabran drugi mikrofon ili Teams nema pristup mikrofonu. Provjerite te tri stvari i ponovno pokrenite Teams."
+        },
+        {
+          "q": "Utišava li pritisak na AirPods Teams?",
+          "a": "To ovisi o vašoj verziji Teamsa jer Teams može sam obraditi pritisak. Prečac aplikacije Muffle i ikona u traci s izbornicima utišavaju vas u svakom slučaju."
+        }
+      ]
     }
   ],
   "support": {

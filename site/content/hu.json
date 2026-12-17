@@ -986,6 +986,205 @@
           "a": "Nem. A Beszédhang izolálása beszéd közben eltávolítja a háttérzajt. A némítás a mikrofon minden hangját leállítja. A Muffle magát a mikrofont némítja az AirPodsszal vagy egy billentyűparanccsal, minden alkalmazásban."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Melyik alkalmazás használja a Mac mikrofonját? A narancssárga pont",
+      "description": "A menüsoron megjelenő narancssárga pont azt jelzi, hogy egy alkalmazás használja a Mac mikrofonját. Így derítheti ki, melyik az, hogyan állíthatja le, és hogyan némíthatja a mikrofont minden alkalmazásban.",
+      "h1": "Melyik alkalmazás használja a Mac mikrofonját?",
+      "intro": [
+        "Amikor egy alkalmazás bekapcsolja a Mac mikrofonját, a menüsor jobb felső részén narancssárga pont jelenik meg. Addig látható, amíg a mikrofon használatban van.",
+        "A pont jelzi, hogy valami figyel, de azt nem, hogy mi. Így találhatja meg az alkalmazást, állíthatja le, és érheti el, hogy egyetlen alkalmazás se hallja, amikor nem szeretné."
+      ],
+      "native": {
+        "title": "Ellenőrzés csak a macOS-szel",
+        "items": [
+          "Kattintson a narancssárga pontra. A Vezérlőközpont része, és megmutatja, melyik alkalmazás használja éppen a mikrofonját.",
+          "A zöld pont azt jelzi, hogy egy alkalmazás a kamerát használja.",
+          "Ha végleg le szeretne tiltani egy alkalmazást, nyissa meg a Rendszerbeállításokat, majd az Adatvédelem és biztonság, azon belül a Mikrofon részt, és kapcsolja ki. Ez a lista azt mutatja, mely alkalmazások használhatják a mikrofont, nem azt, hogy melyik használja most.",
+          "Ha a pont hívás után is megmarad, lehet, hogy egy böngészőlap vagy egy hívásalkalmazás még használja a mikrofont. Zárja be a lapot, vagy lépjen ki az alkalmazásból."
+        ]
+      },
+      "steps_title": "Nézze meg és némítson a Muffle-lel",
+      "steps": [
+        "Telepítse a Muffle-t, és kattintson az ikonjára a menüsoron.",
+        "A panel tetején látható, melyik alkalmazásnál van a mikrofonja, például „A Google Chrome használja a mikrofont”, élő szintjelzővel együtt.",
+        "A némításhoz nyomja meg a Control-Option-M billentyűkombinációt. A Muffle magát a mikrofont kapcsolja ki, így az az alkalmazás és az összes többi is csak csendet hall.",
+        "Kapcsolja be ezt a beállítást: „Némítás a képernyő zárolásakor”. Így a mikrofonja soha nem marad nyitva, amíg nincs a gépnél."
+      ],
+      "tips": [
+        "Hívások közben a Muffle is csendes kapcsolatot tart a mikrofonnal, hogy fogadja az AirPods megnyomását. Semmi sem kerül rögzítésre, és a kapcsolat a hívással együtt véget ér.",
+        "A Muffle ikonja piros, amíg a mikrofon ki van kapcsolva, bármelyik alkalmazásban is van."
+      ],
+      "faq": [
+        {
+          "q": "Mit jelent a narancssárga pont a Macemen?",
+          "a": "Egy alkalmazás használja a mikrofonját. Kattintson a pontra, és meglátja, melyik."
+        },
+        {
+          "q": "Hogyan érhetem el, hogy egyszerre egyik alkalmazás se halljon?",
+          "a": "Némítsa magát a mikrofont. A Muffle-ben egy billentyűparancs vagy az AirPods megnyomása minden mikrofont kikapcsol, amíg vissza nem kapcsolja őket."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Hogyan kapcsolható ki a MacBook beépített mikrofonja?",
+      "description": "A macOS-ben nincs kapcsoló a beépített mikrofonhoz. Mit tesznek valójában az egyes lehetőségek a bemeneti hangerőtől a lecsukott fedélig, és hogyan némíthat egyszerre minden mikrofont.",
+      "h1": "Hogyan kapcsolja ki a MacBook beépített mikrofonját?",
+      "intro": [
+        "A macOS-ben nincs olyan beállítás, amely kikapcsolná a beépített mikrofont. Lehalkíthatja, letilthatja egyes alkalmazásoknál, vagy használhat másik mikrofont, de egyik sem valódi kikapcsoló.",
+        "Íme, mit tesznek valójában az egyes lehetőségek, és hogyan némíthatja egyetlen billentyűvel a beépített mikrofont és az összes többit."
+      ],
+      "native": {
+        "title": "Lehetőségei a macOS-ben",
+        "items": [
+          "Lehalkítás: nyissa meg a Rendszerbeállításokat, majd a Hang és a Bemenet részt, válassza ki a MacBook mikrofonját, és húzza a bemeneti hangerő csúszkáját teljesen balra. Ez egy szint, nem kapcsoló, és az alkalmazások újra felemelhetik.",
+          "Letiltás egy alkalmazásnál: a Rendszerbeállításokban nyissa meg az Adatvédelem és biztonság, majd a Mikrofon részt, és kapcsolja ki az alkalmazást. Ezután semmilyen mikrofont nem használhat.",
+          "Másik mikrofon használata: a hangbeállításokban válassza bemenetnek az AirPodsot vagy egy külső mikrofont. A rendszer alapértelmezett eszközét követő alkalmazások vele együtt váltanak.",
+          "A fedél lecsukása: az Apple chipes vagy T2 chipes MacBookokon a beépített mikrofon hardveresen leválik, amíg a fedél le van csukva."
+        ]
+      },
+      "steps_title": "Némítás minden alkalmazásban a Muffle-lel",
+      "steps": [
+        "Telepítse a Muffle-t, és engedélyezze a mikrofon használatát.",
+        "Nyomja meg a Control-Option-M billentyűkombinációt. A Muffle minden mikrofont némít, a beépítettet is, így minden alkalmazás csak csendet hall.",
+        "A menüsoron lévő ikon piros, amíg a mikrofon ki van kapcsolva. A bekapcsoláshoz nyomja meg újra a billentyűparancsot.",
+        "Kapcsolja be ezt a beállítást: „Minden hívás indítása némítva”. Így minden hívásba kikapcsolt mikrofonnal lép be."
+      ],
+      "tips": [
+        "Ha kilép a Muffle-ből, a mikrofon mindig újra bekapcsol.",
+        "Egyes mikrofonok a legalacsonyabb bemeneti szinten is felvesznek hangot. A némítás a mikrofon minden hangját leállítja."
+      ],
+      "faq": [
+        {
+          "q": "Kikapcsolható véglegesen a Mac beépített mikrofonja?",
+          "a": "macOS-beállítással nem. Minden alkalmazást letilthat az Adatvédelem és biztonság részben, vagy a Muffle-lel minden mikrofont némíthat. Némítva maradnak, amíg vissza nem kapcsolja őket, vagy ki nem lép az alkalmazásból."
+        },
+        {
+          "q": "Kikapcsol a mikrofon, ha lecsukom a MacBook fedelét?",
+          "a": "Igen. Az Apple chipes vagy T2 chipes MacBookokon a beépített mikrofon hardveresen leválik, amíg a fedél le van csukva. Az AirPods vagy egy külső mikrofon továbbra is működik."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Némítás a FaceTime-ban Macen: gomb, AirPods vagy billentyűparancs",
+      "description": "Némítsa magát egy FaceTime-hívásban a Macen a hívásablak gombjával, az AirPods megnyomásával vagy egy billentyűparanccsal, amely akkor is működik, ha a FaceTime a háttérben van.",
+      "h1": "Hogyan némíthatja magát a FaceTime-ban Macen?",
+      "intro": [
+        "A Mac FaceTime alkalmazásában a némítás gombja csak akkor jelenik meg, ha a mutatót a hívásablak fölé viszi. Ha hívás közben másik alkalmazásban dolgozik, előbb meg kell keresnie ezt az ablakot.",
+        "A Muffle olyan némítóbillentyűt ad, amely minden alkalmazásból működik, és szól, ha némítva beszél. Az AirPods megnyomása a FaceTime-ban ugyanúgy működik, mint eddig."
+      ],
+      "native": {
+        "title": "A FaceTime saját némítási módjai",
+        "items": [
+          "Vigye a mutatót a hívásablak fölé, és kattintson a némítás gombjára. A feloldáshoz kattintson újra. A többiek nem hallják Önt, de Ön továbbra is hallja őket.",
+          "AirPods Pro, AirPods 3 vagy újabb, illetve AirPods Max esetén hívás közben nyomja meg a szárat vagy a Digital Crownt. A FaceTime a macOS Sonomától kezdve támogatja a megnyomást.",
+          "A háttérzaj kiszűréséhez hívás közben kattintson a menüsoron a kamera vagy a mikrofon ikonjára, és a Mikrofonmód alatt válassza a Beszédhang izolálása lehetőséget."
+        ]
+      },
+      "steps_title": "A FaceTime némítása bármelyik alkalmazásból",
+      "steps": [
+        "Telepítse a Muffle-t, és engedélyezze a mikrofon használatát.",
+        "Indítsa el a FaceTime-hívást, vagy csatlakozzon hozzá.",
+        "A némításhoz nyomja meg a Control-Option-M billentyűkombinációt bármelyik alkalmazásban. A Muffle ikonja pirosra vált, a FaceTime pedig csak csendet hall.",
+        "A feloldáshoz nyomja meg újra, vagy némítva tartsa lenyomva a billentyűket, amíg beszél."
+      ],
+      "tips": [
+        "FaceTime-hívások közben az AirPods megnyomása a FaceTime-nál marad: a Muffle félreáll, és ezt a paneljén jelzi. A billentyűparancs és a menüsor ikonja ettől még némítja Önt.",
+        "Ha némítva kezd beszélni, a Muffle megjeleníti ezt az emlékeztetőt: „Némítva van”."
+      ],
+      "faq": [
+        {
+          "q": "Van billentyűparancs a FaceTime némítására Macen?",
+          "a": "Az Apple FaceTime-útmutatója csak a hívásablak némítás gombját írja le. A Muffle Control-Option-M billentyűparancsa a FaceTime-ban és minden más alkalmazásban is némítja Önt, akkor is, ha a FaceTime a háttérben van."
+        },
+        {
+          "q": "Némíthatom a FaceTime-ot AirPodsszal Macen?",
+          "a": "Igen. A macOS Sonomától kezdve hívás közben nyomja meg az AirPods szárát, vagy AirPods Maxen a Digital Crownt."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods és Discord Macen: mikrofon, hang és némítás",
+      "description": "Állítsa be az AirPodsot a Discordban a Macen, javítsa ki a tompa hangot, amikor bekapcsol a mikrofonja, és némítson egy megnyomással vagy egyetlen billentyűvel bármelyik alkalmazásból.",
+      "h1": "Hogyan használhatja az AirPodsot a Discorddal Macen?",
+      "intro": [
+        "Az AirPods működik a Discordban Macen, de két dolog sokakat meglep: a Discord továbbra is használhat egy másik mikrofont, és amint az AirPods mikrofonja bekapcsol, minden, amit hall, tompán szól.",
+        "Így állíthatja be, kaphatja vissza a teljes hangminőséget, és némíthat az AirPodsszal vagy egyetlen billentyűvel."
+      ],
+      "native": {
+        "title": "Az AirPods beállítása a Discordban",
+        "items": [
+          "Először csatlakoztassa az AirPodsot a Machez. Ha az iPhone-ról szól, válassza ki a Macen a Vezérlőközpontban vagy a Bluetooth-beállításokban.",
+          "A Discordban nyissa meg a Felhasználói beállításokat, majd a hang és videó részt, és válassza az AirPodsot bemeneti és kimeneti eszköznek.",
+          "Amíg az AirPods mikrofonja használatban van, a Bluetooth hívás módba kapcsolja, és a hang romlik. A teljes minőséghez válassza bemenetnek a Mac mikrofonját, kimenetnek pedig hagyja az AirPodsot.",
+          "A Discord saját némító billentyűparancsa Macen: Command-Shift-M."
+        ]
+      },
+      "steps_title": "A Discord némítása az AirPodsszal",
+      "steps": [
+        "Telepítse a Muffle-t, és engedélyezze a mikrofon használatát.",
+        "Csatlakozzon egy hangcsatornához a Discordban.",
+        "A némításhoz nyomja meg az AirPods szárát, vagy AirPods Maxen a Digital Crownt. A feloldáshoz nyomja meg újra.",
+        "Vagy nyomja meg a Control-Option-M billentyűkombinációt bármelyik alkalmazásban, és némítva tartsa lenyomva a billentyűket, amíg beszél."
+      ],
+      "tips": [
+        "Hagyja bekapcsolva ezt a beállítást: „A szobához legmegfelelőbb mikrofon javaslása”. Csendes szobában a Muffle a Mac mikrofonját javasolja, így az AirPods továbbra is teljes minőségben szól.",
+        "Rögzítse a mikrofon szintjét, hogy a Discord automatikus erősítése ne változtassa folyton."
+      ],
+      "faq": [
+        {
+          "q": "Miért szól rosszul a Discord AirPodsszal Macen?",
+          "a": "Amikor egy alkalmazás az AirPods mikrofonját használja, a Bluetooth gyengébb minőségű hívás módba kapcsolja. A teljes hangért használja bemenetként a Mac mikrofonját."
+        },
+        {
+          "q": "Némíthatom a Discordot az AirPods megnyomásával?",
+          "a": "Igen, a Muffle-lel. Hanghívás közben nyomja meg a szárat a némításhoz vagy a feloldáshoz, akkor is, ha a Discord a háttérben van."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "A Teams nem használja az AirPods mikrofonját Macen? A megoldás",
+      "description": "A Microsoft Teams nem hallja Önt az AirPodson keresztül a Macen? Ellenőrizze a kapcsolatot, a Teams eszközbeállításait és a mikrofonengedélyt, aztán némítson egy megnyomással.",
+      "h1": "A Teams nem használja az AirPods mikrofonját Macen?",
+      "intro": [
+        "Ha a Teams nem hallja Önt az AirPodson keresztül, az szinte mindig a három ok egyike: az AirPods másik eszközhöz csatlakozik, a Teamsben másik mikrofon van kiválasztva, vagy a Teams nem használhatja a mikrofont.",
+        "Így ellenőrizheti mindegyiket, és így némíthatja a Teamst az AirPodsszal, ha már minden működik."
+      ],
+      "native": {
+        "title": "Javítás lépésről lépésre",
+        "items": [
+          "Győződjön meg róla, hogy az AirPods a Machez csatlakozik, nem az iPhone-hoz. Válassza ki a Vezérlőközpontban vagy a Bluetooth-beállításokban.",
+          "A Teamsben nyissa meg a Beállításokat, majd az eszközök részt, és válassza mikrofonnak az AirPodsot. Ha nincs a listában, lépjen ki a Teamsből, és nyissa meg újra.",
+          "Nyissa meg a Rendszerbeállításokat, majd az Adatvédelem és biztonság, azon belül a Mikrofon részt, és ellenőrizze, hogy a Microsoft Teams be van-e kapcsolva.",
+          "A böngészőben futó Teamsnek ehelyett a böngésző engedélye kell. Engedélyezze a mikrofont, amikor a böngésző rákérdez."
+        ]
+      },
+      "steps_title": "A Teams némítása az AirPodsszal",
+      "steps": [
+        "Telepítse a Muffle-t, és engedélyezze a mikrofon használatát.",
+        "Csatlakozzon a Teams-értekezlethez csatlakoztatott AirPodsszal.",
+        "A némításhoz nyomja meg az AirPods szárát, vagy bármelyik alkalmazásban a Control-Option-M billentyűkombinációt. A menüsor ikonja pirosra vált.",
+        "A feloldáshoz nyomja meg újra. A Muffle panelje azt is mutatja, melyik mikrofon van használatban."
+      ],
+      "tips": [
+        "Ha az AirPods tompán szól az értekezleten, az a hívás módja, nem hiba. Ha a Mac mikrofonját használja bemenetként, visszatér a teljes minőség.",
+        "A Teams továbbra is bekapcsoltnak mutathatja a mikrofont, mert a Muffle magát a mikrofont némítja, nem a Teams gombját. Mindenki csendet hall, amíg a Muffle ikonja piros."
+      ],
+      "faq": [
+        {
+          "q": "Miért nem ismeri fel a Teams az AirPods mikrofonját Macen?",
+          "a": "Általában az AirPods másik eszközhöz csatlakozik, a Teamsben másik mikrofon van kiválasztva, vagy a Teamsnek nincs mikrofonengedélye. Ellenőrizze ezt a hármat, és indítsa újra a Teamst."
+        },
+        {
+          "q": "Az AirPods megnyomása némítja a Teamst?",
+          "a": "Ez a Teams verziójától függ, mert a Teams maga is kezelheti a megnyomást. A Muffle billentyűparancsa és menüsorikonja minden esetben némítja Önt."
+        }
+      ]
     }
   ],
   "support": {

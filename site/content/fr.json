@@ -986,6 +986,205 @@
           "a": "Non. L'isolement de la voix supprime les bruits de fond pendant que vous parlez. Couper le micro arrête tout son. Muffle coupe le micro lui-même, avec vos AirPods ou un raccourci, dans toutes les apps."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Quelle app utilise mon micro sur Mac ? Le point orange expliqué",
+      "description": "Un point orange dans la barre des menus signifie qu'une app utilise le micro de votre Mac. Voici comment savoir laquelle, l'arrêter et couper le micro pour toutes les apps.",
+      "h1": "Quelle app utilise votre micro sur Mac ?",
+      "intro": [
+        "Quand une app active le micro de votre Mac, un point orange apparaît en haut à droite de la barre des menus. Il reste affiché tant que le micro est utilisé.",
+        "Le point indique que quelque chose écoute, mais pas quoi. Voici comment trouver l'app, l'arrêter et vous assurer qu'aucune app ne vous entend quand vous ne le voulez pas."
+      ],
+      "native": {
+        "title": "Vérifier avec macOS seul",
+        "items": [
+          "Cliquez sur le point orange. Il fait partie du Centre de contrôle et indique quelle app utilise votre micro en ce moment.",
+          "Un point vert signifie qu'une app utilise la caméra.",
+          "Pour bloquer une app durablement, ouvrez Réglages Système, puis Confidentialité et sécurité, puis Micro, et désactivez-la. Cette liste montre les apps autorisées à utiliser le micro, pas celle qui l'utilise maintenant.",
+          "Si le point reste après un appel, un onglet de navigateur ou une app d'appel garde peut-être le micro. Fermez l'onglet ou quittez l'app."
+        ]
+      },
+      "steps_title": "Le voir et le couper avec Muffle",
+      "steps": [
+        "Installez Muffle et cliquez sur son icône dans la barre des menus.",
+        "Le haut du panneau indique l'app qui utilise votre micro, par exemple « Google Chrome utilise votre micro », avec un indicateur de niveau en direct.",
+        "Appuyez sur Contrôle-Option-M pour couper le micro. Muffle coupe le micro lui-même : cette app et toutes les autres n'entendent que le silence.",
+        "Activez « Couper le micro au verrouillage de l'écran » pour que votre micro ne reste jamais ouvert en votre absence."
+      ],
+      "tips": [
+        "Pendant les appels, Muffle garde aussi une connexion silencieuse au micro pour recevoir l'appui de vos AirPods. Rien n'est enregistré, et elle s'arrête avec l'appel.",
+        "L'icône de Muffle devient rouge tant que le micro est coupé, quelle que soit l'app ouverte."
+      ],
+      "faq": [
+        {
+          "q": "Que signifie le point orange sur mon Mac ?",
+          "a": "Une app utilise votre micro. Cliquez sur le point pour savoir laquelle."
+        },
+        {
+          "q": "Comment empêcher toutes les apps de m'entendre d'un coup ?",
+          "a": "Coupez le micro lui-même. Avec Muffle, un raccourci ou un appui sur les AirPods coupe tous les micros jusqu'à ce que vous le réactiviez."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Désactiver le micro intégré d'un MacBook : ce qui marche",
+      "description": "macOS n'a pas d'interrupteur pour le micro intégré. Voici ce que fait chaque option, du volume d'entrée au capot fermé, et comment couper tous les micros d'un coup.",
+      "h1": "Comment désactiver le micro intégré d'un MacBook",
+      "intro": [
+        "Aucun réglage de macOS n'éteint le micro intégré. Vous pouvez baisser son niveau, le bloquer pour certaines apps ou utiliser un autre micro, mais rien de tout cela n'est un vrai interrupteur.",
+        "Voici ce que fait vraiment chaque option, et comment couper le micro intégré, et tous les autres, avec une seule touche."
+      ],
+      "native": {
+        "title": "Vos options dans macOS",
+        "items": [
+          "Baisser le niveau : ouvrez Réglages Système, puis Son, puis Entrée, choisissez le micro du MacBook et faites glisser Volume d'entrée tout à gauche. C'est un niveau, pas un interrupteur, et les apps peuvent le remonter.",
+          "Le bloquer pour une app : dans Réglages Système, ouvrez Confidentialité et sécurité, puis Micro, et désactivez l'app. Elle ne peut alors plus utiliser aucun micro.",
+          "Utiliser un autre micro : choisissez des AirPods ou un micro externe comme entrée dans les réglages Son. Les apps qui suivent le choix du système basculent avec.",
+          "Fermer le capot : sur les MacBook avec puce Apple ou puce T2, le micro intégré est déconnecté physiquement tant que le capot est fermé."
+        ]
+      },
+      "steps_title": "Le couper dans toutes les apps avec Muffle",
+      "steps": [
+        "Installez Muffle et autorisez l'accès au micro.",
+        "Appuyez sur Contrôle-Option-M. Muffle coupe tous les micros, y compris le micro intégré : toutes les apps n'entendent que le silence.",
+        "L'icône de la barre des menus devient rouge tant que le micro est coupé. Appuyez de nouveau sur le raccourci pour le réactiver.",
+        "Activez « Couper le micro au début de chaque appel » pour rejoindre chaque appel micro coupé."
+      ],
+      "tips": [
+        "Quitter Muffle réactive toujours votre micro.",
+        "Certains micros captent encore du son au niveau d'entrée le plus bas. Couper le micro arrête tout son."
+      ],
+      "faq": [
+        {
+          "q": "Peut-on désactiver définitivement le micro intégré d'un Mac ?",
+          "a": "Pas avec un réglage de macOS. Vous pouvez bloquer chaque app dans Confidentialité et sécurité, ou couper tous les micros avec Muffle, qui reste coupé jusqu'à ce que vous le réactiviez ou quittiez l'app."
+        },
+        {
+          "q": "Fermer le capot du MacBook coupe-t-il le micro ?",
+          "a": "Oui. Sur les MacBook avec puce Apple ou puce T2, le micro intégré est déconnecté physiquement tant que le capot est fermé. Des AirPods ou un micro externe fonctionnent toujours."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Couper le micro dans FaceTime sur Mac : bouton, AirPods, raccourci",
+      "description": "Coupez votre micro pendant un appel FaceTime sur Mac avec le bouton de la fenêtre d'appel, un appui sur les AirPods ou un raccourci qui marche même FaceTime en arrière-plan.",
+      "h1": "Comment couper votre micro dans FaceTime sur Mac",
+      "intro": [
+        "Dans FaceTime sur Mac, le bouton de sourdine n'apparaît que lorsque vous placez le pointeur sur la fenêtre d'appel. Si vous travaillez dans une autre app pendant l'appel, il faut d'abord retrouver cette fenêtre.",
+        "Muffle vous donne une touche de sourdine qui fonctionne depuis n'importe quelle app, et vous prévient si vous parlez micro coupé. L'appui sur vos AirPods continue de fonctionner dans FaceTime comme avant."
+      ],
+      "native": {
+        "title": "Les moyens de FaceTime pour couper le micro",
+        "items": [
+          "Placez le pointeur sur la fenêtre d'appel et cliquez sur le bouton de sourdine. Cliquez de nouveau pour réactiver le micro. Les autres ne vous entendent plus, mais vous les entendez toujours.",
+          "Avec des AirPods Pro, des AirPods 3 ou ultérieurs, ou des AirPods Max, appuyez sur la tige ou sur la Digital Crown pendant l'appel. FaceTime prend en charge cet appui depuis macOS Sonoma.",
+          "Pour filtrer les bruits de fond, cliquez pendant l'appel sur l'icône de caméra ou de micro dans la barre des menus, puis choisissez Isolation de la voix dans Mode du micro."
+        ]
+      },
+      "steps_title": "Couper FaceTime depuis n'importe quelle app",
+      "steps": [
+        "Installez Muffle et autorisez l'accès au micro.",
+        "Lancez ou rejoignez votre appel FaceTime.",
+        "Appuyez sur Contrôle-Option-M depuis n'importe quelle app pour couper le micro. L'icône de Muffle devient rouge et FaceTime n'entend que le silence.",
+        "Appuyez de nouveau pour réactiver le micro, ou maintenez les touches micro coupé pour parler."
+      ],
+      "tips": [
+        "Pendant les appels FaceTime, l'appui sur les AirPods reste à FaceTime : Muffle s'efface et l'indique dans son panneau. Son raccourci et son icône dans la barre des menus coupent toujours votre micro.",
+        "Si vous parlez alors que le micro est coupé, Muffle affiche le rappel « Vous êtes en sourdine »."
+      ],
+      "faq": [
+        {
+          "q": "Existe-t-il un raccourci clavier pour couper FaceTime sur Mac ?",
+          "a": "Le guide FaceTime d'Apple ne décrit que le bouton de sourdine de la fenêtre d'appel. Le raccourci Contrôle-Option-M de Muffle coupe votre micro dans FaceTime et dans toutes les autres apps, même FaceTime en arrière-plan."
+        },
+        {
+          "q": "Peut-on couper FaceTime avec des AirPods sur Mac ?",
+          "a": "Oui. Depuis macOS Sonoma, appuyez sur la tige des AirPods, ou sur la Digital Crown des AirPods Max, pendant l'appel."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods et Discord sur Mac : micro, son et sourdine",
+      "description": "Configurez vos AirPods dans Discord sur Mac, corrigez le son étouffé quand leur micro s'active, et coupez le micro d'un appui ou d'une touche depuis n'importe quelle app.",
+      "h1": "Comment utiliser des AirPods avec Discord sur Mac",
+      "intro": [
+        "Les AirPods fonctionnent dans Discord sur Mac, mais deux choses surprennent souvent : Discord peut continuer d'utiliser un autre micro, et dès que le micro des AirPods est actif, tout ce que vous entendez devient étouffé.",
+        "Voici comment les configurer, retrouver un son de pleine qualité et couper le micro avec vos AirPods ou une seule touche."
+      ],
+      "native": {
+        "title": "Configurer les AirPods dans Discord",
+        "items": [
+          "Connectez d'abord les AirPods au Mac. S'ils sont connectés à votre iPhone, choisissez-les sur le Mac dans le Centre de contrôle ou dans les réglages Bluetooth.",
+          "Dans Discord, ouvrez les Paramètres utilisateur, puis Voix et vidéo, et choisissez les AirPods comme périphérique d'entrée et de sortie.",
+          "Tant que le micro des AirPods est utilisé, le Bluetooth les fait passer en mode appel et le son se dégrade. Pour une qualité maximale, choisissez le micro du Mac en entrée et gardez les AirPods en sortie.",
+          "Le raccourci de Discord pour couper le micro sur Mac est Commande-Maj-M."
+        ]
+      },
+      "steps_title": "Couper Discord avec vos AirPods",
+      "steps": [
+        "Installez Muffle et autorisez l'accès au micro.",
+        "Rejoignez un salon vocal Discord.",
+        "Appuyez sur la tige des AirPods, ou sur la Digital Crown des AirPods Max, pour couper le micro. Appuyez de nouveau pour le réactiver.",
+        "Ou appuyez sur Contrôle-Option-M depuis n'importe quelle app, et maintenez les touches micro coupé pour parler."
+      ],
+      "tips": [
+        "Laissez « Suggérer le meilleur micro pour la pièce » activé : dans une pièce calme, Muffle propose le micro de votre Mac, pour que les AirPods continuent de jouer en pleine qualité.",
+        "Verrouillez le niveau de votre micro pour que le gain automatique de Discord ne le modifie pas sans cesse."
+      ],
+      "faq": [
+        {
+          "q": "Pourquoi Discord sonne mal avec des AirPods sur Mac ?",
+          "a": "Quand une app utilise le micro des AirPods, le Bluetooth les fait passer dans un mode appel de moindre qualité. Utilisez le micro du Mac en entrée pour garder un son complet."
+        },
+        {
+          "q": "Peut-on couper Discord d'un appui sur les AirPods ?",
+          "a": "Oui, avec Muffle. Appuyez sur la tige pendant un appel vocal pour couper ou réactiver le micro, même Discord en arrière-plan."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Teams n'utilise pas le micro des AirPods sur Mac ? La solution",
+      "description": "Microsoft Teams sur Mac ne vous entend pas avec vos AirPods ? Vérifiez la connexion, les appareils dans Teams et l'accès au micro, puis coupez le micro d'un appui.",
+      "h1": "Teams n'utilise pas le micro de vos AirPods sur Mac ?",
+      "intro": [
+        "Quand Teams ne vous entend pas avec vos AirPods, la cause est presque toujours l'une de ces trois : les AirPods sont connectés à un autre appareil, Teams utilise un autre micro, ou Teams n'a pas le droit d'utiliser le micro.",
+        "Voici comment vérifier chaque point, puis couper Teams avec vos AirPods une fois que tout fonctionne."
+      ],
+      "native": {
+        "title": "Corriger étape par étape",
+        "items": [
+          "Vérifiez que les AirPods sont connectés au Mac et non à votre iPhone. Choisissez-les dans le Centre de contrôle ou dans les réglages Bluetooth.",
+          "Dans Teams, ouvrez Paramètres, puis Appareils, et choisissez les AirPods comme micro. S'ils n'apparaissent pas, quittez Teams et rouvrez-le.",
+          "Ouvrez Réglages Système, puis Confidentialité et sécurité, puis Micro, et vérifiez que Microsoft Teams est activé.",
+          "Teams dans un navigateur a besoin de l'autorisation du navigateur. Autorisez le micro quand le navigateur le demande."
+        ]
+      },
+      "steps_title": "Couper Teams avec vos AirPods",
+      "steps": [
+        "Installez Muffle et autorisez l'accès au micro.",
+        "Rejoignez votre réunion Teams avec les AirPods connectés.",
+        "Appuyez sur la tige des AirPods, ou sur Contrôle-Option-M depuis n'importe quelle app, pour couper le micro. L'icône de la barre des menus devient rouge.",
+        "Appuyez de nouveau pour le réactiver. Le panneau de Muffle indique aussi quel micro est utilisé."
+      ],
+      "tips": [
+        "Si les AirPods sonnent étouffés pendant la réunion, c'est leur mode appel, pas une panne. Utiliser le micro du Mac en entrée rend toute la qualité.",
+        "Teams peut encore afficher votre micro comme actif, car Muffle coupe le micro lui-même et non le bouton de Teams. Tout le monde entend le silence tant que l'icône de Muffle est rouge."
+      ],
+      "faq": [
+        {
+          "q": "Pourquoi Teams ne détecte pas le micro de mes AirPods sur Mac ?",
+          "a": "Le plus souvent, les AirPods sont connectés à un autre appareil, Teams utilise un autre micro ou n'a pas l'autorisation d'utiliser le micro. Vérifiez ces trois points, puis redémarrez Teams."
+        },
+        {
+          "q": "L'appui sur les AirPods coupe-t-il Teams ?",
+          "a": "Cela dépend de votre version de Teams, qui peut gérer l'appui elle-même. Le raccourci de Muffle et son icône dans la barre des menus coupent votre micro dans tous les cas."
+        }
+      ]
     }
   ],
   "support": {

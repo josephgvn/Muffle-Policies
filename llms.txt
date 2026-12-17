@@ -15,7 +15,7 @@ Muffle is made by an independent developer and sold on the Mac App Store. It nee
 - Requires: macOS 14 Sonoma or later
 - Price: Free to download. Every feature is free for 3 days, then a one-time purchase of US$9.99 (United States price). No subscription.
 - First released: October 7, 2026
-- Current version: 1.0
+- Current version: 1.1
 - Languages: 34
 - Download size: About 2 MB
 - Category: Utilities
@@ -68,6 +68,11 @@ Muffle is made by an independent developer and sold on the Mac App Store. It nee
 - [Get a “You're Muted” Reminder in Every App on Mac](https://muffle.spendryapp.com/guides/youre-muted-reminder/): Talking while muted? Muffle notices and shows a “You're muted” reminder in Google Meet, Zoom, Teams, Slack and every other app on your Mac.
 - [Why AirPods Sound Worse in Mac Calls, and the Fix](https://muffle.spendryapp.com/guides/airpods-sound-quality-mac-calls/): AirPods switch to a low-quality call mode when a Mac call uses their mic. Here's why, and how to keep full quality in Meet, Zoom and Teams.
 - [How to Turn On Voice Isolation on a Mac](https://muffle.spendryapp.com/guides/voice-isolation-mac/): Turn on Voice Isolation on your Mac to cut background noise in FaceTime, Zoom, Google Meet and other calls. Where the Mic Mode menu is and what each mode does.
+- [Which App Is Using My Mic on Mac? The Orange Dot Explained](https://muffle.spendryapp.com/guides/which-app-is-using-microphone-mac/): An orange dot in the menu bar means an app is using your Mac's microphone. Here's how to see which app it is, stop it, and mute your mic for every app.
+- [How to Turn Off the Built-In Microphone on a MacBook](https://muffle.spendryapp.com/guides/turn-off-built-in-microphone-mac/): macOS has no off switch for the built-in mic. Here's what each option really does, from input volume to closing the lid, and how to mute every mic at once.
+- [How to Mute FaceTime on Mac: Button, AirPods or Shortcut](https://muffle.spendryapp.com/guides/mute-facetime-on-mac/): Mute yourself in a FaceTime call on your Mac with the call window's button, an AirPods press, or one shortcut that works while FaceTime is in the background.
+- [How to Use AirPods with Discord on Mac: Mic, Sound and Mute](https://muffle.spendryapp.com/guides/airpods-discord-mac/): Set up AirPods in Discord on your Mac, fix the flat sound when their mic turns on, and mute with a press or one key from any app.
+- [Teams Not Using Your AirPods Mic on Mac? How to Fix It](https://muffle.spendryapp.com/guides/teams-airpods-microphone-mac/): Microsoft Teams on your Mac not hearing you through AirPods? Check the connection, Teams' device settings and the mic permission, then mute with a press.
 
 ## More
 - [About Muffle](https://muffleapp.com/about/): What Muffle is, what it costs, what it needs and who makes it, with short descriptions, a fact sheet and images for anyone writing about it.

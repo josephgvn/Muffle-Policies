@@ -986,6 +986,205 @@
           "a": "Nej. Röstisolering tar bort bakgrundsljud medan du pratar. Att stänga av mikrofonen stoppar allt ljud från den. Muffle stänger av själva mikrofonen med dina AirPods eller ett kortkommando, i alla appar."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Vilken app använder mikrofonen på Macen? Den orange pricken",
+      "description": "En orange prick i menyraden betyder att en app använder Macens mikrofon. Så ser du vilken, stoppar den och stänger av mikrofonen för alla appar.",
+      "h1": "Vilken app använder mikrofonen på din Mac?",
+      "intro": [
+        "När en app slår på Macens mikrofon visas en orange prick längst upp till höger i menyraden. Den finns kvar så länge mikrofonen används.",
+        "Pricken säger att något lyssnar, men inte vad. Så hittar du appen, stoppar den och ser till att ingen app hör dig när du inte vill."
+      ],
+      "native": {
+        "title": "Kontrollera med bara macOS",
+        "items": [
+          "Klicka på den orange pricken. Den hör till Kontrollcenter och visar vilken app som använder mikrofonen just nu.",
+          "En grön prick betyder att en app använder kameran.",
+          "Vill du stoppa en app för gott öppnar du Systeminställningar, sedan Integritet och säkerhet, sedan Mikrofon, och stänger av den. Listan visar vilka appar som får använda mikrofonen, inte vilken som använder den nu.",
+          "Finns pricken kvar efter ett samtal kan en webbläsarflik eller en samtalsapp fortfarande ha mikrofonen. Stäng fliken eller avsluta appen."
+        ]
+      },
+      "steps_title": "Se den och stäng av med Muffle",
+      "steps": [
+        "Installera Muffle och klicka på symbolen i menyraden.",
+        "Högst upp i panelen står vilken app som har din mikrofon, till exempel ”Google Chrome använder din mikrofon”, med en nivåmätare i realtid.",
+        "Tryck på Control-Alternativ-M för att stänga av mikrofonen. Muffle stänger av själva mikrofonen, så den appen och alla andra hör bara tystnad.",
+        "Slå på ”Stäng av när skärmen låses” så att mikrofonen aldrig står öppen när du är borta."
+      ],
+      "tips": [
+        "Under samtal håller Muffle också en tyst anslutning till mikrofonen för att ta emot tryckningen på dina AirPods. Inget spelas in och den avslutas med samtalet.",
+        "Muffle-symbolen blir röd så länge mikrofonen är avstängd, oavsett vilken app du är i."
+      ],
+      "faq": [
+        {
+          "q": "Vad betyder den orange pricken på min Mac?",
+          "a": "En app använder din mikrofon. Klicka på pricken för att se vilken."
+        },
+        {
+          "q": "Hur hindrar jag alla appar från att höra mig på en gång?",
+          "a": "Stäng av själva mikrofonen. Med Muffle stänger ett kortkommando eller en tryckning på AirPods av alla mikrofoner tills du slår på dem igen."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Så stänger du av den inbyggda mikrofonen på en MacBook",
+      "description": "macOS har ingen av-knapp för den inbyggda mikrofonen. Vad varje alternativ egentligen gör, från ingångsvolym till stängt lock, och hur du stänger av alla mikrofoner.",
+      "h1": "Så stänger du av den inbyggda mikrofonen på en MacBook",
+      "intro": [
+        "Det finns ingen inställning i macOS som stänger av den inbyggda mikrofonen. Du kan sänka den, blockera den för enskilda appar eller använda en annan mikrofon, men inget av det är en riktig av-knapp.",
+        "Så fungerar varje alternativ egentligen, och så stänger du av den inbyggda mikrofonen, och alla andra, med en enda tangent."
+      ],
+      "native": {
+        "title": "Dina alternativ i macOS",
+        "items": [
+          "Sänk den: öppna Systeminställningar, sedan Ljud och Ljud in, välj MacBookens mikrofon och dra ingångsvolymen helt till vänster. Det är en nivå, ingen strömbrytare, och appar kan höja den igen.",
+          "Blockera den för en app: öppna Integritet och säkerhet i Systeminställningar, sedan Mikrofon, och stäng av appen. Den kan då inte använda någon mikrofon alls.",
+          "Använd en annan mikrofon: välj AirPods eller en extern mikrofon som ingång i ljudinställningarna. Appar som följer systemets standard byter med.",
+          "Stäng locket: på MacBook-datorer med Apple Silicon eller T2-chip kopplas den inbyggda mikrofonen bort i hårdvaran när locket är stängt."
+        ]
+      },
+      "steps_title": "Stäng av den i alla appar med Muffle",
+      "steps": [
+        "Installera Muffle och tillåt mikrofonåtkomst.",
+        "Tryck på Control-Alternativ-M. Muffle stänger av alla mikrofoner, även den inbyggda, så alla appar hör bara tystnad.",
+        "Symbolen i menyraden blir röd så länge mikrofonen är avstängd. Tryck på kortkommandot igen för att slå på den.",
+        "Slå på ”Starta alla samtal avstängda” för att gå med i varje samtal med mikrofonen avstängd."
+      ],
+      "tips": [
+        "När du avslutar Muffle slås mikrofonen alltid på igen.",
+        "Vissa mikrofoner tar upp ljud även på lägsta ingångsvolym. Att stänga av mikrofonen stoppar allt ljud."
+      ],
+      "faq": [
+        {
+          "q": "Kan jag stänga av den inbyggda mikrofonen på en Mac för gott?",
+          "a": "Inte med en inställning i macOS. Du kan blockera varje app i Integritet och säkerhet, eller stänga av alla mikrofoner med Muffle, som förblir avstängda tills du slår på dem eller avslutar appen."
+        },
+        {
+          "q": "Stängs mikrofonen av när jag fäller ner locket på MacBooken?",
+          "a": "Ja. På MacBook-datorer med Apple Silicon eller T2-chip kopplas den inbyggda mikrofonen bort i hårdvaran när locket är stängt. AirPods eller en extern mikrofon fungerar fortfarande."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Stäng av mikrofonen i FaceTime på Mac: tre sätt",
+      "description": "Stäng av mikrofonen i ett FaceTime-samtal på din Mac med knappen i samtalsfönstret, en tryckning på AirPods eller ett kortkommando som fungerar när FaceTime ligger i bakgrunden.",
+      "h1": "Så stänger du av mikrofonen i FaceTime på en Mac",
+      "intro": [
+        "I FaceTime på Mac visas knappen för att stänga av mikrofonen först när du för pekaren över samtalsfönstret. Arbetar du i en annan app under samtalet måste du först hitta fönstret.",
+        "Muffle ger dig en tangent som stänger av mikrofonen från alla appar och påminner dig om du pratar med mikrofonen avstängd. Tryckningen på dina AirPods fungerar i FaceTime precis som förut."
+      ],
+      "native": {
+        "title": "FaceTimes egna sätt",
+        "items": [
+          "För pekaren över samtalsfönstret och klicka på knappen för att stänga av mikrofonen. Klicka igen för att slå på den. De andra hör dig inte, men du hör dem.",
+          "Med AirPods Pro, AirPods 3 eller senare eller AirPods Max trycker du på skaftet eller Digital Crown under samtalet. FaceTime stöder tryckningen från macOS Sonoma.",
+          "För att filtrera bort bakgrundsljud klickar du under samtalet på kamera- eller mikrofonsymbolen i menyraden och väljer Röstisolering under Mikrofonläge."
+        ]
+      },
+      "steps_title": "Stäng av FaceTime från vilken app som helst",
+      "steps": [
+        "Installera Muffle och tillåt mikrofonåtkomst.",
+        "Starta eller gå med i ditt FaceTime-samtal.",
+        "Tryck på Control-Alternativ-M i valfri app för att stänga av mikrofonen. Muffle-symbolen blir röd och FaceTime hör bara tystnad.",
+        "Tryck igen för att slå på den, eller håll ned tangenterna när mikrofonen är avstängd för att prata."
+      ],
+      "tips": [
+        "Under FaceTime-samtal stannar tryckningen på AirPods hos FaceTime: Muffle kliver åt sidan och visar det i sin panel. Kortkommandot och symbolen i menyraden stänger ändå av mikrofonen.",
+        "Om du börjar prata med mikrofonen avstängd visar Muffle påminnelsen ”Du är avstängd”."
+      ],
+      "faq": [
+        {
+          "q": "Finns det ett kortkommando för att stänga av FaceTime på en Mac?",
+          "a": "Apples guide till FaceTime beskriver bara knappen i samtalsfönstret. Med Control-Alternativ-M stänger Muffle av mikrofonen i FaceTime och alla andra appar, även när FaceTime ligger i bakgrunden."
+        },
+        {
+          "q": "Kan jag stänga av FaceTime med AirPods på en Mac?",
+          "a": "Ja. Från macOS Sonoma trycker du på AirPods-skaftet, eller på Digital Crown på AirPods Max, under samtalet."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods med Discord på Mac: mikrofon, ljud och avstängning",
+      "description": "Ställ in AirPods i Discord på din Mac, åtgärda det dova ljudet när deras mikrofon slås på och stäng av mikrofonen med en tryckning eller en tangent från alla appar.",
+      "h1": "Så använder du AirPods med Discord på en Mac",
+      "intro": [
+        "AirPods fungerar i Discord på Mac, men två saker överraskar många: Discord kan fortsätta använda en annan mikrofon, och så fort AirPods-mikrofonen är på låter allt du hör dovt.",
+        "Så ställer du in dem, får tillbaka full ljudkvalitet och stänger av mikrofonen med dina AirPods eller en tangent."
+      ],
+      "native": {
+        "title": "Ställ in AirPods i Discord",
+        "items": [
+          "Anslut först AirPods till din Mac. Spelar de från din iPhone väljer du dem på Macen i Kontrollcenter eller i Bluetooth-inställningarna.",
+          "Öppna Användarinställningar i Discord, sedan Röst och video, och välj AirPods som in- och utenhet.",
+          "Så länge AirPods-mikrofonen används växlar Bluetooth dem till samtalsläge och ljudet blir sämre. För full kvalitet väljer du Macens mikrofon som ingång och behåller AirPods som utgång.",
+          "Discords eget kortkommando för att stänga av mikrofonen på Mac är Kommando-Skift-M."
+        ]
+      },
+      "steps_title": "Stäng av Discord med dina AirPods",
+      "steps": [
+        "Installera Muffle och tillåt mikrofonåtkomst.",
+        "Gå med i en röstkanal i Discord.",
+        "Tryck på AirPods-skaftet, eller på Digital Crown på AirPods Max, för att stänga av mikrofonen. Tryck igen för att slå på den.",
+        "Eller tryck på Control-Alternativ-M i valfri app och håll ned tangenterna när mikrofonen är avstängd för att prata."
+      ],
+      "tips": [
+        "Låt ”Föreslå bästa mikrofonen för rummet” vara på: i ett tyst rum föreslår Muffle Macens mikrofon, så att AirPods fortsätter spela med full kvalitet.",
+        "Lås mikrofonnivån så att Discords automatiska förstärkning inte hela tiden ändrar den."
+      ],
+      "faq": [
+        {
+          "q": "Varför låter Discord dåligt med AirPods på Mac?",
+          "a": "När en app använder AirPods-mikrofonen växlar Bluetooth dem till ett samtalsläge med lägre kvalitet. Använd Macens mikrofon som ingång för att behålla fullt ljud."
+        },
+        {
+          "q": "Kan jag stänga av Discord med en tryckning på AirPods?",
+          "a": "Ja, med Muffle. Tryck på skaftet under ett röstsamtal för att stänga av eller slå på mikrofonen, även när Discord ligger i bakgrunden."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Använder Teams inte AirPods-mikrofonen på Mac? Så löser du det",
+      "description": "Hör Microsoft Teams på din Mac dig inte via AirPods? Kontrollera anslutningen, enheterna i Teams och mikrofonbehörigheten, och stäng sedan av med en tryckning.",
+      "h1": "Använder Teams inte mikrofonen i dina AirPods på Mac?",
+      "intro": [
+        "När Teams inte hör dig via dina AirPods beror det nästan alltid på en av tre saker: AirPods är anslutna till en annan enhet, Teams är inställt på en annan mikrofon eller Teams får inte använda mikrofonen.",
+        "Så kontrollerar du varje punkt, och så stänger du av Teams med dina AirPods när det fungerar."
+      ],
+      "native": {
+        "title": "Lös det steg för steg",
+        "items": [
+          "Se till att AirPods är anslutna till Macen och inte till din iPhone. Välj dem i Kontrollcenter eller i Bluetooth-inställningarna.",
+          "Öppna Inställningar i Teams, sedan Enheter, och välj AirPods som mikrofon. Om de inte finns i listan avslutar du Teams och öppnar det igen.",
+          "Öppna Systeminställningar, sedan Integritet och säkerhet, sedan Mikrofon, och kontrollera att Microsoft Teams är på.",
+          "Teams i en webbläsare behöver i stället webbläsarens tillstånd. Tillåt mikrofonen när webbläsaren frågar."
+        ]
+      },
+      "steps_title": "Stäng av Teams med dina AirPods",
+      "steps": [
+        "Installera Muffle och tillåt mikrofonåtkomst.",
+        "Gå med i ditt Teams-möte med AirPods anslutna.",
+        "Tryck på AirPods-skaftet, eller på Control-Alternativ-M i valfri app, för att stänga av mikrofonen. Symbolen i menyraden blir röd.",
+        "Tryck igen för att slå på den. Muffle-panelen visar också vilken mikrofon som används."
+      ],
+      "tips": [
+        "Låter AirPods dovt i mötet är det deras samtalsläge, inte ett fel. Med Macens mikrofon som ingång kommer full kvalitet tillbaka.",
+        "Teams kan fortfarande visa mikrofonen som på, eftersom Muffle stänger av själva mikrofonen och inte knappen i Teams. Alla hör tystnad så länge Muffle-symbolen är röd."
+      ],
+      "faq": [
+        {
+          "q": "Varför hittar Teams inte mikrofonen i mina AirPods på Mac?",
+          "a": "Oftast är AirPods anslutna till en annan enhet, Teams är inställt på en annan mikrofon eller Teams saknar mikrofonbehörighet. Kontrollera de tre punkterna och starta om Teams."
+        },
+        {
+          "q": "Stänger en tryckning på AirPods av Teams?",
+          "a": "Det beror på din version av Teams, eftersom Teams kan ta hand om tryckningen själv. Kortkommandot och menyradssymbolen i Muffle stänger av mikrofonen i alla lägen."
+        }
+      ]
     }
   ],
   "support": {

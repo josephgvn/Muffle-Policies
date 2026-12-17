@@ -986,6 +986,205 @@
           "a": "Hayır. Ses İzolasyonu sen konuşurken arka plan gürültüsünü temizler. Susturma ise mikrofonundan gelen tüm sesi keser. Muffle, AirPods'unla ya da tek kısayolla her uygulamada mikrofonun kendisini susturur."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Mac'te mikrofonu hangi uygulama kullanıyor? Turuncu nokta",
+      "description": "Menü çubuğundaki turuncu nokta, bir uygulamanın Mac'inin mikrofonunu kullandığı anlamına gelir. Hangi uygulama olduğunu nasıl göreceğin, onu nasıl durduracağın ve mikrofonu tüm uygulamalarda nasıl susturacağın burada.",
+      "h1": "Mac'inde mikrofonu hangi uygulama kullanıyor?",
+      "intro": [
+        "Bir uygulama Mac'inin mikrofonunu açtığında menü çubuğunun sağ üstünde turuncu bir nokta belirir. Mikrofon kullanımda olduğu sürece orada kalır.",
+        "Nokta bir şeyin dinlediğini söyler ama neyin dinlediğini söylemez. Uygulamayı bulmanın, durdurmanın ve istemediğin anda hiçbir uygulamanın seni duymamasını sağlamanın yolu burada."
+      ],
+      "native": {
+        "title": "Yalnızca macOS ile kontrol et",
+        "items": [
+          "Turuncu noktaya tıkla. Nokta Denetim Merkezi'nin bir parçasıdır ve mikrofonunu şu anda hangi uygulamanın kullandığını gösterir.",
+          "Yeşil nokta, bir uygulamanın kamerayı kullandığı anlamına gelir.",
+          "Bir uygulamayı kalıcı olarak durdurmak için Sistem Ayarları'nı, ardından Gizlilik ve Güvenlik'i ve Mikrofon'u aç ve uygulamayı kapat. Bu liste mikrofonu hangi uygulamaların kullanabileceğini gösterir, şu anda hangisinin kullandığını değil.",
+          "Nokta bir görüşmeden sonra da kalıyorsa mikrofon hâlâ bir tarayıcı sekmesinde ya da bir görüşme uygulamasında olabilir. Sekmeyi kapat ya da uygulamadan çık."
+        ]
+      },
+      "steps_title": "Muffle ile gör ve sustur",
+      "steps": [
+        "Muffle'ı yükle ve menü çubuğundaki simgesine tıkla.",
+        "Panelin üst kısmında mikrofonunu hangi uygulamanın kullandığı, örneğin “Google Chrome mikrofonunu kullanıyor”, canlı bir ses seviyesi göstergesiyle birlikte yazar.",
+        "Susturmak için Control-Option-M kısayoluna bas. Muffle mikrofonun kendisini kapatır, böylece o uygulama da diğer tüm uygulamalar da yalnızca sessizlik duyar.",
+        "“Ekran kilitlenince sustur” ayarını aç, böylece sen yokken mikrofonun asla açık kalmaz."
+      ],
+      "tips": [
+        "Görüşmeler sırasında Muffle da AirPods basışını alabilmek için mikrofonla sessiz bir bağlantı tutar. Hiçbir şey kaydedilmez ve bağlantı görüşmeyle birlikte kapanır.",
+        "Mikrofon kapalı olduğu sürece hangi uygulamada olursan ol Muffle simgesi kırmızıdır."
+      ],
+      "faq": [
+        {
+          "q": "Mac'imdeki turuncu nokta ne anlama geliyor?",
+          "a": "Bir uygulama mikrofonunu kullanıyor. Hangisi olduğunu görmek için noktaya tıkla."
+        },
+        {
+          "q": "Tüm uygulamaların beni duymasını aynı anda nasıl engellerim?",
+          "a": "Mikrofonun kendisini sustur. Muffle'da tek bir kısayol ya da AirPods'a bir basış, sen tekrar açana kadar tüm mikrofonları kapatır."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "MacBook'un dahili mikrofonu nasıl kapatılır?",
+      "description": "macOS'te dahili mikrofon için bir kapatma düğmesi yok. Giriş ses yüksekliğinden kapağı kapatmaya kadar her seçeneğin gerçekte ne yaptığı ve tüm mikrofonları tek seferde susturmanın yolu.",
+      "h1": "MacBook'un dahili mikrofonu nasıl kapatılır?",
+      "intro": [
+        "macOS'te dahili mikrofonu kapatan bir ayar yok. Sesini kısabilir, belirli uygulamalar için engelleyebilir ya da başka bir mikrofon kullanabilirsin ama bunların hiçbiri gerçek bir kapatma düğmesi değil.",
+        "Her seçeneğin gerçekte ne yaptığı ve dahili mikrofonu, diğer tüm mikrofonlarla birlikte, tek tuşla nasıl susturacağın burada."
+      ],
+      "native": {
+        "title": "macOS'teki seçeneklerin",
+        "items": [
+          "Sesini kıs: Sistem Ayarları'nı, ardından Ses'i ve Giriş'i aç, MacBook mikrofonunu seç ve Giriş ses yüksekliği sürgüsünü en sola çek. Bu bir seviye, düğme değil ve uygulamalar onu tekrar yükseltebilir.",
+          "Tek bir uygulama için engelle: Sistem Ayarları'nda Gizlilik ve Güvenlik'i, ardından Mikrofon'u aç ve uygulamayı kapat. Artık hiçbir mikrofonu kullanamaz.",
+          "Başka bir mikrofon kullan: Ses ayarlarında giriş olarak AirPods'u ya da harici bir mikrofonu seç. Sistemin varsayılan aygıtını kullanan uygulamalar da onunla birlikte geçer.",
+          "Kapağı kapat: Apple çipli ya da T2 çipli MacBook'larda kapak kapalıyken dahili mikrofonun bağlantısı donanım düzeyinde kesilir."
+        ]
+      },
+      "steps_title": "Muffle ile tüm uygulamalarda sustur",
+      "steps": [
+        "Muffle'ı yükle ve mikrofon erişimine izin ver.",
+        "Control-Option-M kısayoluna bas. Muffle dahili mikrofon da dahil tüm mikrofonları susturur, böylece tüm uygulamalar yalnızca sessizlik duyar.",
+        "Mikrofon kapalı olduğu sürece menü çubuğundaki simge kırmızıdır. Açmak için kısayola tekrar bas.",
+        "Her görüşmeye mikrofon kapalı katılmak için “Her görüşmeye sessiz başla” ayarını aç."
+      ],
+      "tips": [
+        "Muffle'dan çıktığında mikrofonun her zaman yeniden açılır.",
+        "Bazı mikrofonlar en düşük giriş seviyesinde bile ses alır. Susturmak mikrofondan gelen tüm sesi durdurur."
+      ],
+      "faq": [
+        {
+          "q": "Mac'in dahili mikrofonu kalıcı olarak devre dışı bırakılabilir mi?",
+          "a": "macOS'teki bir ayarla bırakılamaz. Her uygulamayı Gizlilik ve Güvenlik'te engelleyebilir ya da Muffle ile tüm mikrofonları susturabilirsin. Sen açana ya da uygulamadan çıkana kadar susturulmuş kalırlar."
+        },
+        {
+          "q": "MacBook'un kapağını kapatınca mikrofon kapanır mı?",
+          "a": "Evet. Apple çipli ya da T2 çipli MacBook'larda kapak kapalıyken dahili mikrofonun bağlantısı donanım düzeyinde kesilir. AirPods ya da harici bir mikrofon çalışmaya devam eder."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Mac'te FaceTime'da sesini kapat: düğme, AirPods ya da kısayol",
+      "description": "Mac'te bir FaceTime görüşmesinde kendini görüşme penceresindeki düğmeyle, AirPods'a basarak ya da FaceTime arka plandayken bile çalışan bir kısayolla sustur.",
+      "h1": "Mac'te FaceTime'da kendini nasıl susturursun?",
+      "intro": [
+        "Mac'teki FaceTime'da susturma düğmesi ancak imleci görüşme penceresinin üzerine getirdiğinde görünür. Görüşme sırasında başka bir uygulamada çalışıyorsan önce o pencereyi bulman gerekir.",
+        "Muffle sana her uygulamadan çalışan bir susturma tuşu verir ve sessizdeyken konuşursan seni uyarır. AirPods'a basmak FaceTime'da eskisi gibi çalışmaya devam eder."
+      ],
+      "native": {
+        "title": "FaceTime'ın kendi susturma yolları",
+        "items": [
+          "İmleci görüşme penceresinin üzerine getir ve susturma düğmesine tıkla. Sesini açmak için tekrar tıkla. Diğerleri seni duymaz ama sen onları duymaya devam edersin.",
+          "AirPods Pro, AirPods 3 ya da sonrası veya AirPods Max ile görüşme sırasında sapa ya da Digital Crown'a bas. FaceTime bu basışı macOS Sonoma'dan itibaren destekler.",
+          "Arka plan gürültüsünü süzmek için görüşme sırasında menü çubuğundaki kamera ya da mikrofon simgesine tıkla ve Mikrofon Modu'ndan Ses İzolasyonu'nu seç."
+        ]
+      },
+      "steps_title": "FaceTime'ı her uygulamadan sustur",
+      "steps": [
+        "Muffle'ı yükle ve mikrofon erişimine izin ver.",
+        "FaceTime görüşmeni başlat ya da görüşmeye katıl.",
+        "Susturmak için herhangi bir uygulamada Control-Option-M kısayoluna bas. Muffle simgesi kırmızıya döner ve FaceTime yalnızca sessizlik duyar.",
+        "Sesi açmak için tekrar bas ya da sessizdeyken konuşmak için tuşları basılı tut."
+      ],
+      "tips": [
+        "FaceTime görüşmelerinde AirPods basışı FaceTime'da kalır: Muffle kenara çekilir ve bunu panelinde gösterir. Kısayolu ve menü çubuğu simgesi seni yine de susturur.",
+        "Sessizdeyken konuşmaya başlarsan Muffle “Sessizdesin” uyarısını gösterir."
+      ],
+      "faq": [
+        {
+          "q": "Mac'te FaceTime'ı susturmak için bir klavye kısayolu var mı?",
+          "a": "Apple'ın FaceTime kılavuzu yalnızca görüşme penceresindeki susturma düğmesini anlatır. Muffle'ın Control-Option-M kısayolu, FaceTime arka plandayken bile seni FaceTime'da ve diğer tüm uygulamalarda susturur."
+        },
+        {
+          "q": "Mac'te FaceTime'ı AirPods ile susturabilir miyim?",
+          "a": "Evet. macOS Sonoma ve sonrasında görüşme sırasında AirPods sapına ya da AirPods Max'te Digital Crown'a bas."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "Mac'te AirPods ile Discord: mikrofon, ses ve susturma",
+      "description": "Mac'te Discord'da AirPods'u kur, mikrofonu açılınca boğuklaşan sesi düzelt ve herhangi bir uygulamadan tek basışla ya da tek tuşla kendini sustur.",
+      "h1": "Mac'te AirPods'u Discord ile nasıl kullanırsın?",
+      "intro": [
+        "AirPods Mac'te Discord'da çalışır ama iki şey birçok kişiyi şaşırtır: Discord başka bir mikrofonu kullanmaya devam edebilir ve AirPods mikrofonu açılır açılmaz duyduğun her şey boğuklaşır.",
+        "Onları nasıl kuracağın, tam ses kalitesini nasıl geri alacağın ve AirPods'la ya da tek tuşla nasıl susturacağın burada."
+      ],
+      "native": {
+        "title": "Discord'da AirPods'u kur",
+        "items": [
+          "Önce AirPods'u Mac'ine bağla. iPhone'dan çalıyorlarsa Mac'te Denetim Merkezi'nden ya da Bluetooth ayarlarından seç.",
+          "Discord'da Kullanıcı Ayarları'nı, ardından ses ve görüntü bölümünü aç ve AirPods'u giriş ve çıkış aygıtı olarak seç.",
+          "AirPods mikrofonu kullanımdayken Bluetooth onları görüşme moduna geçirir ve ses kötüleşir. Tam kalite için girişte Mac'inin mikrofonunu seç, çıkışta AirPods'u bırak.",
+          "Discord'un Mac'teki kendi susturma kısayolu Command-Shift-M."
+        ]
+      },
+      "steps_title": "Discord'u AirPods ile sustur",
+      "steps": [
+        "Muffle'ı yükle ve mikrofon erişimine izin ver.",
+        "Discord'da bir ses kanalına katıl.",
+        "Susturmak için AirPods sapına ya da AirPods Max'te Digital Crown'a bas. Sesi açmak için tekrar bas.",
+        "Ya da herhangi bir uygulamada Control-Option-M kısayoluna bas, sessizdeyken konuşmak için tuşları basılı tut."
+      ],
+      "tips": [
+        "“Ortama en uygun mikrofonu öner” ayarını açık bırak: sessiz bir odada Muffle Mac'inin mikrofonunu önerir, böylece AirPods tam kalitede çalmaya devam eder.",
+        "Discord'un otomatik kazancı mikrofon seviyeni sürekli değiştirmesin diye seviyeyi kilitle."
+      ],
+      "faq": [
+        {
+          "q": "Mac'te AirPods ile Discord neden kötü duyuluyor?",
+          "a": "Bir uygulama AirPods mikrofonunu kullandığında Bluetooth onları daha düşük kaliteli bir görüşme moduna geçirir. Tam sesi korumak için girişte Mac'inin mikrofonunu kullan."
+        },
+        {
+          "q": "Discord'u AirPods'a basarak susturabilir miyim?",
+          "a": "Evet, Muffle ile. Discord arka plandayken bile sesli görüşme sırasında sapa basarak kendini susturabilir ya da sesini açabilirsin."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Teams Mac'te AirPods mikrofonunu kullanmıyor mu? Çözümü",
+      "description": "Mac'te Microsoft Teams seni AirPods'tan duymuyor mu? Bağlantıyı, Teams'teki aygıtları ve mikrofon iznini kontrol et, sonra tek basışla sustur.",
+      "h1": "Teams Mac'te AirPods mikrofonunu kullanmıyor mu?",
+      "intro": [
+        "Teams seni AirPods'tan duymuyorsa sebep neredeyse her zaman şu üçünden biridir: AirPods başka bir aygıta bağlı, Teams'te başka bir mikrofon seçili ya da Teams'in mikrofonu kullanma izni yok.",
+        "Her birini nasıl kontrol edeceğin ve her şey çalıştığında Teams'i AirPods ile nasıl susturacağın burada."
+      ],
+      "native": {
+        "title": "Adım adım düzelt",
+        "items": [
+          "AirPods'un iPhone'una değil Mac'ine bağlı olduğundan emin ol. Denetim Merkezi'nden ya da Bluetooth ayarlarından seç.",
+          "Teams'te Ayarlar'ı, ardından aygıtlar bölümünü aç ve mikrofon olarak AirPods'u seç. Listede yoksa Teams'ten çık ve yeniden aç.",
+          "Sistem Ayarları'nı, ardından Gizlilik ve Güvenlik'i ve Mikrofon'u aç ve Microsoft Teams'in açık olduğunu kontrol et.",
+          "Tarayıcıdaki Teams ise tarayıcının iznine ihtiyaç duyar. Tarayıcı sorduğunda mikrofona izin ver."
+        ]
+      },
+      "steps_title": "Teams'i AirPods ile sustur",
+      "steps": [
+        "Muffle'ı yükle ve mikrofon erişimine izin ver.",
+        "Teams toplantına AirPods bağlıyken katıl.",
+        "Susturmak için AirPods sapına ya da herhangi bir uygulamada Control-Option-M kısayoluna bas. Menü çubuğundaki simge kırmızıya döner.",
+        "Sesi açmak için tekrar bas. Muffle paneli hangi mikrofonun kullanıldığını da gösterir."
+      ],
+      "tips": [
+        "AirPods toplantıda boğuk duyuluyorsa bu bir arıza değil, görüşme modudur. Girişte Mac'inin mikrofonunu kullanırsan tam kalite geri gelir.",
+        "Muffle Teams'teki düğmeyi değil mikrofonun kendisini susturduğu için Teams mikrofonunu hâlâ açık gösterebilir. Muffle simgesi kırmızı olduğu sürece herkes sessizlik duyar."
+      ],
+      "faq": [
+        {
+          "q": "Teams Mac'te AirPods mikrofonumu neden algılamıyor?",
+          "a": "Genellikle AirPods başka bir aygıta bağlıdır, Teams'te başka bir mikrofon seçilidir ya da Teams'in mikrofon izni yoktur. Bu üçünü kontrol et ve Teams'i yeniden başlat."
+        },
+        {
+          "q": "AirPods'a basmak Teams'i susturur mu?",
+          "a": "Teams sürümüne bağlı, çünkü Teams basışı kendisi de alabilir. Muffle'ın kısayolu ve menü çubuğu simgesi her durumda seni susturur."
+        }
+      ]
     }
   ],
   "support": {

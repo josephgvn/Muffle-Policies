@@ -986,6 +986,205 @@
           "a": "Tidak. Isolasi Suara menghilangkan kebisingan latar saat Anda berbicara. Membisukan menghentikan semua suara dari mikrofon Anda. Muffle membisukan mikrofon itu sendiri dengan AirPods atau satu pintasan, di semua app."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "App apa yang memakai mikrofon di Mac? Arti titik oranye",
+      "description": "Titik oranye di bar menu berarti ada app yang memakai mikrofon Mac Anda. Begini cara melihat app mana, menghentikannya, dan membisukan mikrofon untuk semua app.",
+      "h1": "App apa yang memakai mikrofon di Mac Anda?",
+      "intro": [
+        "Saat sebuah app menyalakan mikrofon Mac, titik oranye muncul di kanan atas bar menu. Titik itu tetap ada selama mikrofon dipakai.",
+        "Titik itu memberi tahu bahwa ada yang mendengarkan, tetapi tidak memberi tahu apa. Begini cara menemukan app-nya, menghentikannya, dan memastikan tidak ada app yang mendengar Anda saat Anda tidak mau."
+      ],
+      "native": {
+        "title": "Periksa dengan macOS saja",
+        "items": [
+          "Klik titik oranye. Titik ini bagian dari Pusat Kontrol dan menunjukkan app mana yang sedang memakai mikrofon Anda.",
+          "Titik hijau berarti ada app yang memakai kamera.",
+          "Untuk menghentikan sebuah app selamanya, buka Pengaturan Sistem, lalu Privasi & Keamanan, lalu Mikrofon, dan matikan app tersebut. Daftar ini menunjukkan app mana yang boleh memakai mikrofon, bukan app mana yang sedang memakainya.",
+          "Jika titik tetap ada setelah panggilan, mungkin tab browser atau app panggilan masih memegang mikrofon. Tutup tab itu atau keluar dari app-nya."
+        ]
+      },
+      "steps_title": "Lihat dan bisukan dengan Muffle",
+      "steps": [
+        "Instal Muffle dan klik ikonnya di bar menu.",
+        "Bagian atas panel menyebutkan app yang memegang mikrofon Anda, misalnya “Google Chrome sedang menggunakan mikrofon Anda”, lengkap dengan pengukur level langsung.",
+        "Tekan Control-Option-M untuk membisukan. Muffle mematikan mikrofonnya sendiri, jadi app itu dan semua app lain hanya mendengar keheningan.",
+        "Aktifkan “Bisukan saat layar terkunci” agar mikrofon Anda tidak pernah dibiarkan terbuka saat Anda pergi."
+      ],
+      "tips": [
+        "Selama panggilan, Muffle juga menjaga koneksi senyap ke mikrofon untuk menerima tekanan AirPods. Tidak ada yang direkam, dan koneksi itu berakhir bersama panggilan.",
+        "Ikon Muffle berwarna merah selama mikrofon mati, di app mana pun Anda berada."
+      ],
+      "faq": [
+        {
+          "q": "Apa arti titik oranye di Mac saya?",
+          "a": "Ada app yang memakai mikrofon Anda. Klik titiknya untuk melihat app mana."
+        },
+        {
+          "q": "Bagaimana cara mencegah semua app mendengar saya sekaligus?",
+          "a": "Bisukan mikrofonnya sendiri. Dengan Muffle, satu pintasan atau satu tekanan AirPods mematikan semua mikrofon sampai Anda menyalakannya lagi."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Cara mematikan mikrofon bawaan MacBook",
+      "description": "macOS tidak punya tombol mati untuk mikrofon bawaan. Apa yang sebenarnya dilakukan tiap opsi, dari volume input sampai menutup MacBook, dan cara membisukan semua mikrofon sekaligus.",
+      "h1": "Cara mematikan mikrofon bawaan di MacBook",
+      "intro": [
+        "Tidak ada pengaturan di macOS yang mematikan mikrofon bawaan. Anda bisa mengecilkannya, memblokirnya untuk app tertentu, atau memakai mikrofon lain, tetapi tidak satu pun yang benar-benar tombol mati.",
+        "Inilah yang sebenarnya dilakukan tiap opsi, dan cara membisukan mikrofon bawaan, juga semua mikrofon lain, dengan satu tombol."
+      ],
+      "native": {
+        "title": "Pilihan Anda di macOS",
+        "items": [
+          "Kecilkan: buka Pengaturan Sistem, lalu Bunyi, lalu Input, pilih mikrofon MacBook, dan geser volume input sampai habis ke kiri. Ini sebuah level, bukan sakelar, dan app bisa menaikkannya lagi.",
+          "Blokir untuk satu app: di Pengaturan Sistem, buka Privasi & Keamanan, lalu Mikrofon, dan matikan app tersebut. Setelah itu app tidak bisa memakai mikrofon apa pun.",
+          "Pakai mikrofon lain: pilih AirPods atau mikrofon eksternal sebagai input di pengaturan Bunyi. App yang mengikuti perangkat default sistem ikut berganti.",
+          "Tutup MacBook: pada MacBook dengan chip Apple atau chip T2, mikrofon bawaan diputus secara perangkat keras selama MacBook tertutup."
+        ]
+      },
+      "steps_title": "Bisukan di semua app dengan Muffle",
+      "steps": [
+        "Instal Muffle dan izinkan akses mikrofon.",
+        "Tekan Control-Option-M. Muffle membisukan semua mikrofon, termasuk yang bawaan, jadi semua app hanya mendengar keheningan.",
+        "Ikon di bar menu berwarna merah selama mikrofon mati. Tekan pintasannya lagi untuk menyalakannya.",
+        "Aktifkan “Mulai setiap panggilan dalam keadaan dibisukan” untuk masuk ke setiap panggilan dengan mikrofon mati."
+      ],
+      "tips": [
+        "Keluar dari Muffle selalu menyalakan mikrofon Anda kembali.",
+        "Beberapa mikrofon masih menangkap suara pada level input paling rendah. Membisukan menghentikan semua suara dari mikrofon."
+      ],
+      "faq": [
+        {
+          "q": "Bisakah mikrofon bawaan Mac dimatikan selamanya?",
+          "a": "Tidak dengan pengaturan di macOS. Anda bisa memblokir tiap app di Privasi & Keamanan, atau membisukan semua mikrofon dengan Muffle, yang tetap bisu sampai Anda menyalakannya atau keluar dari app."
+        },
+        {
+          "q": "Apakah menutup MacBook mematikan mikrofon?",
+          "a": "Ya. Pada MacBook dengan chip Apple atau chip T2, mikrofon bawaan diputus secara perangkat keras selama MacBook tertutup. AirPods atau mikrofon eksternal tetap berfungsi."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Cara membisukan FaceTime di Mac: tombol, AirPods, atau pintasan",
+      "description": "Bisukan diri Anda dalam panggilan FaceTime di Mac dengan tombol di jendela panggilan, tekanan AirPods, atau pintasan yang tetap bekerja saat FaceTime ada di latar belakang.",
+      "h1": "Cara membisukan diri di FaceTime pada Mac",
+      "intro": [
+        "Di FaceTime untuk Mac, tombol bisukan baru muncul saat Anda menggerakkan penunjuk ke atas jendela panggilan. Jika Anda sedang bekerja di app lain selama panggilan, Anda harus mencari jendela itu dulu.",
+        "Muffle memberi Anda tombol bisukan yang bekerja dari app mana pun, dan mengingatkan Anda saat Anda bicara dalam keadaan bisu. Tekanan AirPods tetap bekerja di FaceTime seperti biasa."
+      ],
+      "native": {
+        "title": "Cara bawaan FaceTime",
+        "items": [
+          "Gerakkan penunjuk ke atas jendela panggilan dan klik tombol bisukan. Klik lagi untuk mengaktifkan suara. Orang lain tidak bisa mendengar Anda, tetapi Anda tetap mendengar mereka.",
+          "Dengan AirPods Pro, AirPods 3 atau yang lebih baru, atau AirPods Max, tekan batangnya atau Digital Crown selama panggilan. FaceTime mendukung tekanan ini mulai macOS Sonoma.",
+          "Untuk menyaring bising di latar belakang, klik ikon kamera atau mikrofon di bar menu selama panggilan, lalu pilih Isolasi Suara di Mode Mik."
+        ]
+      },
+      "steps_title": "Bisukan FaceTime dari app mana pun",
+      "steps": [
+        "Instal Muffle dan izinkan akses mikrofon.",
+        "Mulai atau bergabung ke panggilan FaceTime Anda.",
+        "Tekan Control-Option-M dari app mana pun untuk membisukan. Ikon Muffle berubah merah dan FaceTime hanya mendengar keheningan.",
+        "Tekan lagi untuk mengaktifkan suara, atau tahan tombolnya saat bisu untuk bicara."
+      ],
+      "tips": [
+        "Selama panggilan FaceTime, tekanan AirPods tetap milik FaceTime: Muffle mengalah dan menunjukkannya di panelnya. Pintasan dan ikon bar menu Muffle tetap membisukan Anda.",
+        "Jika Anda mulai bicara saat bisu, Muffle menampilkan pengingat “Anda dibisukan”."
+      ],
+      "faq": [
+        {
+          "q": "Apakah ada pintasan keyboard untuk membisukan FaceTime di Mac?",
+          "a": "Panduan FaceTime dari Apple hanya menjelaskan tombol bisukan di jendela panggilan. Control-Option-M dari Muffle membisukan Anda di FaceTime dan semua app lain, bahkan saat FaceTime ada di latar belakang."
+        },
+        {
+          "q": "Bisakah saya membisukan FaceTime dengan AirPods di Mac?",
+          "a": "Bisa. Mulai macOS Sonoma, tekan batang AirPods, atau Digital Crown di AirPods Max, selama panggilan."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods dengan Discord di Mac: mikrofon, suara, dan bisukan",
+      "description": "Atur AirPods di Discord pada Mac, perbaiki suara yang jadi datar saat mikrofonnya menyala, dan bisukan dengan sekali tekan atau satu tombol dari app mana pun.",
+      "h1": "Cara memakai AirPods dengan Discord di Mac",
+      "intro": [
+        "AirPods bisa dipakai di Discord pada Mac, tetapi dua hal sering mengejutkan: Discord bisa tetap memakai mikrofon lain, dan begitu mikrofon AirPods menyala, semua yang Anda dengar jadi terdengar datar.",
+        "Begini cara mengaturnya, mendapatkan kembali kualitas suara penuh, dan membisukan dengan AirPods atau satu tombol."
+      ],
+      "native": {
+        "title": "Atur AirPods di Discord",
+        "items": [
+          "Sambungkan AirPods ke Mac terlebih dulu. Jika AirPods sedang memutar dari iPhone, pilih AirPods di Mac lewat Pusat Kontrol atau pengaturan Bluetooth.",
+          "Di Discord, buka Pengaturan Pengguna, lalu bagian suara dan video, dan pilih AirPods sebagai perangkat input dan output.",
+          "Selama mikrofon AirPods dipakai, Bluetooth mengalihkannya ke mode panggilan dan suaranya memburuk. Untuk kualitas penuh, pilih mikrofon Mac sebagai input dan biarkan AirPods sebagai output.",
+          "Pintasan bisukan bawaan Discord di Mac adalah Command-Shift-M."
+        ]
+      },
+      "steps_title": "Bisukan Discord dengan AirPods",
+      "steps": [
+        "Instal Muffle dan izinkan akses mikrofon.",
+        "Bergabunglah ke saluran suara Discord.",
+        "Tekan batang AirPods, atau Digital Crown di AirPods Max, untuk membisukan. Tekan lagi untuk mengaktifkan suara.",
+        "Atau tekan Control-Option-M dari app mana pun, dan tahan tombolnya saat bisu untuk bicara."
+      ],
+      "tips": [
+        "Biarkan “Sarankan mikrofon terbaik untuk ruangan” tetap aktif: di ruangan yang tenang, Muffle menyarankan mikrofon Mac agar AirPods tetap memutar dengan kualitas penuh.",
+        "Kunci level mikrofon Anda agar penguatan otomatis Discord tidak terus mengubahnya."
+      ],
+      "faq": [
+        {
+          "q": "Mengapa suara Discord jelek dengan AirPods di Mac?",
+          "a": "Saat sebuah app memakai mikrofon AirPods, Bluetooth mengalihkannya ke mode panggilan berkualitas lebih rendah. Pakai mikrofon Mac sebagai input agar suara tetap penuh."
+        },
+        {
+          "q": "Bisakah saya membisukan Discord dengan menekan AirPods?",
+          "a": "Bisa, dengan Muffle. Tekan batangnya selama panggilan suara untuk membisukan atau mengaktifkan suara, bahkan saat Discord ada di latar belakang."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Teams tidak memakai mikrofon AirPods di Mac? Begini solusinya",
+      "description": "Microsoft Teams di Mac tidak mendengar Anda lewat AirPods? Periksa koneksi, perangkat di Teams, dan izin mikrofon, lalu bisukan dengan sekali tekan.",
+      "h1": "Teams tidak memakai mikrofon AirPods Anda di Mac?",
+      "intro": [
+        "Saat Teams tidak mendengar Anda lewat AirPods, penyebabnya hampir selalu salah satu dari tiga hal: AirPods tersambung ke perangkat lain, Teams diatur ke mikrofon lain, atau Teams tidak diizinkan memakai mikrofon.",
+        "Begini cara memeriksa masing-masing, dan cara membisukan Teams dengan AirPods setelah semuanya berfungsi."
+      ],
+      "native": {
+        "title": "Perbaiki langkah demi langkah",
+        "items": [
+          "Pastikan AirPods tersambung ke Mac, bukan ke iPhone. Pilih AirPods di Pusat Kontrol atau pengaturan Bluetooth.",
+          "Di Teams, buka Pengaturan, lalu bagian perangkat, dan pilih AirPods sebagai mikrofon. Jika tidak ada di daftar, keluar dari Teams lalu buka lagi.",
+          "Buka Pengaturan Sistem, lalu Privasi & Keamanan, lalu Mikrofon, dan pastikan Microsoft Teams menyala.",
+          "Teams di browser membutuhkan izin dari browser. Izinkan mikrofon saat browser bertanya."
+        ]
+      },
+      "steps_title": "Bisukan Teams dengan AirPods",
+      "steps": [
+        "Instal Muffle dan izinkan akses mikrofon.",
+        "Bergabunglah ke rapat Teams dengan AirPods tersambung.",
+        "Tekan batang AirPods, atau Control-Option-M dari app mana pun, untuk membisukan. Ikon di bar menu berubah merah.",
+        "Tekan lagi untuk mengaktifkan suara. Panel Muffle juga menunjukkan mikrofon mana yang sedang dipakai."
+      ],
+      "tips": [
+        "Jika AirPods terdengar datar dalam rapat, itu mode panggilannya, bukan kerusakan. Memakai mikrofon Mac sebagai input mengembalikan kualitas penuh.",
+        "Teams mungkin masih menampilkan mikrofon Anda menyala, karena Muffle membisukan mikrofonnya sendiri, bukan tombol di Teams. Semua orang mendengar keheningan selama ikon Muffle merah."
+      ],
+      "faq": [
+        {
+          "q": "Mengapa Teams tidak mendeteksi mikrofon AirPods saya di Mac?",
+          "a": "Biasanya AirPods tersambung ke perangkat lain, Teams diatur ke mikrofon lain, atau Teams tidak punya izin mikrofon. Periksa ketiganya, lalu mulai ulang Teams."
+        },
+        {
+          "q": "Apakah menekan AirPods membisukan Teams?",
+          "a": "Tergantung versi Teams Anda, karena Teams bisa menangani tekanan itu sendiri. Pintasan dan ikon bar menu Muffle membisukan Anda dalam segala kondisi."
+        }
+      ]
     }
   ],
   "support": {

@@ -986,6 +986,205 @@
           "a": "不是。“语音突显”是在你说话时去除背景噪音。静音则会切断麦克风的所有声音。Muffle 可以用 AirPods 或一个快捷键，在任何 App 中将麦克风本身静音。"
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Mac 上哪个 App 在用麦克风？橙色圆点是什么意思",
+      "description": "菜单栏里的橙色圆点表示有 App 正在使用 Mac 的麦克风。了解如何查看是哪个 App、如何阻止它，以及如何让所有 App 都听不到你。",
+      "h1": "如何查看 Mac 上哪个 App 在使用麦克风",
+      "intro": [
+        "当某个 App 打开 Mac 的麦克风时，菜单栏右上角会出现一个橙色圆点。只要麦克风还在使用，它就会一直显示。",
+        "这个圆点告诉你有东西在听，却不告诉你是什么。下面介绍如何找到这个 App、如何阻止它，以及如何确保在你不想被听到时没有任何 App 能听到你。"
+      ],
+      "native": {
+        "title": "只用 macOS 查看",
+        "items": [
+          "点按橙色圆点。它是控制中心的一部分，会显示当前正在使用麦克风的 App。",
+          "绿色圆点表示有 App 正在使用摄像头。",
+          "要彻底阻止某个 App，请打开“系统设置”，进入“隐私与安全性”，再进入“麦克风”，然后关闭该 App。这个列表显示的是哪些 App 获准使用麦克风，而不是哪个 App 正在使用。",
+          "如果通话结束后圆点还在，可能是某个浏览器标签页或通话 App 仍占用着麦克风。关闭该标签页或退出该 App 即可。"
+        ]
+      },
+      "steps_title": "用 Muffle 查看并静音",
+      "steps": [
+        "安装 Muffle，然后点按它在菜单栏中的图标。",
+        "面板顶部会显示正在占用麦克风的 App，例如“Google Chrome 正在使用你的麦克风”，旁边还有实时电平表。",
+        "按下 Control-Option-M 即可静音。Muffle 关闭的是麦克风本身，因此该 App 和其他所有 App 都只能收到静音。",
+        "打开“锁定屏幕时静音”，离开电脑时麦克风就不会一直开着。"
+      ],
+      "tips": [
+        "通话期间，Muffle 也会与麦克风保持一个静默连接，以便接收 AirPods 的按压。不会录制任何内容，这个连接会随通话结束而关闭。",
+        "只要麦克风处于关闭状态，无论你在哪个 App 中，Muffle 图标都会显示为红色。"
+      ],
+      "faq": [
+        {
+          "q": "Mac 上的橙色圆点是什么意思？",
+          "a": "有 App 正在使用你的麦克风。点按圆点即可查看是哪个 App。"
+        },
+        {
+          "q": "怎样一次让所有 App 都听不到我？",
+          "a": "直接把麦克风本身静音。使用 Muffle，只需一个快捷键或按一下 AirPods，就能关闭所有麦克风，直到你重新打开。"
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "如何关闭 MacBook 的内置麦克风",
+      "description": "macOS 没有关闭内置麦克风的开关。从输入音量到合上机盖，每种方法实际能做到什么，以及如何一次静音所有麦克风。",
+      "h1": "如何关闭 MacBook 的内置麦克风",
+      "intro": [
+        "macOS 中没有可以关闭内置麦克风的设置。你可以调低音量、针对某些 App 屏蔽它，或者改用别的麦克风，但这些都不是真正的关闭开关。",
+        "下面说明每种方法实际能做到什么，以及如何用一个按键同时静音内置麦克风和其他所有麦克风。"
+      ],
+      "native": {
+        "title": "macOS 中的选项",
+        "items": [
+          "调低音量：打开“系统设置”，进入“声音”，再选择“输入”，选中 MacBook 的麦克风，然后把“输入音量”滑块拖到最左边。这只是电平，不是开关，App 还可以把它调回去。",
+          "针对单个 App 屏蔽：在“系统设置”中进入“隐私与安全性”，再进入“麦克风”，然后关闭该 App。之后它将无法使用任何麦克风。",
+          "改用其他麦克风：在声音设置中选择 AirPods 或外置麦克风作为输入。使用系统默认设备的 App 会随之切换。",
+          "合上机盖：在配备 Apple 芯片或 T2 芯片的 MacBook 上，合上机盖期间内置麦克风会在硬件层面断开。"
+        ]
+      },
+      "steps_title": "用 Muffle 在所有 App 中静音",
+      "steps": [
+        "安装 Muffle，并允许其访问麦克风。",
+        "按下 Control-Option-M。Muffle 会静音所有麦克风，包括内置麦克风，因此所有 App 都只能收到静音。",
+        "麦克风关闭期间，菜单栏图标会显示为红色。再次按下快捷键即可重新打开。",
+        "打开“每次通话开始时都静音”，每次通话都会以麦克风关闭的状态加入。"
+      ],
+      "tips": [
+        "退出 Muffle 后，麦克风总会重新打开。",
+        "有些麦克风即使把输入电平调到最低也仍会收音。静音则会停止麦克风传出的所有声音。"
+      ],
+      "faq": [
+        {
+          "q": "可以永久停用 Mac 的内置麦克风吗？",
+          "a": "无法通过 macOS 的设置做到。你可以在“隐私与安全性”中逐个屏蔽 App，或者用 Muffle 静音所有麦克风。在你重新打开或退出 Muffle 之前，它们都会保持静音。"
+        },
+        {
+          "q": "合上 MacBook 的机盖会关闭麦克风吗？",
+          "a": "会。在配备 Apple 芯片或 T2 芯片的 MacBook 上，合上机盖期间内置麦克风会在硬件层面断开。AirPods 或外置麦克风仍可正常使用。"
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "如何在 Mac 上的 FaceTime 通话中静音：按钮、AirPods 或快捷键",
+      "description": "在 Mac 上的 FaceTime 通话中，用通话窗口里的按钮、按一下 AirPods，或用一个即使 FaceTime 在后台也能用的快捷键来为自己静音。",
+      "h1": "如何在 Mac 上的 FaceTime 中为自己静音",
+      "intro": [
+        "在 Mac 上的 FaceTime 中，只有把指针移到通话窗口上，静音按钮才会出现。如果你在通话期间用着别的 App，就得先把那个窗口找出来。",
+        "Muffle 为你提供一个在任何 App 中都能用的静音键，并会在你静音时开口说话时提醒你。按压 AirPods 在 FaceTime 中照常有效。"
+      ],
+      "native": {
+        "title": "FaceTime 自带的静音方式",
+        "items": [
+          "将指针移到通话窗口上，然后点按静音按钮。再次点按即可取消静音。对方听不到你，但你仍能听到对方。",
+          "使用 AirPods Pro、AirPods（第三代）及后续机型或 AirPods Max 时，在通话中按压耳机柄或数码表冠。FaceTime 从 macOS Sonoma 起支持这种按压。",
+          "要过滤背景噪声，请在通话中点按菜单栏中的摄像头或麦克风图标，然后在“麦克风模式”中选择“语音突显”。"
+        ]
+      },
+      "steps_title": "在任何 App 中为 FaceTime 静音",
+      "steps": [
+        "安装 Muffle，并允许其访问麦克风。",
+        "开始或加入 FaceTime 通话。",
+        "在任何 App 中按下 Control-Option-M 即可静音。Muffle 图标会变红，FaceTime 只能收到静音。",
+        "再按一次即可取消静音。静音时按住按键，即可在按住期间说话。"
+      ],
+      "tips": [
+        "在 FaceTime 通话中，AirPods 的按压由 FaceTime 自己处理：Muffle 会主动让开，并在面板中说明。此时 Muffle 的快捷键和菜单栏图标仍然可以为你静音。",
+        "如果你在静音时开始说话，Muffle 会显示“你已静音”提醒。"
+      ],
+      "faq": [
+        {
+          "q": "Mac 上有为 FaceTime 静音的键盘快捷键吗？",
+          "a": "Apple 的 FaceTime 使用手册只介绍了通话窗口中的静音按钮。Muffle 的 Control-Option-M 可以在 FaceTime 和其他所有 App 中为你静音，即使 FaceTime 在后台也可以。"
+        },
+        {
+          "q": "在 Mac 上可以用 AirPods 为 FaceTime 静音吗？",
+          "a": "可以。在 macOS Sonoma 及更高版本中，通话时按压 AirPods 的耳机柄，或 AirPods Max 的数码表冠即可。"
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "在 Mac 上用 AirPods 玩 Discord：麦克风、音质和静音",
+      "description": "在 Mac 上的 Discord 中设置 AirPods，解决麦克风打开后声音变闷的问题，并在任何 App 中按一下或用一个按键静音。",
+      "h1": "如何在 Mac 上的 Discord 中使用 AirPods",
+      "intro": [
+        "AirPods 可以在 Mac 上的 Discord 中使用，但有两件事常让人措手不及：Discord 可能仍在使用别的麦克风，而且 AirPods 的麦克风一打开，你听到的所有声音都会变闷。",
+        "下面介绍如何设置、如何找回完整音质，以及如何用 AirPods 或一个按键静音。"
+      ],
+      "native": {
+        "title": "在 Discord 中设置 AirPods",
+        "items": [
+          "先将 AirPods 连接到 Mac。如果它们正在播放 iPhone 上的声音，请在 Mac 的控制中心或蓝牙设置中选择 AirPods。",
+          "在 Discord 中打开“用户设置”，进入语音和视频相关设置，然后将 AirPods 选为输入和输出设备。",
+          "AirPods 的麦克风在使用期间，蓝牙会把它切换到通话模式，音质随之下降。想要完整音质，请把 Mac 的麦克风选为输入，输出仍保留 AirPods。",
+          "Discord 在 Mac 上自带的静音快捷键是 Command-Shift-M。"
+        ]
+      },
+      "steps_title": "用 AirPods 为 Discord 静音",
+      "steps": [
+        "安装 Muffle，并允许其访问麦克风。",
+        "加入 Discord 的语音频道。",
+        "按压 AirPods 的耳机柄，或 AirPods Max 的数码表冠，即可静音。再按一次即可取消静音。",
+        "也可以在任何 App 中按下 Control-Option-M。静音时按住按键，即可在按住期间说话。"
+      ],
+      "tips": [
+        "保持开启“根据环境建议最佳麦克风”：在安静的房间里，Muffle 会建议使用 Mac 的麦克风，让 AirPods 继续以完整音质播放。",
+        "锁定麦克风电平，免得 Discord 的自动增益不停地改动它。"
+      ],
+      "faq": [
+        {
+          "q": "为什么在 Mac 上用 AirPods 玩 Discord 音质很差？",
+          "a": "当 App 使用 AirPods 的麦克风时，蓝牙会把它切换到音质较低的通话模式。把 Mac 的麦克风用作输入，就能保持完整音质。"
+        },
+        {
+          "q": "可以按一下 AirPods 为 Discord 静音吗？",
+          "a": "可以，借助 Muffle 就行。语音通话中按压耳机柄即可静音或取消静音，即使 Discord 在后台也可以。"
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Mac 上的 Teams 不用 AirPods 麦克风？解决方法",
+      "description": "Mac 上的 Microsoft Teams 听不到你通过 AirPods 说话？检查连接、Teams 中的设备和麦克风权限，然后按一下即可静音。",
+      "h1": "Mac 上的 Teams 不使用 AirPods 的麦克风怎么办",
+      "intro": [
+        "Teams 听不到你通过 AirPods 说话时，原因几乎总是以下三者之一：AirPods 连接到了其他设备，Teams 选择了另一个麦克风，或者 Teams 没有使用麦克风的权限。",
+        "下面介绍如何逐一检查，以及一切正常后如何用 AirPods 为 Teams 静音。"
+      ],
+      "native": {
+        "title": "逐步排查",
+        "items": [
+          "确认 AirPods 连接的是 Mac，而不是 iPhone。在控制中心或蓝牙设置中选择 AirPods。",
+          "在 Teams 中打开设置，进入设备相关设置，然后将麦克风选为 AirPods。如果列表中没有，请退出 Teams 后重新打开。",
+          "打开“系统设置”，进入“隐私与安全性”，再进入“麦克风”，确认 Microsoft Teams 已打开。",
+          "在浏览器中使用的 Teams 需要的是浏览器的权限。浏览器询问时，请允许使用麦克风。"
+        ]
+      },
+      "steps_title": "用 AirPods 为 Teams 静音",
+      "steps": [
+        "安装 Muffle，并允许其访问麦克风。",
+        "连接好 AirPods 后加入 Teams 会议。",
+        "按压 AirPods 的耳机柄，或在任何 App 中按下 Control-Option-M，即可静音。菜单栏图标会变红。",
+        "再按一次即可取消静音。Muffle 的面板还会显示当前正在使用哪个麦克风。"
+      ],
+      "tips": [
+        "如果会议中 AirPods 的声音发闷，那是通话模式造成的，并不是故障。把 Mac 的麦克风用作输入，即可恢复完整音质。",
+        "由于 Muffle 静音的是麦克风本身而不是 Teams 的按钮，Teams 可能仍显示麦克风为开启状态。只要 Muffle 图标是红色的，所有人听到的都是静音。"
+      ],
+      "faq": [
+        {
+          "q": "为什么 Mac 上的 Teams 检测不到我的 AirPods 麦克风？",
+          "a": "通常是 AirPods 连接到了其他设备、Teams 选择了另一个麦克风，或 Teams 没有麦克风权限。检查这三项后重新启动 Teams。"
+        },
+        {
+          "q": "按压 AirPods 能为 Teams 静音吗？",
+          "a": "这取决于你的 Teams 版本，因为 Teams 可能会自己处理这个按压。Muffle 的快捷键和菜单栏图标在任何情况下都能为你静音。"
+        }
+      ]
     }
   ],
   "support": {

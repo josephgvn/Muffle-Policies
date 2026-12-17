@@ -986,6 +986,205 @@
           "a": "No. L'isolamento vocale elimina i rumori di sottofondo mentre parli. Il muto blocca ogni suono dal microfono. Muffle disattiva il microfono stesso con gli AirPods o una scorciatoia, in ogni app."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Quale app usa il microfono del Mac? Il punto arancione",
+      "description": "Un punto arancione nella barra dei menu indica che un'app usa il microfono del Mac. Ecco come capire quale, fermarla e disattivare il microfono per tutte le app.",
+      "h1": "Quale app sta usando il microfono del tuo Mac?",
+      "intro": [
+        "Quando un'app accende il microfono del Mac, in alto a destra nella barra dei menu compare un punto arancione. Resta lì finché il microfono è in uso.",
+        "Il punto ti dice che qualcosa sta ascoltando, ma non cosa. Ecco come trovare l'app, fermarla e assicurarti che nessuna app ti senta quando non vuoi."
+      ],
+      "native": {
+        "title": "Controlla con macOS",
+        "items": [
+          "Fai clic sul punto arancione. Fa parte di Centro di Controllo e mostra quale app sta usando il microfono in questo momento.",
+          "Un punto verde indica che un'app sta usando la fotocamera.",
+          "Per bloccare un'app in modo definitivo, apri Impostazioni di Sistema, poi Privacy e sicurezza, poi Microfono, e disattivala. Quell'elenco mostra le app autorizzate a usare il microfono, non quella che lo usa ora.",
+          "Se il punto resta dopo una chiamata, forse una scheda del browser o un'app per chiamate ha ancora il microfono. Chiudi la scheda o esci dall'app."
+        ]
+      },
+      "steps_title": "Vedilo e disattivalo con Muffle",
+      "steps": [
+        "Installa Muffle e fai clic sulla sua icona nella barra dei menu.",
+        "In cima al pannello compare l'app che usa il microfono, per esempio «Google Chrome usa il tuo microfono», con un indicatore di livello in tempo reale.",
+        "Premi Control-Opzione-M per disattivare il microfono. Muffle spegne il microfono stesso, quindi quell'app e tutte le altre sentono solo silenzio.",
+        "Attiva «Disattiva al blocco dello schermo» così il microfono non resta mai aperto quando sei lontano."
+      ],
+      "tips": [
+        "Durante le chiamate anche Muffle tiene una connessione silenziosa con il microfono, per ricevere la pressione degli AirPods. Non viene registrato nulla e si chiude con la chiamata.",
+        "L'icona di Muffle diventa rossa finché il microfono è disattivato, in qualsiasi app ti trovi."
+      ],
+      "faq": [
+        {
+          "q": "Cosa significa il punto arancione sul Mac?",
+          "a": "Un'app sta usando il microfono. Fai clic sul punto per vedere quale."
+        },
+        {
+          "q": "Come faccio a non farmi sentire da tutte le app insieme?",
+          "a": "Disattiva il microfono stesso. Con Muffle, una scorciatoia o una pressione degli AirPods spegne tutti i microfoni finché non li riattivi."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Come disattivare il microfono integrato del MacBook",
+      "description": "macOS non ha un interruttore per il microfono integrato. Cosa fa davvero ogni opzione, dal volume di ingresso al coperchio chiuso, e come disattivare tutti i microfoni.",
+      "h1": "Come disattivare il microfono integrato di un MacBook",
+      "intro": [
+        "Nessuna impostazione di macOS spegne il microfono integrato. Puoi abbassarlo, bloccarlo per alcune app o usare un altro microfono, ma nessuna di queste è un vero interruttore.",
+        "Ecco cosa fa davvero ogni opzione, e come disattivare il microfono integrato, e tutti gli altri, con un solo tasto."
+      ],
+      "native": {
+        "title": "Le tue opzioni in macOS",
+        "items": [
+          "Abbassarlo: apri Impostazioni di Sistema, poi Suono, poi Ingresso, scegli il microfono del MacBook e trascina il volume di ingresso tutto a sinistra. È un livello, non un interruttore, e le app possono rialzarlo.",
+          "Bloccarlo per un'app: in Impostazioni di Sistema apri Privacy e sicurezza, poi Microfono, e disattiva l'app. Da quel momento non può usare nessun microfono.",
+          "Usare un altro microfono: scegli gli AirPods o un microfono esterno come ingresso nelle impostazioni Suono. Le app che usano il dispositivo di sistema cambiano con lui.",
+          "Chiudere il coperchio: sui MacBook con chip Apple o chip T2, il microfono integrato viene scollegato via hardware finché il coperchio è chiuso."
+        ]
+      },
+      "steps_title": "Disattivalo in tutte le app con Muffle",
+      "steps": [
+        "Installa Muffle e consenti l'accesso al microfono.",
+        "Premi Control-Opzione-M. Muffle disattiva tutti i microfoni, compreso quello integrato, quindi tutte le app sentono solo silenzio.",
+        "L'icona nella barra dei menu diventa rossa finché il microfono è disattivato. Premi di nuovo la scorciatoia per riattivarlo.",
+        "Attiva «Avvia ogni chiamata da muto» per entrare in ogni chiamata con il microfono disattivato."
+      ],
+      "tips": [
+        "Quando esci da Muffle, il microfono si riattiva sempre.",
+        "Alcuni microfoni captano ancora suono anche al livello di ingresso più basso. Disattivare il microfono ferma ogni suono."
+      ],
+      "faq": [
+        {
+          "q": "Posso disattivare per sempre il microfono integrato del Mac?",
+          "a": "Non con un'impostazione di macOS. Puoi bloccare ogni app in Privacy e sicurezza, oppure disattivare tutti i microfoni con Muffle, che restano disattivati finché non li riattivi o esci dall'app."
+        },
+        {
+          "q": "Chiudere il coperchio del MacBook spegne il microfono?",
+          "a": "Sì. Sui MacBook con chip Apple o chip T2, il microfono integrato viene scollegato via hardware finché il coperchio è chiuso. Gli AirPods o un microfono esterno funzionano comunque."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Come disattivare il microfono in FaceTime su Mac",
+      "description": "Disattiva il microfono in una chiamata FaceTime su Mac con il pulsante della finestra, una pressione degli AirPods o una scorciatoia che funziona anche con FaceTime in secondo piano.",
+      "h1": "Come disattivare il microfono in FaceTime su un Mac",
+      "intro": [
+        "In FaceTime su Mac, il pulsante per disattivare il microfono compare solo quando sposti il puntatore sulla finestra della chiamata. Se durante la chiamata lavori in un'altra app, devi prima ritrovare quella finestra.",
+        "Muffle ti dà un tasto per disattivare il microfono da qualsiasi app e ti avvisa se parli con il microfono disattivato. La pressione degli AirPods continua a funzionare in FaceTime come prima."
+      ],
+      "native": {
+        "title": "I modi di FaceTime",
+        "items": [
+          "Sposta il puntatore sulla finestra della chiamata e fai clic sul pulsante del microfono. Fai di nuovo clic per riattivarlo. Gli altri non ti sentono, ma tu continui a sentirli.",
+          "Con AirPods Pro, AirPods 3 o successivi, o AirPods Max, premi lo stelo o la Digital Crown durante la chiamata. FaceTime supporta la pressione da macOS Sonoma.",
+          "Per filtrare il rumore di fondo, durante la chiamata fai clic sull'icona della fotocamera o del microfono nella barra dei menu e scegli Isolamento voce in Modalità microfono."
+        ]
+      },
+      "steps_title": "Disattiva FaceTime da qualsiasi app",
+      "steps": [
+        "Installa Muffle e consenti l'accesso al microfono.",
+        "Avvia la chiamata FaceTime o partecipa.",
+        "Premi Control-Opzione-M da qualsiasi app per disattivare il microfono. L'icona di Muffle diventa rossa e FaceTime sente solo silenzio.",
+        "Premi di nuovo per riattivarlo, oppure tieni premuti i tasti con il microfono disattivato per parlare."
+      ],
+      "tips": [
+        "Durante le chiamate FaceTime la pressione degli AirPods resta a FaceTime: Muffle si fa da parte e lo segnala nel suo pannello. La sua scorciatoia e l'icona nella barra dei menu disattivano comunque il microfono.",
+        "Se inizi a parlare con il microfono disattivato, Muffle mostra l'avviso «Sei muto»."
+      ],
+      "faq": [
+        {
+          "q": "Esiste una scorciatoia per disattivare il microfono in FaceTime su Mac?",
+          "a": "La guida di FaceTime di Apple descrive solo il pulsante nella finestra della chiamata. La scorciatoia Control-Opzione-M di Muffle disattiva il microfono in FaceTime e in ogni altra app, anche con FaceTime in secondo piano."
+        },
+        {
+          "q": "Posso disattivare FaceTime con gli AirPods su Mac?",
+          "a": "Sì. Da macOS Sonoma premi lo stelo degli AirPods, o la Digital Crown degli AirPods Max, durante la chiamata."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods e Discord su Mac: microfono, audio e silenziamento",
+      "description": "Configura gli AirPods in Discord sul Mac, risolvi l'audio ovattato quando si attiva il loro microfono e disattivalo con una pressione o un tasto da qualsiasi app.",
+      "h1": "Come usare gli AirPods con Discord su un Mac",
+      "intro": [
+        "Gli AirPods funzionano in Discord sul Mac, ma due cose sorprendono molti: Discord può continuare a usare un altro microfono e, appena il microfono degli AirPods si attiva, tutto ciò che senti diventa ovattato.",
+        "Ecco come configurarli, riavere l'audio in piena qualità e disattivare il microfono con gli AirPods o con un tasto."
+      ],
+      "native": {
+        "title": "Configura gli AirPods in Discord",
+        "items": [
+          "Prima collega gli AirPods al Mac. Se stanno suonando sull'iPhone, sceglili sul Mac da Centro di Controllo o dalle impostazioni Bluetooth.",
+          "In Discord apri Impostazioni utente, poi Voce e video, e scegli gli AirPods come dispositivo di ingresso e di uscita.",
+          "Mentre il microfono degli AirPods è in uso, il Bluetooth li passa in modalità chiamata e l'audio peggiora. Per la piena qualità, scegli il microfono del Mac come ingresso e tieni gli AirPods come uscita.",
+          "La scorciatoia di Discord per disattivare il microfono su Mac è Comando-Maiuscole-M."
+        ]
+      },
+      "steps_title": "Disattiva Discord con gli AirPods",
+      "steps": [
+        "Installa Muffle e consenti l'accesso al microfono.",
+        "Entra in un canale vocale di Discord.",
+        "Premi lo stelo degli AirPods, o la Digital Crown degli AirPods Max, per disattivare il microfono. Premi di nuovo per riattivarlo.",
+        "Oppure premi Control-Opzione-M da qualsiasi app e tieni premuti i tasti con il microfono disattivato per parlare."
+      ],
+      "tips": [
+        "Lascia attivo «Suggerisci il microfono migliore per la stanza»: in una stanza silenziosa Muffle ti propone il microfono del Mac, così gli AirPods continuano a suonare in piena qualità.",
+        "Blocca il livello del microfono, così il guadagno automatico di Discord non continua a cambiarlo."
+      ],
+      "faq": [
+        {
+          "q": "Perché Discord si sente male con gli AirPods su Mac?",
+          "a": "Quando un'app usa il microfono degli AirPods, il Bluetooth li passa a una modalità chiamata di qualità inferiore. Usa il microfono del Mac come ingresso per mantenere l'audio completo."
+        },
+        {
+          "q": "Posso disattivare Discord con una pressione degli AirPods?",
+          "a": "Sì, con Muffle. Premi lo stelo durante una chiamata vocale per disattivare o riattivare il microfono, anche con Discord in secondo piano."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Teams non usa il microfono degli AirPods su Mac? Come risolvere",
+      "description": "Microsoft Teams sul Mac non ti sente con gli AirPods? Controlla la connessione, i dispositivi in Teams e il permesso del microfono, poi disattivalo con una pressione.",
+      "h1": "Teams non usa il microfono degli AirPods su Mac?",
+      "intro": [
+        "Quando Teams non ti sente con gli AirPods, quasi sempre è per una di queste tre cose: gli AirPods sono collegati a un altro dispositivo, in Teams è scelto un altro microfono oppure Teams non ha il permesso di usare il microfono.",
+        "Ecco come controllarle una per una e poi disattivare Teams con gli AirPods quando tutto funziona."
+      ],
+      "native": {
+        "title": "Risolvi passo per passo",
+        "items": [
+          "Assicurati che gli AirPods siano collegati al Mac e non all'iPhone. Sceglili da Centro di Controllo o dalle impostazioni Bluetooth.",
+          "In Teams apri Impostazioni, poi Dispositivi, e scegli gli AirPods come microfono. Se non compaiono, chiudi Teams e riaprilo.",
+          "Apri Impostazioni di Sistema, poi Privacy e sicurezza, poi Microfono, e controlla che Microsoft Teams sia attivo.",
+          "Teams nel browser ha bisogno invece del permesso del browser. Consenti il microfono quando il browser lo chiede."
+        ]
+      },
+      "steps_title": "Disattiva Teams con gli AirPods",
+      "steps": [
+        "Installa Muffle e consenti l'accesso al microfono.",
+        "Partecipa alla riunione Teams con gli AirPods collegati.",
+        "Premi lo stelo degli AirPods, o Control-Opzione-M da qualsiasi app, per disattivare il microfono. L'icona nella barra dei menu diventa rossa.",
+        "Premi di nuovo per riattivarlo. Il pannello di Muffle mostra anche quale microfono è in uso."
+      ],
+      "tips": [
+        "Se gli AirPods suonano ovattati nella riunione, è la loro modalità chiamata, non un guasto. Usare il microfono del Mac come ingresso riporta la piena qualità.",
+        "Teams potrebbe continuare a mostrare il microfono attivo, perché Muffle disattiva il microfono stesso e non il pulsante di Teams. Tutti sentono silenzio finché l'icona di Muffle è rossa."
+      ],
+      "faq": [
+        {
+          "q": "Perché Teams non rileva il microfono dei miei AirPods su Mac?",
+          "a": "Di solito gli AirPods sono collegati a un altro dispositivo, in Teams è scelto un altro microfono oppure Teams non ha il permesso del microfono. Controlla questi tre punti e riavvia Teams."
+        },
+        {
+          "q": "La pressione degli AirPods disattiva Teams?",
+          "a": "Dipende dalla versione di Teams, che può gestire la pressione da sola. La scorciatoia di Muffle e la sua icona nella barra dei menu disattivano il microfono in ogni caso."
+        }
+      ]
     }
   ],
   "support": {

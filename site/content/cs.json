@@ -986,6 +986,205 @@
           "a": "Ne. Izolace hlasu odstraňuje hluk na pozadí, když mluvíte. Ztlumení zastaví veškerý zvuk z mikrofonu. Muffle ztlumí přímo mikrofon pomocí AirPods nebo jedné zkratky, v každé aplikaci."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Která aplikace používá mikrofon na Macu? Oranžová tečka",
+      "description": "Oranžová tečka v řádku nabídek znamená, že nějaká aplikace používá mikrofon vašeho Macu. Jak zjistit kterou, zastavit ji a ztlumit mikrofon pro všechny aplikace.",
+      "h1": "Která aplikace používá mikrofon na vašem Macu?",
+      "intro": [
+        "Když aplikace zapne mikrofon Macu, objeví se vpravo nahoře v řádku nabídek oranžová tečka. Zůstane tam, dokud se mikrofon používá.",
+        "Tečka vám řekne, že něco poslouchá, ale ne co. Takto aplikaci najdete, zastavíte ji a zajistíte, aby vás žádná aplikace neslyšela, když nechcete."
+      ],
+      "native": {
+        "title": "Ověřte to jen pomocí macOS",
+        "items": [
+          "Klikněte na oranžovou tečku. Je součástí Ovládacího centra a ukáže, která aplikace právě používá váš mikrofon.",
+          "Zelená tečka znamená, že aplikace používá kameru.",
+          "Chcete-li aplikaci zastavit natrvalo, otevřete Nastavení systému, potom Soukromí a zabezpečení a Mikrofon a vypněte ji. Tento seznam ukazuje, které aplikace smějí mikrofon používat, ne která ho používá právě teď.",
+          "Pokud tečka zůstane i po hovoru, může mít mikrofon stále panel prohlížeče nebo aplikace pro hovory. Zavřete panel nebo ukončete aplikaci."
+        ]
+      },
+      "steps_title": "Zjistěte to a ztlumte se v Muffle",
+      "steps": [
+        "Nainstalujte Muffle a klikněte na jeho ikonu v řádku nabídek.",
+        "V horní části panelu je uvedeno, která aplikace má váš mikrofon, například „Google Chrome používá mikrofon“, spolu s živým ukazatelem úrovně.",
+        "Ztlumte se stisknutím Control-Option-M. Muffle vypne samotný mikrofon, takže ta aplikace i všechny ostatní slyší jen ticho.",
+        "Zapněte volbu „Ztlumit při zamknutí obrazovky“, aby váš mikrofon nikdy nezůstal zapnutý, když jste pryč."
+      ],
+      "tips": [
+        "Během hovorů drží i Muffle s mikrofonem tiché spojení, aby přijal stisknutí AirPods. Nic se nenahrává a spojení končí s hovorem.",
+        "Ikona Muffle je červená, dokud je mikrofon vypnutý, ať jste v jakékoli aplikaci."
+      ],
+      "faq": [
+        {
+          "q": "Co znamená oranžová tečka na mém Macu?",
+          "a": "Nějaká aplikace používá váš mikrofon. Klikněte na tečku a uvidíte kterou."
+        },
+        {
+          "q": "Jak zařídit, aby mě neslyšela žádná aplikace?",
+          "a": "Ztlumte samotný mikrofon. V Muffle jedna zkratka nebo stisknutí AirPods vypne všechny mikrofony, dokud je znovu nezapnete."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Jak vypnout vestavěný mikrofon na MacBooku",
+      "description": "macOS nemá vypínač pro vestavěný mikrofon. Co jednotlivé možnosti doopravdy dělají, od vstupní hlasitosti po zavřené víko, a jak ztlumit všechny mikrofony najednou.",
+      "h1": "Jak vypnout vestavěný mikrofon na MacBooku",
+      "intro": [
+        "V macOS není žádné nastavení, které by vestavěný mikrofon vypnulo. Můžete ho ztišit, zablokovat pro jednotlivé aplikace nebo používat jiný mikrofon, ale nic z toho není skutečný vypínač.",
+        "Tady je, co jednotlivé možnosti doopravdy dělají, a jak jednou klávesou ztlumit vestavěný mikrofon i všechny ostatní."
+      ],
+      "native": {
+        "title": "Vaše možnosti v macOS",
+        "items": [
+          "Ztišit: otevřete Nastavení systému, potom Zvuk a Vstup, vyberte mikrofon MacBooku a přetáhněte posuvník vstupní hlasitosti úplně doleva. Je to úroveň, ne vypínač, a aplikace ji mohou zase zvýšit.",
+          "Zablokovat pro jednu aplikaci: v Nastavení systému otevřete Soukromí a zabezpečení, potom Mikrofon, a aplikaci vypněte. Pak nemůže používat žádný mikrofon.",
+          "Používat jiný mikrofon: v nastavení zvuku vyberte jako vstup AirPods nebo externí mikrofon. Aplikace, které používají výchozí zařízení systému, se přepnou s ním.",
+          "Zavřít víko: u MacBooků s čipem Apple nebo čipem T2 se vestavěný mikrofon při zavřeném víku hardwarově odpojí."
+        ]
+      },
+      "steps_title": "Ztlumte ho ve všech aplikacích pomocí Muffle",
+      "steps": [
+        "Nainstalujte Muffle a povolte přístup k mikrofonu.",
+        "Stiskněte Control-Option-M. Muffle ztlumí všechny mikrofony včetně vestavěného, takže všechny aplikace slyší jen ticho.",
+        "Ikona v řádku nabídek je červená, dokud je mikrofon vypnutý. Dalším stisknutím zkratky ho zapnete.",
+        "Zapněte volbu „Začínat každý hovor se ztlumeným mikrofonem“, abyste se ke každému hovoru připojovali s vypnutým mikrofonem."
+      ],
+      "tips": [
+        "Když Muffle ukončíte, mikrofon se vždy znovu zapne.",
+        "Některé mikrofony zachytí zvuk i při nejnižší vstupní hlasitosti. Ztlumení zastaví veškerý zvuk z mikrofonu."
+      ],
+      "faq": [
+        {
+          "q": "Dá se vestavěný mikrofon na Macu vypnout natrvalo?",
+          "a": "Nastavením v macOS ne. Můžete zablokovat každou aplikaci v části Soukromí a zabezpečení nebo ztlumit všechny mikrofony pomocí Muffle. Zůstanou ztlumené, dokud je nezapnete nebo aplikaci neukončíte."
+        },
+        {
+          "q": "Vypne zavření víka MacBooku mikrofon?",
+          "a": "Ano. U MacBooků s čipem Apple nebo čipem T2 se vestavěný mikrofon při zavřeném víku hardwarově odpojí. AirPods nebo externí mikrofon fungují dál."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Jak se ztlumit ve FaceTimu na Macu: tlačítko, AirPods, zkratka",
+      "description": "Ztlumte se v hovoru FaceTime na Macu tlačítkem v okně hovoru, stisknutím AirPods nebo zkratkou, která funguje, i když je FaceTime na pozadí.",
+      "h1": "Jak se ztlumit ve FaceTimu na Macu",
+      "intro": [
+        "Ve FaceTimu na Macu se tlačítko pro ztlumení objeví, až když najedete ukazatelem na okno hovoru. Pokud během hovoru pracujete v jiné aplikaci, musíte to okno nejdřív najít.",
+        "Muffle vám dá klávesu pro ztlumení, která funguje z každé aplikace, a připomene vám, když mluvíte se ztlumeným mikrofonem. Stisknutí AirPods ve FaceTimu funguje dál jako dřív."
+      ],
+      "native": {
+        "title": "Vlastní způsoby ztlumení ve FaceTimu",
+        "items": [
+          "Najeďte ukazatelem na okno hovoru a klikněte na tlačítko pro ztlumení. Dalším kliknutím mikrofon zapnete. Ostatní vás neslyší, ale vy je slyšíte dál.",
+          "S AirPods Pro, AirPods 3 nebo novějšími nebo AirPods Max stiskněte během hovoru stopku nebo Digital Crown. FaceTime stisknutí podporuje od macOS Sonoma.",
+          "Chcete-li odfiltrovat hluk v pozadí, klikněte během hovoru na ikonu kamery nebo mikrofonu v řádku nabídek a v nabídce Režim mikrofonu vyberte „Izolace hlasu“."
+        ]
+      },
+      "steps_title": "Ztlumte FaceTime z jakékoli aplikace",
+      "steps": [
+        "Nainstalujte Muffle a povolte přístup k mikrofonu.",
+        "Zahajte hovor FaceTime nebo se k němu připojte.",
+        "Ztlumte se stisknutím Control-Option-M v libovolné aplikaci. Ikona Muffle zčervená a FaceTime slyší jen ticho.",
+        "Dalším stisknutím mikrofon zapnete, nebo klávesy při ztlumení podržte, když chcete mluvit."
+      ],
+      "tips": [
+        "Během hovorů FaceTime zůstává stisknutí AirPods u FaceTimu: Muffle ustoupí a ukáže to ve svém panelu. Zkratka a ikona v řádku nabídek vás ztlumí i tak.",
+        "Pokud začnete mluvit se ztlumeným mikrofonem, Muffle zobrazí připomínku „Máte ztlumený mikrofon“."
+      ],
+      "faq": [
+        {
+          "q": "Existuje na Macu klávesová zkratka pro ztlumení FaceTimu?",
+          "a": "Návod Apple k FaceTimu popisuje jen tlačítko pro ztlumení v okně hovoru. Zkratka Control-Option-M v Muffle vás ztlumí ve FaceTimu i ve všech ostatních aplikacích, i když je FaceTime na pozadí."
+        },
+        {
+          "q": "Můžu FaceTime na Macu ztlumit pomocí AirPods?",
+          "a": "Ano. Od macOS Sonoma stiskněte během hovoru stopku AirPods nebo Digital Crown na AirPods Max."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods s Discordem na Macu: mikrofon, zvuk a ztlumení",
+      "description": "Nastavte AirPods v Discordu na Macu, opravte plochý zvuk po zapnutí jejich mikrofonu a ztlumte se stisknutím nebo jednou klávesou z libovolné aplikace.",
+      "h1": "Jak používat AirPods s Discordem na Macu",
+      "intro": [
+        "AirPods v Discordu na Macu fungují, ale dvě věci mnoho lidí překvapí: Discord může dál používat jiný mikrofon a jakmile se zapne mikrofon AirPods, všechno, co slyšíte, zní plochě.",
+        "Takto je nastavíte, vrátíte si plnou kvalitu zvuku a ztlumíte se pomocí AirPods nebo jedné klávesy."
+      ],
+      "native": {
+        "title": "Nastavení AirPods v Discordu",
+        "items": [
+          "Nejdřív připojte AirPods k Macu. Pokud hrají z iPhonu, vyberte je na Macu v Ovládacím centru nebo v nastavení Bluetooth.",
+          "V Discordu otevřete Uživatelská nastavení, potom část s hlasem a videem, a vyberte AirPods jako vstupní i výstupní zařízení.",
+          "Když se mikrofon AirPods používá, Bluetooth je přepne do režimu hovoru a zvuk se zhorší. Pro plnou kvalitu vyberte jako vstup mikrofon Macu a AirPods ponechte jako výstup.",
+          "Vlastní zkratka Discordu pro ztlumení na Macu je Command-Shift-M."
+        ]
+      },
+      "steps_title": "Ztlumte Discord pomocí AirPods",
+      "steps": [
+        "Nainstalujte Muffle a povolte přístup k mikrofonu.",
+        "Připojte se k hlasovému kanálu v Discordu.",
+        "Ztlumte se stisknutím stopky AirPods nebo Digital Crown na AirPods Max. Dalším stisknutím mikrofon zapnete.",
+        "Nebo stiskněte Control-Option-M v libovolné aplikaci a při ztlumení klávesy podržte, když chcete mluvit."
+      ],
+      "tips": [
+        "Nechte zapnutou volbu „Doporučit nejlepší mikrofon pro místnost“: v tiché místnosti Muffle navrhne mikrofon Macu, takže AirPods dál hrají v plné kvalitě.",
+        "Zamkněte úroveň mikrofonu, aby ji automatické zesílení Discordu neustále neměnilo."
+      ],
+      "faq": [
+        {
+          "q": "Proč Discord s AirPods na Macu zní špatně?",
+          "a": "Když aplikace používá mikrofon AirPods, Bluetooth je přepne do režimu hovoru s nižší kvalitou. Používejte jako vstup mikrofon Macu, abyste si zachovali plný zvuk."
+        },
+        {
+          "q": "Můžu Discord ztlumit stisknutím AirPods?",
+          "a": "Ano, s Muffle. Během hlasového hovoru stiskněte stopku, abyste se ztlumili nebo mikrofon zapnuli, i když je Discord na pozadí."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Teams nepoužívá mikrofon AirPods na Macu? Jak to opravit",
+      "description": "Microsoft Teams na Macu vás přes AirPods neslyší? Zkontrolujte připojení, zařízení v Teams a přístup k mikrofonu a pak se ztlumte stisknutím.",
+      "h1": "Teams nepoužívá mikrofon vašich AirPods na Macu?",
+      "intro": [
+        "Když vás Teams přes AirPods neslyší, je to téměř vždy kvůli jedné ze tří věcí: AirPods jsou připojené k jinému zařízení, Teams má nastavený jiný mikrofon, nebo Teams nesmí mikrofon používat.",
+        "Takto zkontrolujete každou z nich a takto budete Teams ztlumovat pomocí AirPods, až vše funguje."
+      ],
+      "native": {
+        "title": "Opravte to krok za krokem",
+        "items": [
+          "Ujistěte se, že jsou AirPods připojené k Macu, a ne k iPhonu. Vyberte je v Ovládacím centru nebo v nastavení Bluetooth.",
+          "V Teams otevřete Nastavení, potom část se zařízeními, a vyberte AirPods jako mikrofon. Pokud v seznamu nejsou, ukončete Teams a znovu ho otevřete.",
+          "Otevřete Nastavení systému, potom Soukromí a zabezpečení a Mikrofon, a zkontrolujte, že je Microsoft Teams zapnutý.",
+          "Teams v prohlížeči místo toho potřebuje povolení prohlížeče. Povolte mikrofon, když se prohlížeč zeptá."
+        ]
+      },
+      "steps_title": "Ztlumte Teams pomocí AirPods",
+      "steps": [
+        "Nainstalujte Muffle a povolte přístup k mikrofonu.",
+        "Připojte se ke schůzce v Teams s připojenými AirPods.",
+        "Ztlumte se stisknutím stopky AirPods nebo Control-Option-M v libovolné aplikaci. Ikona v řádku nabídek zčervená.",
+        "Dalším stisknutím mikrofon zapnete. Panel Muffle také ukazuje, který mikrofon se používá."
+      ],
+      "tips": [
+        "Pokud AirPods na schůzce znějí plochě, je to jejich režim hovoru, ne závada. S mikrofonem Macu jako vstupem se plná kvalita vrátí.",
+        "Teams může dál ukazovat mikrofon jako zapnutý, protože Muffle ztlumí samotný mikrofon, a ne tlačítko v Teams. Všichni slyší ticho, dokud je ikona Muffle červená."
+      ],
+      "faq": [
+        {
+          "q": "Proč Teams na Macu nerozpozná mikrofon mých AirPods?",
+          "a": "Obvykle jsou AirPods připojené k jinému zařízení, Teams má nastavený jiný mikrofon, nebo nemá přístup k mikrofonu. Zkontrolujte tyto tři věci a Teams restartujte."
+        },
+        {
+          "q": "Ztlumí stisknutí AirPods Teams?",
+          "a": "Záleží na verzi Teams, protože Teams může stisknutí obsloužit sám. Zkratka a ikona Muffle v řádku nabídek vás ztlumí v každém případě."
+        }
+      ]
     }
   ],
   "support": {

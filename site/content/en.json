@@ -986,6 +986,205 @@
           "a": "No. Voice Isolation removes background noise while you talk. Muting stops all sound from your microphone. Muffle mutes the microphone itself with your AirPods or one shortcut, in every app."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Which App Is Using My Mic on Mac? The Orange Dot Explained",
+      "description": "An orange dot in the menu bar means an app is using your Mac's microphone. Here's how to see which app it is, stop it, and mute your mic for every app.",
+      "h1": "Which app is using your microphone on a Mac?",
+      "intro": [
+        "When an app turns on your Mac's microphone, an orange dot appears at the top right of the menu bar. It stays there for as long as the microphone is in use.",
+        "The dot tells you that something is listening, but not what. Here's how to find the app, how to stop it, and how to make sure no app hears you when you don't want it to."
+      ],
+      "native": {
+        "title": "Check with macOS alone",
+        "items": [
+          "Click the orange dot. It is part of Control Center, and it shows which app is using your microphone right now.",
+          "A green dot means an app is using the camera.",
+          "To stop an app for good, open System Settings, then Privacy & Security, then Microphone, and turn it off. This list shows which apps may use the mic, not which one is using it now.",
+          "If the dot stays after a call, a browser tab or a call app may still have the mic. Close the tab or quit the app."
+        ]
+      },
+      "steps_title": "See it and mute it with Muffle",
+      "steps": [
+        "Install Muffle and click its icon in the menu bar.",
+        "The top of the panel names the app that has your mic, for example “Google Chrome is using your mic”, with a live level meter.",
+        "Press Control-Option-M to mute. Muffle switches the microphone itself off, so that app and every other one hears silence.",
+        "Turn on “Mute when the screen locks” so your mic is never left open while you're away."
+      ],
+      "tips": [
+        "During calls Muffle also keeps a silent connection to the microphone to receive your AirPods press. Nothing is recorded, and it ends with the call.",
+        "The Muffle icon turns red while the mic is off, whatever app you're in."
+      ],
+      "faq": [
+        {
+          "q": "What does the orange dot on my Mac mean?",
+          "a": "An app is using your microphone. Click the dot to see which app it is."
+        },
+        {
+          "q": "How do I stop every app from hearing me at once?",
+          "a": "Mute the microphone itself. With Muffle, one shortcut or an AirPods press switches every microphone off until you unmute."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "How to Turn Off the Built-In Microphone on a MacBook",
+      "description": "macOS has no off switch for the built-in mic. Here's what each option really does, from input volume to closing the lid, and how to mute every mic at once.",
+      "h1": "How to turn off the built-in microphone on a MacBook",
+      "intro": [
+        "There's no setting in macOS that switches the built-in microphone off. You can turn it down, block it for single apps or use another mic, but none of these is a real off switch.",
+        "Here's what each option really does, and how to mute the built-in mic, and every other one, with a single key."
+      ],
+      "native": {
+        "title": "Your options in macOS",
+        "items": [
+          "Turn it down: open System Settings, then Sound, then Input, pick the MacBook microphone and drag Input volume all the way down. This is a level, not a switch, and apps can raise it again.",
+          "Block it for one app: in System Settings, open Privacy & Security, then Microphone, and turn the app off. It then can't use any microphone.",
+          "Use another mic: choose AirPods or an external microphone as the input in Sound settings. Apps that use the system default switch with it.",
+          "Close the lid: on MacBooks with Apple silicon or a T2 chip, the built-in microphone is disconnected in hardware while the lid is closed."
+        ]
+      },
+      "steps_title": "Mute it in every app with Muffle",
+      "steps": [
+        "Install Muffle and allow microphone access.",
+        "Press Control-Option-M. Muffle mutes every microphone, the built-in one included, so every app hears silence.",
+        "The menu bar icon turns red while the mic is off. Press the shortcut again to unmute.",
+        "Turn on “Start every call muted” to join every call with the mic off."
+      ],
+      "tips": [
+        "Quitting Muffle always turns your microphone back on.",
+        "Some microphones still pick up sound at the lowest input level. A mute stops all sound from the microphone."
+      ],
+      "faq": [
+        {
+          "q": "Can I permanently disable the built-in microphone on a Mac?",
+          "a": "Not with a setting in macOS. You can block each app in Privacy & Security, or mute every microphone with Muffle, which stays muted until you unmute or quit it."
+        },
+        {
+          "q": "Does closing the MacBook lid turn off the microphone?",
+          "a": "Yes. On MacBooks with Apple silicon or a T2 chip, the built-in microphone is disconnected in hardware while the lid is closed. AirPods or an external mic still work."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "How to Mute FaceTime on Mac: Button, AirPods or Shortcut",
+      "description": "Mute yourself in a FaceTime call on your Mac with the call window's button, an AirPods press, or one shortcut that works while FaceTime is in the background.",
+      "h1": "How to mute yourself on FaceTime on a Mac",
+      "intro": [
+        "In FaceTime on a Mac, the mute button only appears when you move the pointer over the call window. If you're working in another app during the call, you first have to find that window.",
+        "Muffle gives you a mute key that works from any app, and reminds you when you talk while muted. Your AirPods press keeps working in FaceTime as before."
+      ],
+      "native": {
+        "title": "FaceTime's own ways to mute",
+        "items": [
+          "Move the pointer over the call window and click the mute button. Click it again to unmute. The others can't hear you, but you still hear them.",
+          "With AirPods Pro, AirPods 3 or later, or AirPods Max, press the stem or the Digital Crown during the call. FaceTime supports the press on macOS Sonoma and later.",
+          "To filter out background noise, click the camera or microphone icon in the menu bar during the call and choose Voice Isolation under Mic Mode."
+        ]
+      },
+      "steps_title": "Mute FaceTime from any app",
+      "steps": [
+        "Install Muffle and allow microphone access.",
+        "Start or join your FaceTime call.",
+        "Press Control-Option-M from any app to mute. The Muffle icon turns red and FaceTime hears silence.",
+        "Press it again to unmute, or hold it while muted to talk."
+      ],
+      "tips": [
+        "During FaceTime calls the AirPods press stays with FaceTime: Muffle steps aside and its panel says so. Its shortcut and menu bar button still mute you.",
+        "If you start talking while muted, Muffle shows a “You're muted” reminder."
+      ],
+      "faq": [
+        {
+          "q": "Is there a keyboard shortcut to mute FaceTime on a Mac?",
+          "a": "Apple's FaceTime guide only describes the mute button in the call window. Muffle's Control-Option-M mutes you in FaceTime and every other app, even while FaceTime is in the background."
+        },
+        {
+          "q": "Can I mute FaceTime with AirPods on a Mac?",
+          "a": "Yes. On macOS Sonoma or later, press the AirPods stem, or the Digital Crown on AirPods Max, during the call."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "How to Use AirPods with Discord on Mac: Mic, Sound and Mute",
+      "description": "Set up AirPods in Discord on your Mac, fix the flat sound when their mic turns on, and mute with a press or one key from any app.",
+      "h1": "How to use AirPods with Discord on a Mac",
+      "intro": [
+        "AirPods work in Discord on a Mac, but two things catch people out: Discord can keep using another microphone, and as soon as the AirPods mic is on, everything you hear turns flat.",
+        "Here's how to set them up, get full sound quality back, and mute with your AirPods or one key."
+      ],
+      "native": {
+        "title": "Set up AirPods in Discord",
+        "items": [
+          "Connect the AirPods to your Mac first. If they're playing from your iPhone, choose them on the Mac in Control Center or in Bluetooth settings.",
+          "In Discord, open User Settings, then Voice & Video, and choose the AirPods as the input and output device.",
+          "While the AirPods mic is in use, Bluetooth switches them to call mode and the sound gets worse. For full quality, choose your Mac's microphone as the input and keep the AirPods as the output.",
+          "Discord's own mute shortcut on a Mac is Command-Shift-M."
+        ]
+      },
+      "steps_title": "Mute Discord with your AirPods",
+      "steps": [
+        "Install Muffle and allow microphone access.",
+        "Join a Discord voice channel.",
+        "Press the AirPods stem, or the Digital Crown on AirPods Max, to mute. Press again to unmute.",
+        "Or tap Control-Option-M from any app, and hold it while muted to talk."
+      ],
+      "tips": [
+        "Leave “Suggest the best mic for the room” on: in a quiet room Muffle suggests your Mac's mic, so the AirPods keep playing in full quality.",
+        "Lock your mic level so Discord's automatic gain doesn't keep changing it."
+      ],
+      "faq": [
+        {
+          "q": "Why does Discord sound bad with AirPods on a Mac?",
+          "a": "When an app uses the AirPods microphone, Bluetooth switches them to a lower-quality call mode. Use your Mac's mic as the input to keep full sound."
+        },
+        {
+          "q": "Can I mute Discord with an AirPods press?",
+          "a": "Yes, with Muffle. Press the stem during a voice call to mute or unmute, even when Discord is in the background."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Teams Not Using Your AirPods Mic on Mac? How to Fix It",
+      "description": "Microsoft Teams on your Mac not hearing you through AirPods? Check the connection, Teams' device settings and the mic permission, then mute with a press.",
+      "h1": "Teams not using your AirPods microphone on a Mac?",
+      "intro": [
+        "When Teams doesn't hear you through your AirPods, it's almost always one of three things: the AirPods are connected to another device, Teams is set to a different microphone, or Teams isn't allowed to use the microphone.",
+        "Here's how to check each one, and how to mute Teams with your AirPods once it works."
+      ],
+      "native": {
+        "title": "Fix it step by step",
+        "items": [
+          "Make sure the AirPods are connected to the Mac, not your iPhone. Choose them in Control Center or in Bluetooth settings.",
+          "In Teams, open Settings, then Devices, and choose the AirPods as the microphone. If they aren't listed, quit and reopen Teams.",
+          "Open System Settings, then Privacy & Security, then Microphone, and check that Microsoft Teams is on.",
+          "Teams in a browser needs the browser's permission instead. Allow the microphone when the browser asks."
+        ]
+      },
+      "steps_title": "Mute Teams with your AirPods",
+      "steps": [
+        "Install Muffle and allow microphone access.",
+        "Join your Teams meeting with the AirPods connected.",
+        "Press the AirPods stem, or Control-Option-M from any app, to mute. The menu bar icon turns red.",
+        "Press again to unmute. The Muffle panel also shows which microphone is in use."
+      ],
+      "tips": [
+        "If the AirPods sound flat in the meeting, that's their call mode, not a fault. Using your Mac's mic as the input brings full quality back.",
+        "Teams may still show your mic as on, because Muffle mutes the microphone rather than the Teams button. Everyone hears silence while the Muffle icon is red."
+      ],
+      "faq": [
+        {
+          "q": "Why doesn't Teams detect my AirPods microphone on a Mac?",
+          "a": "Usually the AirPods are connected to another device, Teams is set to another microphone, or Teams has no microphone permission. Check those three, then restart Teams."
+        },
+        {
+          "q": "Does the AirPods press mute Teams?",
+          "a": "It depends on your Teams version, since Teams can take the press itself. Muffle's shortcut and menu bar button mute you in every case."
+        }
+      ]
     }
   ],
   "support": {
@@ -1292,7 +1491,7 @@
       ],
       [
         "Current version",
-        "1.0"
+        "1.1"
       ],
       [
         "Languages",
@@ -1347,6 +1546,7 @@
       {
         "h": "Version history",
         "p": [
+          "1.1, December 15, 2026. The welcome window explains the free trial more clearly. If the App Store can't be reached, Muffle now says so and lets you try again. A new link in Settings to rate Muffle. Small fixes and improvements.",
           "1.0, October 7, 2026. First release on the Mac App Store."
         ]
       },

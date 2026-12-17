@@ -986,6 +986,205 @@
           "a": "Tidak. Pengasingan Suara membuang bunyi latar semasa anda bercakap. Meredam menghentikan semua bunyi daripada mikrofon anda. Muffle meredam mikrofon itu sendiri dengan AirPods atau satu pintasan, dalam semua aplikasi."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Aplikasi mana yang guna mikrofon di Mac? Titik oren dijelaskan",
+      "description": "Titik oren dalam bar menu bermakna ada aplikasi yang menggunakan mikrofon Mac anda. Begini cara melihat aplikasi mana, menghentikannya dan meredam mikrofon untuk semua aplikasi.",
+      "h1": "Aplikasi mana yang menggunakan mikrofon Mac anda?",
+      "intro": [
+        "Apabila aplikasi menghidupkan mikrofon Mac anda, titik oren muncul di bahagian atas kanan bar menu. Titik itu kekal di situ selagi mikrofon digunakan.",
+        "Titik itu memberitahu bahawa ada sesuatu yang mendengar, tetapi bukan apa. Begini cara mencari aplikasinya, menghentikannya dan memastikan tiada aplikasi yang mendengar anda apabila anda tidak mahu."
+      ],
+      "native": {
+        "title": "Semak dengan macOS sahaja",
+        "items": [
+          "Klik titik oren itu. Ia sebahagian daripada Pusat Kawalan dan menunjukkan aplikasi mana yang sedang menggunakan mikrofon anda.",
+          "Titik hijau bermakna ada aplikasi yang menggunakan kamera.",
+          "Untuk menghentikan aplikasi buat selamanya, buka Tetapan Sistem, kemudian Privasi & Keselamatan, kemudian Mikrofon, dan matikan aplikasi itu. Senarai ini menunjukkan aplikasi yang dibenarkan menggunakan mikrofon, bukan aplikasi yang sedang menggunakannya.",
+          "Jika titik itu masih ada selepas panggilan, mungkin tab pelayar atau aplikasi panggilan masih memegang mikrofon. Tutup tab itu atau keluar daripada aplikasi."
+        ]
+      },
+      "steps_title": "Lihat dan redam dengan Muffle",
+      "steps": [
+        "Pasang Muffle dan klik ikonnya dalam bar menu.",
+        "Bahagian atas panel menyebut aplikasi yang memegang mikrofon anda, contohnya “Google Chrome sedang menggunakan mikrofon anda”, bersama meter paras secara langsung.",
+        "Tekan Control-Option-M untuk meredam. Muffle mematikan mikrofon itu sendiri, jadi aplikasi itu dan semua aplikasi lain hanya mendengar senyap.",
+        "Hidupkan “Redam apabila skrin dikunci” supaya mikrofon anda tidak pernah dibiarkan terbuka semasa anda tiada."
+      ],
+      "tips": [
+        "Semasa panggilan, Muffle juga mengekalkan sambungan senyap ke mikrofon untuk menerima tekanan AirPods. Tiada apa-apa yang dirakam, dan sambungan itu tamat bersama panggilan.",
+        "Ikon Muffle berwarna merah selagi mikrofon dimatikan, dalam apa jua aplikasi anda berada."
+      ],
+      "faq": [
+        {
+          "q": "Apakah maksud titik oren pada Mac saya?",
+          "a": "Ada aplikasi yang menggunakan mikrofon anda. Klik titik itu untuk melihat aplikasi mana."
+        },
+        {
+          "q": "Bagaimana untuk menghalang semua aplikasi daripada mendengar saya sekali gus?",
+          "a": "Redam mikrofon itu sendiri. Dengan Muffle, satu pintasan atau satu tekanan AirPods mematikan semua mikrofon sehingga anda menghidupkannya semula."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Cara mematikan mikrofon terbina dalam MacBook",
+      "description": "macOS tiada suis untuk mematikan mikrofon terbina dalam. Apa yang sebenarnya dilakukan setiap pilihan, daripada volum input hingga menutup penutup, dan cara meredam semua mikrofon sekali gus.",
+      "h1": "Cara mematikan mikrofon terbina dalam MacBook",
+      "intro": [
+        "Tiada tetapan dalam macOS yang mematikan mikrofon terbina dalam. Anda boleh memperlahankannya, menyekatnya untuk aplikasi tertentu atau menggunakan mikrofon lain, tetapi tiada satu pun yang benar-benar suis mati.",
+        "Inilah yang sebenarnya dilakukan setiap pilihan, dan cara meredam mikrofon terbina dalam, juga semua mikrofon lain, dengan satu kekunci."
+      ],
+      "native": {
+        "title": "Pilihan anda dalam macOS",
+        "items": [
+          "Perlahankan: buka Tetapan Sistem, kemudian Bunyi, kemudian Input, pilih mikrofon MacBook dan seret gelangsar volum input sepenuhnya ke kiri. Ini satu paras, bukan suis, dan aplikasi boleh menaikkannya semula.",
+          "Sekat untuk satu aplikasi: dalam Tetapan Sistem, buka Privasi & Keselamatan, kemudian Mikrofon, dan matikan aplikasi itu. Selepas itu ia tidak boleh menggunakan sebarang mikrofon.",
+          "Guna mikrofon lain: pilih AirPods atau mikrofon luaran sebagai input dalam tetapan Bunyi. Aplikasi yang mengikut peranti lalai sistem turut bertukar.",
+          "Tutup penutup: pada MacBook dengan cip Apple atau cip T2, mikrofon terbina dalam diputuskan secara perkakasan selagi penutup ditutup."
+        ]
+      },
+      "steps_title": "Redam dalam semua aplikasi dengan Muffle",
+      "steps": [
+        "Pasang Muffle dan benarkan akses mikrofon.",
+        "Tekan Control-Option-M. Muffle meredam semua mikrofon, termasuk yang terbina dalam, jadi semua aplikasi hanya mendengar senyap.",
+        "Ikon dalam bar menu berwarna merah selagi mikrofon dimatikan. Tekan pintasan sekali lagi untuk menghidupkannya.",
+        "Hidupkan “Mulakan setiap panggilan dalam keadaan diredam” untuk menyertai setiap panggilan dengan mikrofon dimatikan."
+      ],
+      "tips": [
+        "Keluar daripada Muffle sentiasa menghidupkan semula mikrofon anda.",
+        "Sesetengah mikrofon masih menangkap bunyi pada paras input paling rendah. Meredam menghentikan semua bunyi daripada mikrofon."
+      ],
+      "faq": [
+        {
+          "q": "Bolehkah mikrofon terbina dalam Mac dimatikan buat selamanya?",
+          "a": "Tidak melalui tetapan dalam macOS. Anda boleh menyekat setiap aplikasi dalam Privasi & Keselamatan, atau meredam semua mikrofon dengan Muffle, yang kekal diredam sehingga anda menghidupkannya atau keluar daripada aplikasi."
+        },
+        {
+          "q": "Adakah menutup penutup MacBook mematikan mikrofon?",
+          "a": "Ya. Pada MacBook dengan cip Apple atau cip T2, mikrofon terbina dalam diputuskan secara perkakasan selagi penutup ditutup. AirPods atau mikrofon luaran masih berfungsi."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Cara meredam FaceTime pada Mac: butang, AirPods atau pintasan",
+      "description": "Redam diri anda dalam panggilan FaceTime pada Mac dengan butang dalam tetingkap panggilan, tekanan AirPods atau pintasan yang berfungsi walaupun FaceTime berada di latar belakang.",
+      "h1": "Cara meredam diri dalam FaceTime pada Mac",
+      "intro": [
+        "Dalam FaceTime pada Mac, butang redam hanya muncul apabila anda menggerakkan penuding ke atas tetingkap panggilan. Jika anda bekerja dalam aplikasi lain semasa panggilan, anda perlu mencari tetingkap itu dahulu.",
+        "Muffle memberi anda kekunci redam yang berfungsi daripada mana-mana aplikasi, dan mengingatkan anda apabila anda bercakap semasa diredam. Tekanan AirPods tetap berfungsi dalam FaceTime seperti biasa."
+      ],
+      "native": {
+        "title": "Cara FaceTime sendiri",
+        "items": [
+          "Gerakkan penuding ke atas tetingkap panggilan dan klik butang redam. Klik sekali lagi untuk nyahredam. Orang lain tidak dapat mendengar anda, tetapi anda masih mendengar mereka.",
+          "Dengan AirPods Pro, AirPods 3 atau lebih baharu, atau AirPods Max, tekan tangkai atau Digital Crown semasa panggilan. FaceTime menyokong tekanan ini mulai macOS Sonoma.",
+          "Untuk menapis bunyi bising latar belakang, klik ikon kamera atau mikrofon dalam bar menu semasa panggilan dan pilih Pengasingan Suara dalam Mod Mik."
+        ]
+      },
+      "steps_title": "Redam FaceTime daripada mana-mana aplikasi",
+      "steps": [
+        "Pasang Muffle dan benarkan akses mikrofon.",
+        "Mulakan atau sertai panggilan FaceTime anda.",
+        "Tekan Control-Option-M dalam mana-mana aplikasi untuk meredam. Ikon Muffle bertukar merah dan FaceTime hanya mendengar senyap.",
+        "Tekan sekali lagi untuk nyahredam, atau tahan kekunci semasa diredam untuk bercakap."
+      ],
+      "tips": [
+        "Semasa panggilan FaceTime, tekanan AirPods kekal dengan FaceTime: Muffle memberi laluan dan menunjukkannya dalam panelnya. Pintasan dan ikon bar menu Muffle masih meredam anda.",
+        "Jika anda mula bercakap semasa diredam, Muffle memaparkan peringatan “Anda diredam”."
+      ],
+      "faq": [
+        {
+          "q": "Adakah pintasan papan kekunci untuk meredam FaceTime pada Mac?",
+          "a": "Panduan FaceTime Apple hanya menerangkan butang redam dalam tetingkap panggilan. Pintasan Control-Option-M Muffle meredam anda dalam FaceTime dan semua aplikasi lain, walaupun FaceTime berada di latar belakang."
+        },
+        {
+          "q": "Bolehkah saya meredam FaceTime dengan AirPods pada Mac?",
+          "a": "Boleh. Mulai macOS Sonoma, tekan tangkai AirPods, atau Digital Crown pada AirPods Max, semasa panggilan."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods dengan Discord pada Mac: mikrofon, bunyi dan redam",
+      "description": "Sediakan AirPods dalam Discord pada Mac, baiki bunyi yang jadi hambar apabila mikrofonnya hidup, dan redam dengan satu tekanan atau satu kekunci daripada mana-mana aplikasi.",
+      "h1": "Cara menggunakan AirPods dengan Discord pada Mac",
+      "intro": [
+        "AirPods berfungsi dalam Discord pada Mac, tetapi dua perkara sering mengejutkan: Discord mungkin terus menggunakan mikrofon lain, dan sebaik sahaja mikrofon AirPods hidup, semua yang anda dengar jadi hambar.",
+        "Begini cara menyediakannya, mendapatkan semula kualiti bunyi penuh dan meredam dengan AirPods atau satu kekunci."
+      ],
+      "native": {
+        "title": "Sediakan AirPods dalam Discord",
+        "items": [
+          "Sambungkan AirPods ke Mac dahulu. Jika AirPods sedang memainkan bunyi dari iPhone, pilih AirPods pada Mac melalui Pusat Kawalan atau tetapan Bluetooth.",
+          "Dalam Discord, buka Tetapan Pengguna, kemudian bahagian suara dan video, dan pilih AirPods sebagai peranti input dan output.",
+          "Selagi mikrofon AirPods digunakan, Bluetooth menukarnya ke mod panggilan dan bunyi jadi lebih teruk. Untuk kualiti penuh, pilih mikrofon Mac sebagai input dan kekalkan AirPods sebagai output.",
+          "Pintasan redam Discord sendiri pada Mac ialah Command-Shift-M."
+        ]
+      },
+      "steps_title": "Redam Discord dengan AirPods",
+      "steps": [
+        "Pasang Muffle dan benarkan akses mikrofon.",
+        "Sertai saluran suara Discord.",
+        "Tekan tangkai AirPods, atau Digital Crown pada AirPods Max, untuk meredam. Tekan sekali lagi untuk nyahredam.",
+        "Atau tekan Control-Option-M dalam mana-mana aplikasi, dan tahan kekunci semasa diredam untuk bercakap."
+      ],
+      "tips": [
+        "Biarkan “Cadangkan mik terbaik untuk bilik” kekal aktif: dalam bilik yang senyap, Muffle mencadangkan mikrofon Mac supaya AirPods terus bermain dengan kualiti penuh.",
+        "Kunci paras mikrofon anda supaya gandaan automatik Discord tidak asyik mengubahnya."
+      ],
+      "faq": [
+        {
+          "q": "Mengapa bunyi Discord teruk dengan AirPods pada Mac?",
+          "a": "Apabila aplikasi menggunakan mikrofon AirPods, Bluetooth menukarnya ke mod panggilan berkualiti lebih rendah. Gunakan mikrofon Mac sebagai input untuk mengekalkan bunyi penuh."
+        },
+        {
+          "q": "Bolehkah saya meredam Discord dengan menekan AirPods?",
+          "a": "Boleh, dengan Muffle. Tekan tangkai semasa panggilan suara untuk meredam atau nyahredam, walaupun Discord berada di latar belakang."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Teams tidak guna mikrofon AirPods pada Mac? Cara membaikinya",
+      "description": "Microsoft Teams pada Mac tidak dapat mendengar anda melalui AirPods? Semak sambungan, peranti dalam Teams dan kebenaran mikrofon, kemudian redam dengan satu tekanan.",
+      "h1": "Teams tidak menggunakan mikrofon AirPods anda pada Mac?",
+      "intro": [
+        "Apabila Teams tidak dapat mendengar anda melalui AirPods, puncanya hampir selalu salah satu daripada tiga perkara: AirPods bersambung ke peranti lain, Teams ditetapkan kepada mikrofon lain, atau Teams tidak dibenarkan menggunakan mikrofon.",
+        "Begini cara menyemak setiap satu, dan cara meredam Teams dengan AirPods setelah semuanya berfungsi."
+      ],
+      "native": {
+        "title": "Baiki langkah demi langkah",
+        "items": [
+          "Pastikan AirPods bersambung ke Mac, bukan ke iPhone. Pilih AirPods dalam Pusat Kawalan atau tetapan Bluetooth.",
+          "Dalam Teams, buka Tetapan, kemudian bahagian peranti, dan pilih AirPods sebagai mikrofon. Jika tiada dalam senarai, keluar daripada Teams dan buka semula.",
+          "Buka Tetapan Sistem, kemudian Privasi & Keselamatan, kemudian Mikrofon, dan pastikan Microsoft Teams dihidupkan.",
+          "Teams dalam pelayar memerlukan kebenaran pelayar. Benarkan mikrofon apabila pelayar bertanya."
+        ]
+      },
+      "steps_title": "Redam Teams dengan AirPods",
+      "steps": [
+        "Pasang Muffle dan benarkan akses mikrofon.",
+        "Sertai mesyuarat Teams anda dengan AirPods bersambung.",
+        "Tekan tangkai AirPods, atau Control-Option-M dalam mana-mana aplikasi, untuk meredam. Ikon dalam bar menu bertukar merah.",
+        "Tekan sekali lagi untuk nyahredam. Panel Muffle juga menunjukkan mikrofon yang sedang digunakan."
+      ],
+      "tips": [
+        "Jika AirPods berbunyi hambar dalam mesyuarat, itu mod panggilannya, bukan kerosakan. Menggunakan mikrofon Mac sebagai input mengembalikan kualiti penuh.",
+        "Teams mungkin masih menunjukkan mikrofon anda hidup, kerana Muffle meredam mikrofon itu sendiri, bukan butang dalam Teams. Semua orang mendengar senyap selagi ikon Muffle merah."
+      ],
+      "faq": [
+        {
+          "q": "Mengapa Teams tidak mengesan mikrofon AirPods saya pada Mac?",
+          "a": "Biasanya AirPods bersambung ke peranti lain, Teams ditetapkan kepada mikrofon lain, atau Teams tiada kebenaran mikrofon. Semak ketiga-tiganya, kemudian mulakan semula Teams."
+        },
+        {
+          "q": "Adakah tekanan AirPods meredam Teams?",
+          "a": "Bergantung pada versi Teams anda, kerana Teams boleh mengendalikan tekanan itu sendiri. Pintasan dan ikon bar menu Muffle meredam anda dalam apa jua keadaan."
+        }
+      ]
     }
   ],
   "support": {

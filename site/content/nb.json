@@ -986,6 +986,205 @@
           "a": "Nei. Stemmeisolasjon fjerner bakgrunnsstøy mens du snakker. Å dempe stopper all lyd fra mikrofonen. Muffle demper selve mikrofonen med AirPods eller én snarvei, i alle apper."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Hvilken app bruker mikrofonen på Mac? Den oransje prikken forklart",
+      "description": "En oransje prikk i menylinjen betyr at en app bruker mikrofonen på Macen din. Slik ser du hvilken, stopper den og demper mikrofonen for alle apper.",
+      "h1": "Hvilken app bruker mikrofonen på Macen din?",
+      "intro": [
+        "Når en app slår på mikrofonen på Macen, vises en oransje prikk øverst til høyre i menylinjen. Den blir stående så lenge mikrofonen er i bruk.",
+        "Prikken forteller at noe lytter, men ikke hva. Slik finner du appen, stopper den og sørger for at ingen app hører deg når du ikke vil."
+      ],
+      "native": {
+        "title": "Sjekk med bare macOS",
+        "items": [
+          "Klikk på den oransje prikken. Den hører til Kontrollsenter og viser hvilken app som bruker mikrofonen akkurat nå.",
+          "En grønn prikk betyr at en app bruker kameraet.",
+          "Vil du stoppe en app for godt, åpner du Systeminnstillinger, deretter Personvern og sikkerhet og Mikrofon, og slår den av. Listen viser hvilke apper som har lov til å bruke mikrofonen, ikke hvilken som bruker den nå.",
+          "Blir prikken stående etter en samtale, kan en nettleserfane eller en samtaleapp fortsatt ha mikrofonen. Lukk fanen eller avslutt appen."
+        ]
+      },
+      "steps_title": "Se den og demp med Muffle",
+      "steps": [
+        "Installer Muffle og klikk på symbolet i menylinjen.",
+        "Øverst i panelet står det hvilken app som har mikrofonen din, for eksempel «Google Chrome bruker mikrofonen din», med en nivåmåler i sanntid.",
+        "Trykk på Control-Tilvalg-M for å dempe. Muffle slår av selve mikrofonen, så den appen og alle andre bare hører stillhet.",
+        "Slå på «Demp når skjermen låses» så mikrofonen aldri står åpen mens du er borte."
+      ],
+      "tips": [
+        "Under samtaler holder Muffle også en stille forbindelse til mikrofonen for å ta imot trykket på AirPods. Ingenting tas opp, og forbindelsen avsluttes med samtalen.",
+        "Muffle-symbolet blir rødt så lenge mikrofonen er av, uansett hvilken app du er i."
+      ],
+      "faq": [
+        {
+          "q": "Hva betyr den oransje prikken på Macen min?",
+          "a": "En app bruker mikrofonen din. Klikk på prikken for å se hvilken."
+        },
+        {
+          "q": "Hvordan hindrer jeg alle apper i å høre meg på en gang?",
+          "a": "Demp selve mikrofonen. Med Muffle slår én snarvei eller et trykk på AirPods av alle mikrofoner til du slår dem på igjen."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Slik slår du av den innebygde mikrofonen på en MacBook",
+      "description": "macOS har ingen av-bryter for den innebygde mikrofonen. Hva hvert alternativ faktisk gjør, fra inndatavolum til lukket lokk, og hvordan du demper alle mikrofoner på en gang.",
+      "h1": "Slik slår du av den innebygde mikrofonen på en MacBook",
+      "intro": [
+        "Det finnes ingen innstilling i macOS som slår av den innebygde mikrofonen. Du kan skru den ned, blokkere den for enkelte apper eller bruke en annen mikrofon, men ingenting av dette er en ekte av-bryter.",
+        "Slik virker hvert alternativ egentlig, og slik demper du den innebygde mikrofonen, og alle andre, med én tast."
+      ],
+      "native": {
+        "title": "Alternativene dine i macOS",
+        "items": [
+          "Skru ned: Åpne Systeminnstillinger, deretter Lyd og Inndata, velg mikrofonen i MacBooken og dra skyveknappen for inndatavolum helt til venstre. Dette er et nivå, ikke en bryter, og apper kan skru det opp igjen.",
+          "Blokker den for én app: Åpne Personvern og sikkerhet i Systeminnstillinger, deretter Mikrofon, og slå av appen. Da kan den ikke bruke noen mikrofon i det hele tatt.",
+          "Bruk en annen mikrofon: Velg AirPods eller en ekstern mikrofon som inndata i lydinnstillingene. Apper som følger systemets standard, bytter med.",
+          "Lukk lokket: På MacBook-maskiner med Apple-chip eller T2-brikke kobles den innebygde mikrofonen fra i maskinvaren mens lokket er lukket."
+        ]
+      },
+      "steps_title": "Demp den i alle apper med Muffle",
+      "steps": [
+        "Installer Muffle og gi tilgang til mikrofonen.",
+        "Trykk på Control-Tilvalg-M. Muffle demper alle mikrofoner, også den innebygde, så alle apper bare hører stillhet.",
+        "Symbolet i menylinjen blir rødt så lenge mikrofonen er av. Trykk på snarveien igjen for å slå den på.",
+        "Slå på «Start hver samtale dempet» for å bli med i hver samtale med mikrofonen av."
+      ],
+      "tips": [
+        "Når du avslutter Muffle, er mikrofonen alltid på igjen.",
+        "Noen mikrofoner fanger fortsatt opp lyd på laveste inndatavolum. Demping stopper all lyd fra mikrofonen."
+      ],
+      "faq": [
+        {
+          "q": "Kan jeg slå av den innebygde mikrofonen på en Mac for godt?",
+          "a": "Ikke med en innstilling i macOS. Du kan blokkere hver app under Personvern og sikkerhet, eller dempe alle mikrofoner med Muffle, som forblir dempet til du slår dem på eller avslutter appen."
+        },
+        {
+          "q": "Slås mikrofonen av når jeg lukker lokket på MacBooken?",
+          "a": "Ja. På MacBook-maskiner med Apple-chip eller T2-brikke kobles den innebygde mikrofonen fra i maskinvaren mens lokket er lukket. AirPods eller en ekstern mikrofon virker fortsatt."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Slik demper du FaceTime på Mac: knapp, AirPods eller snarvei",
+      "description": "Demp deg selv i en FaceTime-samtale på Macen med knappen i samtalevinduet, et trykk på AirPods eller en snarvei som virker mens FaceTime er i bakgrunnen.",
+      "h1": "Slik demper du deg selv i FaceTime på en Mac",
+      "intro": [
+        "I FaceTime på Mac vises dempeknappen først når du flytter pekeren over samtalevinduet. Jobber du i en annen app under samtalen, må du først finne det vinduet.",
+        "Muffle gir deg en dempetast som virker fra alle apper, og minner deg på det hvis du snakker mens du er dempet. Trykket på AirPods virker i FaceTime som før."
+      ],
+      "native": {
+        "title": "FaceTimes egne måter å dempe på",
+        "items": [
+          "Flytt pekeren over samtalevinduet og klikk på dempeknappen. Klikk igjen for å slå på lyden. De andre hører deg ikke, men du hører dem fortsatt.",
+          "Med AirPods Pro, AirPods 3 eller nyere eller AirPods Max trykker du på stilken eller Digital Crown under samtalen. FaceTime støtter trykket fra og med macOS Sonoma.",
+          "Vil du filtrere bort bakgrunnsstøy, klikker du under samtalen på kamera- eller mikrofonsymbolet i menylinjen og velger Stemmeisolasjon under Mikrofonmodus."
+        ]
+      },
+      "steps_title": "Demp FaceTime fra hvilken som helst app",
+      "steps": [
+        "Installer Muffle og gi tilgang til mikrofonen.",
+        "Start FaceTime-samtalen din, eller bli med i den.",
+        "Trykk på Control-Tilvalg-M i hvilken som helst app for å dempe. Muffle-symbolet blir rødt, og FaceTime hører bare stillhet.",
+        "Trykk igjen for å slå på lyden, eller hold tastene inne mens du er dempet for å snakke."
+      ],
+      "tips": [
+        "Under FaceTime-samtaler blir trykket på AirPods hos FaceTime: Muffle trer til side og viser det i panelet sitt. Snarveien og symbolet i menylinjen demper deg fortsatt.",
+        "Begynner du å snakke mens du er dempet, viser Muffle påminnelsen «Du er dempet»."
+      ],
+      "faq": [
+        {
+          "q": "Finnes det en tastatursnarvei for å dempe FaceTime på en Mac?",
+          "a": "Apples veiledning for FaceTime beskriver bare dempeknappen i samtalevinduet. Med Control-Tilvalg-M demper Muffle deg i FaceTime og alle andre apper, også når FaceTime er i bakgrunnen."
+        },
+        {
+          "q": "Kan jeg dempe FaceTime med AirPods på en Mac?",
+          "a": "Ja. Fra og med macOS Sonoma trykker du på stilken på AirPods, eller på Digital Crown på AirPods Max, under samtalen."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods med Discord på Mac: mikrofon, lyd og demping",
+      "description": "Sett opp AirPods i Discord på Macen, fiks den flate lyden når mikrofonen deres slås på, og demp med et trykk eller én tast fra alle apper.",
+      "h1": "Slik bruker du AirPods med Discord på en Mac",
+      "intro": [
+        "AirPods virker i Discord på Mac, men to ting overrasker mange: Discord kan fortsette å bruke en annen mikrofon, og så snart AirPods-mikrofonen er på, låter alt du hører flatt.",
+        "Slik setter du dem opp, får tilbake full lydkvalitet og demper med AirPods eller én tast."
+      ],
+      "native": {
+        "title": "Sett opp AirPods i Discord",
+        "items": [
+          "Koble først AirPods til Macen. Spiller de fra iPhonen, velger du dem på Macen i Kontrollsenter eller i Bluetooth-innstillingene.",
+          "Åpne Brukerinnstillinger i Discord, deretter delen for tale og video, og velg AirPods som inndata- og utdataenhet.",
+          "Mens AirPods-mikrofonen er i bruk, setter Bluetooth dem i samtalemodus, og lyden blir dårligere. For full kvalitet velger du mikrofonen på Macen som inndata og beholder AirPods som utdata.",
+          "Discords egen snarvei for å dempe på Mac er Kommando-Skift-M."
+        ]
+      },
+      "steps_title": "Demp Discord med AirPods",
+      "steps": [
+        "Installer Muffle og gi tilgang til mikrofonen.",
+        "Bli med i en talekanal i Discord.",
+        "Trykk på stilken på AirPods, eller på Digital Crown på AirPods Max, for å dempe. Trykk igjen for å slå på lyden.",
+        "Eller trykk på Control-Tilvalg-M i hvilken som helst app, og hold tastene inne mens du er dempet for å snakke."
+      ],
+      "tips": [
+        "La «Foreslå den beste mikrofonen for rommet» være på: I et stille rom foreslår Muffle mikrofonen på Macen, så AirPods fortsetter å spille i full kvalitet.",
+        "Lås mikrofonnivået, så Discords automatiske forsterkning ikke stadig endrer det."
+      ],
+      "faq": [
+        {
+          "q": "Hvorfor låter Discord dårlig med AirPods på Mac?",
+          "a": "Når en app bruker AirPods-mikrofonen, setter Bluetooth dem i en samtalemodus med lavere kvalitet. Bruk mikrofonen på Macen som inndata for å beholde full lyd."
+        },
+        {
+          "q": "Kan jeg dempe Discord med et trykk på AirPods?",
+          "a": "Ja, med Muffle. Trykk på stilken under en talesamtale for å dempe eller slå på lyden, også når Discord er i bakgrunnen."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Bruker ikke Teams AirPods-mikrofonen på Mac? Slik fikser du det",
+      "description": "Hører ikke Microsoft Teams deg gjennom AirPods på Macen? Sjekk tilkoblingen, enhetene i Teams og tilgangen til mikrofonen, og demp deretter med et trykk.",
+      "h1": "Bruker ikke Teams mikrofonen i AirPods på en Mac?",
+      "intro": [
+        "Når Teams ikke hører deg gjennom AirPods, skyldes det nesten alltid én av tre ting: AirPods er koblet til en annen enhet, Teams er satt til en annen mikrofon, eller Teams har ikke lov til å bruke mikrofonen.",
+        "Slik sjekker du hvert punkt, og slik demper du Teams med AirPods når det virker."
+      ],
+      "native": {
+        "title": "Fiks det steg for steg",
+        "items": [
+          "Sørg for at AirPods er koblet til Macen og ikke til iPhonen. Velg dem i Kontrollsenter eller i Bluetooth-innstillingene.",
+          "Åpne Innstillinger i Teams, deretter delen for enheter, og velg AirPods som mikrofon. Står de ikke på listen, avslutter du Teams og åpner det igjen.",
+          "Åpne Systeminnstillinger, deretter Personvern og sikkerhet og Mikrofon, og sjekk at Microsoft Teams er slått på.",
+          "Teams i en nettleser trenger i stedet nettleserens tillatelse. Tillat mikrofonen når nettleseren spør."
+        ]
+      },
+      "steps_title": "Demp Teams med AirPods",
+      "steps": [
+        "Installer Muffle og gi tilgang til mikrofonen.",
+        "Bli med i Teams-møtet ditt med AirPods tilkoblet.",
+        "Trykk på stilken på AirPods, eller på Control-Tilvalg-M i hvilken som helst app, for å dempe. Symbolet i menylinjen blir rødt.",
+        "Trykk igjen for å slå på lyden. Muffle-panelet viser også hvilken mikrofon som er i bruk."
+      ],
+      "tips": [
+        "Låter AirPods flatt i møtet, er det samtalemodusen deres og ikke en feil. Med mikrofonen på Macen som inndata får du full kvalitet tilbake.",
+        "Teams kan fortsatt vise mikrofonen som på, fordi Muffle demper selve mikrofonen og ikke knappen i Teams. Alle hører stillhet så lenge Muffle-symbolet er rødt."
+      ],
+      "faq": [
+        {
+          "q": "Hvorfor finner ikke Teams mikrofonen i AirPods på Mac?",
+          "a": "Som regel er AirPods koblet til en annen enhet, Teams er satt til en annen mikrofon, eller Teams mangler tilgang til mikrofonen. Sjekk de tre punktene og start Teams på nytt."
+        },
+        {
+          "q": "Demper et trykk på AirPods Teams?",
+          "a": "Det avhenger av versjonen din av Teams, fordi Teams kan håndtere trykket selv. Snarveien og menylinjesymbolet i Muffle demper deg uansett."
+        }
+      ]
     }
   ],
   "support": {

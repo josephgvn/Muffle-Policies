@@ -986,6 +986,205 @@
           "a": "Nee. Stemisolatie haalt achtergrondgeluid weg terwijl je praat. Dempen stopt al het geluid van je microfoon. Muffle dempt de microfoon zelf met je AirPods of één sneltoets, in elke app."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Welke app gebruikt mijn microfoon op de Mac? De oranje stip",
+      "description": "Een oranje stip in de menubalk betekent dat een app de microfoon van je Mac gebruikt. Zo zie je welke, stop je hem en demp je je microfoon voor alle apps.",
+      "h1": "Welke app gebruikt je microfoon op een Mac?",
+      "intro": [
+        "Als een app de microfoon van je Mac aanzet, verschijnt rechtsboven in de menubalk een oranje stip. Die blijft staan zolang de microfoon in gebruik is.",
+        "De stip vertelt je dat er iets meeluistert, maar niet wat. Zo vind je de app, stop je hem en zorg je dat geen enkele app je hoort als je dat niet wilt."
+      ],
+      "native": {
+        "title": "Controleren met alleen macOS",
+        "items": [
+          "Klik op de oranje stip. Die hoort bij het bedieningspaneel en laat zien welke app je microfoon op dit moment gebruikt.",
+          "Een groene stip betekent dat een app de camera gebruikt.",
+          "Wil je een app voorgoed tegenhouden, open dan Systeeminstellingen, dan Privacy en beveiliging, dan Microfoon, en zet de app uit. Die lijst toont welke apps de microfoon mogen gebruiken, niet welke hem nu gebruikt.",
+          "Blijft de stip staan na een gesprek, dan heeft een browsertabblad of een gespreksapp misschien nog de microfoon. Sluit het tabblad of stop de app."
+        ]
+      },
+      "steps_title": "Zien en dempen met Muffle",
+      "steps": [
+        "Installeer Muffle en klik op het symbool in de menubalk.",
+        "Bovenaan het paneel staat welke app je microfoon heeft, bijvoorbeeld „Google Chrome gebruikt je microfoon”, met een live niveaumeter.",
+        "Druk op Control-Option-M om te dempen. Muffle zet de microfoon zelf uit, dus die app en alle andere horen alleen stilte.",
+        "Zet „Dempen wanneer het scherm wordt vergrendeld” aan, zodat je microfoon nooit openstaat als je weg bent."
+      ],
+      "tips": [
+        "Tijdens gesprekken houdt Muffle zelf ook een stille verbinding met de microfoon om de druk op je AirPods te ontvangen. Er wordt niets opgenomen en de verbinding stopt met het gesprek.",
+        "Het Muffle-symbool wordt rood zolang de microfoon uit staat, in welke app je ook bent."
+      ],
+      "faq": [
+        {
+          "q": "Wat betekent de oranje stip op mijn Mac?",
+          "a": "Een app gebruikt je microfoon. Klik op de stip om te zien welke."
+        },
+        {
+          "q": "Hoe zorg ik dat geen enkele app me nog hoort?",
+          "a": "Demp de microfoon zelf. Met Muffle zet één sneltoets of een druk op je AirPods elke microfoon uit tot je hem weer aanzet."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "De ingebouwde microfoon van een MacBook uitzetten",
+      "description": "macOS heeft geen uitknop voor de ingebouwde microfoon. Wat elke optie echt doet, van invoervolume tot een dichte klep, en hoe je alle microfoons tegelijk dempt.",
+      "h1": "Zo zet je de ingebouwde microfoon van een MacBook uit",
+      "intro": [
+        "Geen enkele instelling in macOS zet de ingebouwde microfoon uit. Je kunt hem zachter zetten, voor losse apps blokkeren of een andere microfoon gebruiken, maar geen daarvan is een echte uitknop.",
+        "Zo werkt elke optie echt, en zo demp je de ingebouwde microfoon, en alle andere, met één toets."
+      ],
+      "native": {
+        "title": "Je opties in macOS",
+        "items": [
+          "Zachter zetten: open Systeeminstellingen, dan Geluid, dan Invoer, kies de microfoon van de MacBook en sleep het invoervolume helemaal naar links. Dit is een niveau, geen schakelaar, en apps kunnen het weer verhogen.",
+          "Voor één app blokkeren: open in Systeeminstellingen Privacy en beveiliging, dan Microfoon, en zet de app uit. Die kan dan geen enkele microfoon meer gebruiken.",
+          "Een andere microfoon gebruiken: kies AirPods of een externe microfoon als invoer in de geluidsinstellingen. Apps die de systeemstandaard volgen, schakelen mee.",
+          "De klep sluiten: bij MacBooks met Apple silicon of een T2-chip wordt de ingebouwde microfoon via de hardware losgekoppeld zolang de klep dicht is."
+        ]
+      },
+      "steps_title": "Dempen in elke app met Muffle",
+      "steps": [
+        "Installeer Muffle en geef microfoontoegang.",
+        "Druk op Control-Option-M. Muffle dempt alle microfoons, ook de ingebouwde, dus elke app hoort alleen stilte.",
+        "Het symbool in de menubalk wordt rood zolang de microfoon uit staat. Druk nogmaals op de sneltoets om hem weer aan te zetten.",
+        "Zet „Start elk gesprek gedempt” aan om elk gesprek te beginnen met je microfoon uit."
+      ],
+      "tips": [
+        "Als je Muffle stopt, staat je microfoon altijd weer aan.",
+        "Sommige microfoons vangen zelfs op het laagste invoervolume nog geluid op. Dempen houdt al het geluid van de microfoon tegen."
+      ],
+      "faq": [
+        {
+          "q": "Kan ik de ingebouwde microfoon van een Mac voorgoed uitschakelen?",
+          "a": "Niet met een instelling in macOS. Je kunt elke app blokkeren in Privacy en beveiliging, of alle microfoons dempen met Muffle. Die blijven gedempt tot je ze weer aanzet of Muffle stopt."
+        },
+        {
+          "q": "Zet het dichtklappen van de MacBook de microfoon uit?",
+          "a": "Ja. Bij MacBooks met Apple silicon of een T2-chip wordt de ingebouwde microfoon via de hardware losgekoppeld zolang de klep dicht is. AirPods of een externe microfoon werken gewoon."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "FaceTime dempen op de Mac: knop, AirPods of sneltoets",
+      "description": "Demp jezelf in een FaceTime-gesprek op je Mac met de knop in het gespreksvenster, een druk op je AirPods of een sneltoets die werkt terwijl FaceTime op de achtergrond staat.",
+      "h1": "Zo demp je jezelf in FaceTime op een Mac",
+      "intro": [
+        "In FaceTime op de Mac verschijnt de dempknop pas als je de aanwijzer over het gespreksvenster beweegt. Werk je tijdens het gesprek in een andere app, dan moet je dat venster eerst zoeken.",
+        "Muffle geeft je een dempknop die in elke app werkt en waarschuwt je als je praat terwijl je gedempt bent. De druk op je AirPods blijft in FaceTime gewoon werken."
+      ],
+      "native": {
+        "title": "De eigen manieren van FaceTime om te dempen",
+        "items": [
+          "Beweeg de aanwijzer over het gespreksvenster en klik op de dempknop. Klik nogmaals om het dempen op te heffen. De anderen horen je niet, maar jij hoort hen nog wel.",
+          "Met AirPods Pro, AirPods 3 of nieuwer of AirPods Max druk je tijdens het gesprek op het steeltje of de Digital Crown. FaceTime ondersteunt die druk vanaf macOS Sonoma.",
+          "Om achtergrondgeluid weg te filteren, klik je tijdens het gesprek op het camera- of microfoonsymbool in de menubalk en kies je Stemisolatie onder Microfoonmodus."
+        ]
+      },
+      "steps_title": "FaceTime dempen vanuit elke app",
+      "steps": [
+        "Installeer Muffle en geef microfoontoegang.",
+        "Start je FaceTime-gesprek of neem eraan deel.",
+        "Druk in een willekeurige app op Control-Option-M om te dempen. Het Muffle-symbool wordt rood en FaceTime hoort alleen stilte.",
+        "Druk nogmaals om het dempen op te heffen, of houd de toetsen ingedrukt terwijl je gedempt bent om te praten."
+      ],
+      "tips": [
+        "Tijdens FaceTime-gesprekken blijft de druk op je AirPods bij FaceTime: Muffle doet een stap opzij en meldt dat in het paneel. De sneltoets en het menubalksymbool dempen je nog steeds.",
+        "Begin je te praten terwijl je gedempt bent, dan toont Muffle de melding „Je bent gedempt”."
+      ],
+      "faq": [
+        {
+          "q": "Is er een sneltoets om FaceTime te dempen op een Mac?",
+          "a": "De FaceTime-handleiding van Apple beschrijft alleen de dempknop in het gespreksvenster. Met Control-Option-M dempt Muffle je in FaceTime en elke andere app, ook als FaceTime op de achtergrond staat."
+        },
+        {
+          "q": "Kan ik FaceTime op een Mac dempen met AirPods?",
+          "a": "Ja. Vanaf macOS Sonoma druk je tijdens het gesprek op het steeltje van je AirPods, of op de Digital Crown van AirPods Max."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods met Discord op de Mac: microfoon, geluid en dempen",
+      "description": "Stel AirPods in Discord op je Mac in, los het doffe geluid op zodra hun microfoon aangaat, en demp jezelf met een druk of één toets vanuit elke app.",
+      "h1": "Zo gebruik je AirPods met Discord op een Mac",
+      "intro": [
+        "AirPods werken in Discord op de Mac, maar twee dingen overvallen veel mensen: Discord kan een andere microfoon blijven gebruiken, en zodra de AirPods-microfoon aan is, klinkt alles wat je hoort dof.",
+        "Zo stel je ze in, krijg je het volle geluid terug en demp je jezelf met je AirPods of één toets."
+      ],
+      "native": {
+        "title": "AirPods instellen in Discord",
+        "items": [
+          "Verbind de AirPods eerst met je Mac. Spelen ze af via je iPhone, kies ze dan op de Mac in het bedieningspaneel of in de Bluetooth-instellingen.",
+          "Open in Discord de Gebruikersinstellingen, dan Spraak en video, en kies de AirPods als invoer- en uitvoerapparaat.",
+          "Zolang de AirPods-microfoon in gebruik is, zet Bluetooth ze in gespreksmodus en wordt het geluid slechter. Voor volle kwaliteit kies je de microfoon van je Mac als invoer en houd je de AirPods als uitvoer.",
+          "De eigen sneltoets van Discord om te dempen op de Mac is Command-Shift-M."
+        ]
+      },
+      "steps_title": "Discord dempen met je AirPods",
+      "steps": [
+        "Installeer Muffle en geef microfoontoegang.",
+        "Ga naar een spraakkanaal in Discord.",
+        "Druk op het steeltje van je AirPods, of op de Digital Crown van AirPods Max, om te dempen. Druk nogmaals om het dempen op te heffen.",
+        "Of tik in een willekeurige app op Control-Option-M en houd de toetsen ingedrukt terwijl je gedempt bent om te praten."
+      ],
+      "tips": [
+        "Laat „Stel de beste microfoon voor de ruimte voor” aan staan: in een stille ruimte stelt Muffle de microfoon van je Mac voor, zodat je AirPods in volle kwaliteit blijven afspelen.",
+        "Vergrendel je microfoonniveau, zodat de automatische versterking van Discord het niet steeds verandert."
+      ],
+      "faq": [
+        {
+          "q": "Waarom klinkt Discord slecht met AirPods op een Mac?",
+          "a": "Als een app de AirPods-microfoon gebruikt, zet Bluetooth ze in een gespreksmodus met lagere kwaliteit. Gebruik de microfoon van je Mac als invoer om het volle geluid te houden."
+        },
+        {
+          "q": "Kan ik Discord dempen met een druk op mijn AirPods?",
+          "a": "Ja, met Muffle. Druk tijdens een spraakgesprek op het steeltje om te dempen of het dempen op te heffen, ook als Discord op de achtergrond staat."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Teams gebruikt je AirPods-microfoon niet op de Mac? Zo los je het op",
+      "description": "Hoort Microsoft Teams op je Mac je niet via je AirPods? Controleer de verbinding, de apparaten in Teams en de microfoontoegang, en demp jezelf daarna met een druk.",
+      "h1": "Gebruikt Teams de microfoon van je AirPods niet op een Mac?",
+      "intro": [
+        "Als Teams je niet hoort via je AirPods, ligt het bijna altijd aan een van drie dingen: de AirPods zijn met een ander apparaat verbonden, Teams staat op een andere microfoon, of Teams mag de microfoon niet gebruiken.",
+        "Zo controleer je elk punt, en zo demp je Teams met je AirPods zodra het werkt."
+      ],
+      "native": {
+        "title": "Stap voor stap oplossen",
+        "items": [
+          "Zorg dat de AirPods met de Mac verbonden zijn en niet met je iPhone. Kies ze in het bedieningspaneel of in de Bluetooth-instellingen.",
+          "Open in Teams de Instellingen, dan Apparaten, en kies de AirPods als microfoon. Staan ze er niet bij, stop Teams dan en open het opnieuw.",
+          "Open Systeeminstellingen, dan Privacy en beveiliging, dan Microfoon, en controleer of Microsoft Teams aan staat.",
+          "Teams in een browser heeft in plaats daarvan toestemming van de browser nodig. Sta de microfoon toe als de browser erom vraagt."
+        ]
+      },
+      "steps_title": "Teams dempen met je AirPods",
+      "steps": [
+        "Installeer Muffle en geef microfoontoegang.",
+        "Neem deel aan je Teams-vergadering met de AirPods verbonden.",
+        "Druk op het steeltje van je AirPods, of in een willekeurige app op Control-Option-M, om te dempen. Het symbool in de menubalk wordt rood.",
+        "Druk nogmaals om het dempen op te heffen. Het Muffle-paneel laat ook zien welke microfoon in gebruik is."
+      ],
+      "tips": [
+        "Klinken de AirPods dof in de vergadering, dan is dat hun gespreksmodus en geen storing. Met de microfoon van je Mac als invoer krijg je de volle kwaliteit terug.",
+        "Teams kan je microfoon nog als aan tonen, omdat Muffle de microfoon zelf dempt en niet de knop in Teams. Iedereen hoort stilte zolang het Muffle-symbool rood is."
+      ],
+      "faq": [
+        {
+          "q": "Waarom herkent Teams de microfoon van mijn AirPods niet op een Mac?",
+          "a": "Meestal zijn de AirPods met een ander apparaat verbonden, staat Teams op een andere microfoon of heeft Teams geen microfoontoegang. Controleer die drie punten en start Teams opnieuw."
+        },
+        {
+          "q": "Dempt een druk op mijn AirPods Teams?",
+          "a": "Dat hangt af van je versie van Teams, want Teams kan de druk zelf afhandelen. De sneltoets en het menubalksymbool van Muffle dempen je in elk geval."
+        }
+      ]
     }
   ],
   "support": {

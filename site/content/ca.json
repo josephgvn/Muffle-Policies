@@ -986,6 +986,205 @@
           "a": "No. L'aïllament de veu elimina el soroll de fons mentre parles. Silenciar talla tot el so del micròfon. Muffle silencia el micròfon mateix amb els AirPods o una drecera, a totes les apps."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Quina app fa servir el micròfon del Mac? El punt taronja",
+      "description": "Un punt taronja a la barra de menús vol dir que una app fa servir el micròfon del Mac. Com veure quina és, aturar-la i silenciar el micròfon per a totes les apps.",
+      "h1": "Quina app fa servir el micròfon del teu Mac?",
+      "intro": [
+        "Quan una app activa el micròfon del Mac, apareix un punt taronja a dalt a la dreta de la barra de menús. Hi és mentre el micròfon està en ús.",
+        "El punt et diu que alguna cosa escolta, però no què. Així trobes l'app, l'atures i t'assegures que cap app no et senti quan no vols."
+      ],
+      "native": {
+        "title": "Comprova-ho només amb el macOS",
+        "items": [
+          "Fes clic al punt taronja. Forma part del centre de control i mostra quina app fa servir el micròfon ara mateix.",
+          "Un punt verd vol dir que una app fa servir la càmera.",
+          "Per bloquejar una app per sempre, obre Configuració del sistema, després Privacitat i seguretat, després Micròfon, i desactiva-la. Aquesta llista mostra quines apps poden fer servir el micròfon, no quina el fa servir ara.",
+          "Si el punt hi continua després d'una trucada, potser una pestanya del navegador o una app de trucades encara té el micròfon. Tanca la pestanya o surt de l'app."
+        ]
+      },
+      "steps_title": "Veu-ho i silencia't amb Muffle",
+      "steps": [
+        "Instal·la Muffle i fes clic a la seva icona de la barra de menús.",
+        "A dalt del tauler surt l'app que té el teu micròfon, per exemple «Google Chrome està utilitzant el micròfon», amb un indicador de nivell en directe.",
+        "Prem Control-Opció-M per silenciar-te. Muffle apaga el mateix micròfon, així que aquesta app i totes les altres només senten silenci.",
+        "Activa «Silencia quan la pantalla es bloquegi» perquè el micròfon no es quedi mai obert quan no hi ets."
+      ],
+      "tips": [
+        "Durant les trucades, Muffle també manté una connexió silenciosa amb el micròfon per rebre la premuda dels AirPods. No es grava res i s'acaba amb la trucada.",
+        "La icona de Muffle es torna vermella mentre el micròfon està apagat, siguis a l'app que siguis."
+      ],
+      "faq": [
+        {
+          "q": "Què vol dir el punt taronja del meu Mac?",
+          "a": "Una app fa servir el teu micròfon. Fes clic al punt per veure quina."
+        },
+        {
+          "q": "Com evito que totes les apps em sentin alhora?",
+          "a": "Silencia el mateix micròfon. Amb Muffle, una drecera o una premuda dels AirPods apaga tots els micròfons fins que els tornes a activar."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Com apagar el micròfon integrat d'un MacBook",
+      "description": "El macOS no té cap interruptor per al micròfon integrat. Què fa de debò cada opció, del volum d'entrada a tancar la tapa, i com silenciar tots els micròfons alhora.",
+      "h1": "Com apagar el micròfon integrat d'un MacBook",
+      "intro": [
+        "Cap opció del macOS no apaga el micròfon integrat. Pots abaixar-lo, bloquejar-lo per a algunes apps o fer servir un altre micròfon, però res d'això és un interruptor de debò.",
+        "Això és el que fa realment cada opció, i com silenciar el micròfon integrat, i tots els altres, amb una sola tecla."
+      ],
+      "native": {
+        "title": "Les teves opcions al macOS",
+        "items": [
+          "Abaixar-lo: obre Configuració del sistema, després So, després Entrada, tria el micròfon del MacBook i arrossega el volum d'entrada del tot cap a l'esquerra. És un nivell, no un interruptor, i les apps el poden tornar a pujar.",
+          "Bloquejar-lo per a una app: a Configuració del sistema, obre Privacitat i seguretat, després Micròfon, i desactiva l'app. Ja no podrà fer servir cap micròfon.",
+          "Fer servir un altre micròfon: tria uns AirPods o un micròfon extern com a entrada a la configuració de So. Les apps que fan servir el dispositiu del sistema canvien amb ell.",
+          "Tancar la tapa: als MacBook amb xip d'Apple o xip T2, el micròfon integrat es desconnecta per maquinari mentre la tapa està tancada."
+        ]
+      },
+      "steps_title": "Silencia'l a totes les apps amb Muffle",
+      "steps": [
+        "Instal·la Muffle i permet l'accés al micròfon.",
+        "Prem Control-Opció-M. Muffle silencia tots els micròfons, també l'integrat, així que totes les apps només senten silenci.",
+        "La icona de la barra de menús es torna vermella mentre el micròfon està apagat. Torna a prémer la drecera per activar-lo.",
+        "Activa «Inicia totes les trucades silenciades» per entrar a cada trucada amb el micròfon apagat."
+      ],
+      "tips": [
+        "Quan surts de Muffle, el micròfon sempre torna a funcionar.",
+        "Alguns micròfons encara capten so amb el volum d'entrada al mínim. Silenciar atura tot el so del micròfon."
+      ],
+      "faq": [
+        {
+          "q": "Puc desactivar per sempre el micròfon integrat d'un Mac?",
+          "a": "No amb una opció del macOS. Pots bloquejar cada app a Privacitat i seguretat, o silenciar tots els micròfons amb Muffle, que continuen silenciats fins que els activis o surtis de l'app."
+        },
+        {
+          "q": "Tancar la tapa del MacBook apaga el micròfon?",
+          "a": "Sí. Als MacBook amb xip d'Apple o xip T2, el micròfon integrat es desconnecta per maquinari mentre la tapa està tancada. Els AirPods o un micròfon extern continuen funcionant."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Com silenciar-te al FaceTime al Mac: botó, AirPods o drecera",
+      "description": "Silencia't en una trucada de FaceTime al Mac amb el botó de la finestra, una premuda dels AirPods o una drecera que funciona encara que el FaceTime sigui en segon pla.",
+      "h1": "Com silenciar-te al FaceTime en un Mac",
+      "intro": [
+        "Al FaceTime per a Mac, el botó de silenci només apareix quan passes el punter per sobre de la finestra de la trucada. Si treballes en una altra app durant la trucada, primer has de trobar aquesta finestra.",
+        "Muffle et dona una tecla de silenci que funciona des de qualsevol app i t'avisa si parles mentre estàs silenciat. La premuda dels AirPods continua funcionant al FaceTime com sempre."
+      ],
+      "native": {
+        "title": "Les maneres de silenciar del FaceTime",
+        "items": [
+          "Passa el punter per sobre de la finestra de la trucada i fes clic al botó de silenci. Torna a fer clic per activar el so. Els altres no et senten, però tu sí que els sents.",
+          "Amb uns AirPods Pro, AirPods 3 o posteriors, o AirPods Max, prem la vareta o la Digital Crown durant la trucada. El FaceTime admet la premuda des del macOS Sonoma.",
+          "Per filtrar el soroll de fons, durant la trucada fes clic a la icona de càmera o de micròfon de la barra de menús i tria Aïllament de veu a Mode de micròfon."
+        ]
+      },
+      "steps_title": "Silencia el FaceTime des de qualsevol app",
+      "steps": [
+        "Instal·la Muffle i permet l'accés al micròfon.",
+        "Comença la trucada de FaceTime o uneix-t'hi.",
+        "Prem Control-Opció-M des de qualsevol app per silenciar-te. La icona de Muffle es torna vermella i el FaceTime només sent silenci.",
+        "Torna a prémer per activar el so, o mantén premudes les tecles mentre estàs silenciat per parlar."
+      ],
+      "tips": [
+        "A les trucades de FaceTime, la premuda dels AirPods es queda amb el FaceTime: Muffle s'aparta i ho indica al seu tauler. La seva drecera i la icona de la barra de menús et continuen silenciant.",
+        "Si comences a parlar mentre estàs silenciat, Muffle mostra l'avís «Estàs silenciat»."
+      ],
+      "faq": [
+        {
+          "q": "Hi ha una drecera de teclat per silenciar el FaceTime al Mac?",
+          "a": "La guia del FaceTime d'Apple només descriu el botó de silenci de la finestra de la trucada. La drecera Control-Opció-M de Muffle et silencia al FaceTime i a qualsevol altra app, encara que el FaceTime sigui en segon pla."
+        },
+        {
+          "q": "Puc silenciar el FaceTime amb els AirPods al Mac?",
+          "a": "Sí. Des del macOS Sonoma, prem la vareta dels AirPods, o la Digital Crown dels AirPods Max, durant la trucada."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods amb el Discord al Mac: micròfon, so i silenci",
+      "description": "Configura els AirPods al Discord al Mac, arregla el so apagat quan s'activa el seu micròfon i silencia't amb una premuda o una tecla des de qualsevol app.",
+      "h1": "Com fer servir els AirPods amb el Discord en un Mac",
+      "intro": [
+        "Els AirPods funcionen al Discord al Mac, però dues coses sorprenen molta gent: el Discord pot continuar fent servir un altre micròfon, i tan bon punt s'activa el micròfon dels AirPods, tot el que sents sona apagat.",
+        "Així els configures, recuperes el so amb tota la qualitat i et silencies amb els AirPods o amb una tecla."
+      ],
+      "native": {
+        "title": "Configura els AirPods al Discord",
+        "items": [
+          "Primer connecta els AirPods al Mac. Si sonen a l'iPhone, tria'ls al Mac des del centre de control o la configuració de Bluetooth.",
+          "Al Discord, obre la configuració d'usuari, després Veu i vídeo, i tria els AirPods com a dispositiu d'entrada i de sortida.",
+          "Mentre es fa servir el micròfon dels AirPods, el Bluetooth els passa al mode de trucada i el so empitjora. Per tenir tota la qualitat, tria el micròfon del Mac com a entrada i deixa els AirPods com a sortida.",
+          "La drecera del Discord per silenciar-te al Mac és Ordre-Majúscules-M."
+        ]
+      },
+      "steps_title": "Silencia el Discord amb els AirPods",
+      "steps": [
+        "Instal·la Muffle i permet l'accés al micròfon.",
+        "Entra en un canal de veu del Discord.",
+        "Prem la vareta dels AirPods, o la Digital Crown dels AirPods Max, per silenciar-te. Torna a prémer per activar el so.",
+        "O prem Control-Opció-M des de qualsevol app i mantén premudes les tecles mentre estàs silenciat per parlar."
+      ],
+      "tips": [
+        "Deixa activat «Suggereix el millor micròfon per a l'habitació»: en una habitació tranquil·la, Muffle et suggereix el micròfon del Mac perquè els AirPods continuïn sonant amb tota la qualitat.",
+        "Bloqueja el nivell del micròfon perquè el guany automàtic del Discord no el canviï sense parar."
+      ],
+      "faq": [
+        {
+          "q": "Per què el Discord sona malament amb AirPods al Mac?",
+          "a": "Quan una app fa servir el micròfon dels AirPods, el Bluetooth els passa a un mode de trucada de menys qualitat. Fes servir el micròfon del Mac com a entrada per mantenir el so complet."
+        },
+        {
+          "q": "Puc silenciar el Discord amb una premuda dels AirPods?",
+          "a": "Sí, amb Muffle. Prem la vareta durant una trucada de veu per silenciar-te o activar el so, encara que el Discord sigui en segon pla."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "El Teams no fa servir el micròfon dels AirPods al Mac? Solució",
+      "description": "El Microsoft Teams al Mac no et sent amb els AirPods? Revisa la connexió, els dispositius del Teams i el permís del micròfon, i després silencia't amb una premuda.",
+      "h1": "El Teams no fa servir el micròfon dels teus AirPods al Mac?",
+      "intro": [
+        "Quan el Teams no et sent amb els AirPods, gairebé sempre és per una d'aquestes tres coses: els AirPods estan connectats a un altre dispositiu, el Teams té triat un altre micròfon o el Teams no té permís per fer servir el micròfon.",
+        "Així comproves cada cosa i silencies el Teams amb els AirPods quan ja funcioni."
+      ],
+      "native": {
+        "title": "Arregla-ho pas a pas",
+        "items": [
+          "Comprova que els AirPods estan connectats al Mac i no a l'iPhone. Tria'ls al centre de control o a la configuració de Bluetooth.",
+          "Al Teams, obre Configuració, després Dispositius, i tria els AirPods com a micròfon. Si no hi surten, surt del Teams i torna'l a obrir.",
+          "Obre Configuració del sistema, després Privacitat i seguretat, després Micròfon, i comprova que el Microsoft Teams està activat.",
+          "El Teams en un navegador necessita el permís del navegador. Permet el micròfon quan el navegador ho demani."
+        ]
+      },
+      "steps_title": "Silencia el Teams amb els AirPods",
+      "steps": [
+        "Instal·la Muffle i permet l'accés al micròfon.",
+        "Entra a la reunió del Teams amb els AirPods connectats.",
+        "Prem la vareta dels AirPods, o Control-Opció-M des de qualsevol app, per silenciar-te. La icona de la barra de menús es torna vermella.",
+        "Torna a prémer per activar el so. El tauler de Muffle també mostra quin micròfon s'està fent servir."
+      ],
+      "tips": [
+        "Si els AirPods sonen apagats a la reunió, és el seu mode de trucada, no una avaria. Fer servir el micròfon del Mac com a entrada recupera tota la qualitat.",
+        "Pot ser que el Teams continuï mostrant el micròfon activat, perquè Muffle silencia el mateix micròfon i no el botó del Teams. Tothom sent silenci mentre la icona de Muffle és vermella."
+      ],
+      "faq": [
+        {
+          "q": "Per què el Teams no detecta el micròfon dels meus AirPods al Mac?",
+          "a": "Normalment els AirPods estan connectats a un altre dispositiu, el Teams té triat un altre micròfon o no té permís de micròfon. Revisa aquestes tres coses i reinicia el Teams."
+        },
+        {
+          "q": "La premuda dels AirPods silencia el Teams?",
+          "a": "Depèn de la versió del Teams, perquè el Teams pot encarregar-se de la premuda. La drecera de Muffle i la seva icona de la barra de menús et silencien en tots els casos."
+        }
+      ]
     }
   ],
   "support": {

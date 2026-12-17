@@ -986,6 +986,205 @@
           "a": "Không. Tách lời nói loại bỏ tiếng ồn nền khi bạn nói. Tắt tiếng thì chặn mọi âm thanh từ micrô. Muffle tắt tiếng chính micrô bằng AirPods hoặc một phím tắt, trong mọi ứng dụng."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Ứng dụng nào đang dùng micrô trên Mac? Giải thích chấm màu cam",
+      "description": "Chấm màu cam trên thanh menu nghĩa là có ứng dụng đang dùng micrô của Mac. Đây là cách xem đó là ứng dụng nào, dừng nó lại và tắt tiếng micrô cho mọi ứng dụng.",
+      "h1": "Ứng dụng nào đang dùng micrô trên máy Mac của bạn?",
+      "intro": [
+        "Khi một ứng dụng bật micrô của Mac, một chấm màu cam xuất hiện ở góc trên bên phải thanh menu. Chấm này ở đó suốt thời gian micrô đang được dùng.",
+        "Chấm cho biết có thứ gì đó đang nghe, nhưng không cho biết đó là gì. Đây là cách tìm ứng dụng, dừng nó lại và đảm bảo không ứng dụng nào nghe thấy bạn khi bạn không muốn."
+      ],
+      "native": {
+        "title": "Kiểm tra chỉ bằng macOS",
+        "items": [
+          "Bấm vào chấm màu cam. Chấm này thuộc Trung tâm điều khiển và cho biết ứng dụng nào đang dùng micrô của bạn ngay lúc này.",
+          "Chấm màu xanh lá nghĩa là có ứng dụng đang dùng camera.",
+          "Để chặn một ứng dụng vĩnh viễn, hãy mở Cài đặt Hệ thống, chọn Quyền riêng tư & Bảo mật, rồi Micrô, và tắt ứng dụng đó. Danh sách này cho biết ứng dụng nào được phép dùng micrô, chứ không phải ứng dụng nào đang dùng nó.",
+          "Nếu chấm vẫn còn sau cuộc gọi, có thể một tab trình duyệt hoặc một ứng dụng gọi điện vẫn đang giữ micrô. Hãy đóng tab đó hoặc thoát ứng dụng."
+        ]
+      },
+      "steps_title": "Xem và tắt tiếng bằng Muffle",
+      "steps": [
+        "Cài đặt Muffle và bấm vào biểu tượng của nó trên thanh menu.",
+        "Phía trên bảng điều khiển ghi tên ứng dụng đang giữ micrô của bạn, ví dụ “Google Chrome đang sử dụng micrô của bạn”, kèm đồng hồ đo mức âm theo thời gian thực.",
+        "Nhấn Control-Option-M để tắt tiếng. Muffle tắt chính micrô, nên ứng dụng đó và mọi ứng dụng khác chỉ nghe thấy im lặng.",
+        "Bật “Tắt tiếng khi khóa màn hình” để micrô không bao giờ bị bỏ mở khi bạn rời máy."
+      ],
+      "tips": [
+        "Trong cuộc gọi, Muffle cũng giữ một kết nối im lặng với micrô để nhận thao tác nhấn AirPods. Không có gì được ghi lại, và kết nối kết thúc cùng cuộc gọi.",
+        "Biểu tượng Muffle có màu đỏ khi micrô đang tắt, dù bạn ở trong ứng dụng nào."
+      ],
+      "faq": [
+        {
+          "q": "Chấm màu cam trên Mac của tôi nghĩa là gì?",
+          "a": "Có ứng dụng đang dùng micrô của bạn. Bấm vào chấm để xem đó là ứng dụng nào."
+        },
+        {
+          "q": "Làm sao để không ứng dụng nào nghe thấy tôi cùng lúc?",
+          "a": "Hãy tắt tiếng chính micrô. Với Muffle, một phím tắt hoặc một lần nhấn AirPods sẽ tắt mọi micrô cho đến khi bạn bật lại."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Cách tắt micrô tích hợp trên MacBook",
+      "description": "macOS không có công tắc tắt micrô tích hợp. Mỗi tùy chọn thực sự làm gì, từ âm lượng đầu vào đến gập nắp máy, và cách tắt tiếng mọi micrô cùng lúc.",
+      "h1": "Cách tắt micrô tích hợp trên MacBook",
+      "intro": [
+        "Trong macOS không có cài đặt nào tắt được micrô tích hợp. Bạn có thể giảm âm lượng, chặn micrô với từng ứng dụng hoặc dùng micrô khác, nhưng không cách nào là công tắc tắt thật sự.",
+        "Đây là điều mỗi tùy chọn thực sự làm, và cách tắt tiếng micrô tích hợp cùng mọi micrô khác chỉ bằng một phím."
+      ],
+      "native": {
+        "title": "Các lựa chọn của bạn trong macOS",
+        "items": [
+          "Giảm âm lượng: mở Cài đặt Hệ thống, chọn Âm thanh, rồi Đầu vào, chọn micrô của MacBook và kéo thanh trượt âm lượng đầu vào hết về bên trái. Đây là một mức âm, không phải công tắc, và ứng dụng có thể tăng lại.",
+          "Chặn với một ứng dụng: trong Cài đặt Hệ thống, mở Quyền riêng tư & Bảo mật, rồi Micrô, và tắt ứng dụng đó. Sau đó nó không thể dùng bất kỳ micrô nào.",
+          "Dùng micrô khác: chọn AirPods hoặc micrô ngoài làm đầu vào trong cài đặt Âm thanh. Các ứng dụng dùng thiết bị mặc định của hệ thống sẽ chuyển theo.",
+          "Gập nắp máy: trên MacBook có chip Apple hoặc chip T2, micrô tích hợp được ngắt bằng phần cứng khi nắp máy đóng."
+        ]
+      },
+      "steps_title": "Tắt tiếng trong mọi ứng dụng với Muffle",
+      "steps": [
+        "Cài đặt Muffle và cho phép truy cập micrô.",
+        "Nhấn Control-Option-M. Muffle tắt tiếng mọi micrô, kể cả micrô tích hợp, nên mọi ứng dụng chỉ nghe thấy im lặng.",
+        "Biểu tượng trên thanh menu có màu đỏ khi micrô đang tắt. Nhấn phím tắt lần nữa để bật lại.",
+        "Bật “Bắt đầu mọi cuộc gọi ở chế độ tắt tiếng” để tham gia mọi cuộc gọi với micrô đã tắt."
+      ],
+      "tips": [
+        "Thoát Muffle luôn bật lại micrô của bạn.",
+        "Một số micrô vẫn thu âm ở mức đầu vào thấp nhất. Tắt tiếng sẽ chặn mọi âm thanh từ micrô."
+      ],
+      "faq": [
+        {
+          "q": "Có thể tắt vĩnh viễn micrô tích hợp của Mac không?",
+          "a": "Không thể bằng cài đặt trong macOS. Bạn có thể chặn từng ứng dụng trong Quyền riêng tư & Bảo mật, hoặc tắt tiếng mọi micrô bằng Muffle, và chúng sẽ giữ nguyên trạng thái tắt tiếng cho đến khi bạn bật lại hoặc thoát ứng dụng."
+        },
+        {
+          "q": "Gập nắp MacBook có tắt micrô không?",
+          "a": "Có. Trên MacBook có chip Apple hoặc chip T2, micrô tích hợp được ngắt bằng phần cứng khi nắp máy đóng. AirPods hoặc micrô ngoài vẫn hoạt động."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Cách tắt tiếng FaceTime trên Mac: nút, AirPods hoặc phím tắt",
+      "description": "Tự tắt tiếng trong cuộc gọi FaceTime trên Mac bằng nút trong cửa sổ cuộc gọi, một lần nhấn AirPods hoặc một phím tắt hoạt động cả khi FaceTime chạy nền.",
+      "h1": "Cách tự tắt tiếng trong FaceTime trên Mac",
+      "intro": [
+        "Trong FaceTime trên Mac, nút tắt tiếng chỉ hiện ra khi bạn di con trỏ lên cửa sổ cuộc gọi. Nếu bạn đang làm việc trong ứng dụng khác trong lúc gọi, trước hết bạn phải tìm lại cửa sổ đó.",
+        "Muffle cho bạn một phím tắt tiếng hoạt động từ mọi ứng dụng, và nhắc bạn khi bạn nói trong lúc đang tắt tiếng. Thao tác nhấn AirPods vẫn hoạt động trong FaceTime như trước."
+      ],
+      "native": {
+        "title": "Các cách tắt tiếng của chính FaceTime",
+        "items": [
+          "Di con trỏ lên cửa sổ cuộc gọi và bấm nút tắt tiếng. Bấm lần nữa để bật tiếng. Người khác không nghe thấy bạn, nhưng bạn vẫn nghe thấy họ.",
+          "Với AirPods Pro, AirPods 3 trở lên hoặc AirPods Max, hãy nhấn thân tai nghe hoặc Digital Crown trong cuộc gọi. FaceTime hỗ trợ thao tác nhấn này từ macOS Sonoma.",
+          "Để lọc tiếng ồn xung quanh, trong cuộc gọi hãy bấm vào biểu tượng camera hoặc micrô trên thanh menu và chọn Tách lời nói trong Chế độ micrô."
+        ]
+      },
+      "steps_title": "Tắt tiếng FaceTime từ mọi ứng dụng",
+      "steps": [
+        "Cài đặt Muffle và cho phép truy cập micrô.",
+        "Bắt đầu hoặc tham gia cuộc gọi FaceTime.",
+        "Nhấn Control-Option-M trong bất kỳ ứng dụng nào để tắt tiếng. Biểu tượng Muffle chuyển sang màu đỏ và FaceTime chỉ nghe thấy im lặng.",
+        "Nhấn lần nữa để bật tiếng, hoặc giữ phím trong lúc tắt tiếng để nói."
+      ],
+      "tips": [
+        "Trong cuộc gọi FaceTime, thao tác nhấn AirPods vẫn thuộc về FaceTime: Muffle nhường lại và cho biết điều đó trong bảng điều khiển. Phím tắt và biểu tượng trên thanh menu của Muffle vẫn tắt tiếng cho bạn.",
+        "Nếu bạn bắt đầu nói trong lúc tắt tiếng, Muffle sẽ hiện lời nhắc “Bạn đang tắt tiếng”."
+      ],
+      "faq": [
+        {
+          "q": "Có phím tắt nào để tắt tiếng FaceTime trên Mac không?",
+          "a": "Hướng dẫn FaceTime của Apple chỉ mô tả nút tắt tiếng trong cửa sổ cuộc gọi. Phím tắt Control-Option-M của Muffle tắt tiếng bạn trong FaceTime và mọi ứng dụng khác, kể cả khi FaceTime chạy nền."
+        },
+        {
+          "q": "Có thể tắt tiếng FaceTime bằng AirPods trên Mac không?",
+          "a": "Có. Từ macOS Sonoma, hãy nhấn thân AirPods, hoặc Digital Crown trên AirPods Max, trong cuộc gọi."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "Dùng AirPods với Discord trên Mac: micrô, âm thanh và tắt tiếng",
+      "description": "Thiết lập AirPods trong Discord trên Mac, khắc phục âm thanh bị bẹt khi micrô của AirPods bật, và tắt tiếng bằng một lần nhấn hoặc một phím từ mọi ứng dụng.",
+      "h1": "Cách dùng AirPods với Discord trên Mac",
+      "intro": [
+        "AirPods dùng được với Discord trên Mac, nhưng có hai điều khiến nhiều người bất ngờ: Discord có thể vẫn dùng một micrô khác, và ngay khi micrô AirPods bật, mọi thứ bạn nghe đều trở nên bẹt.",
+        "Đây là cách thiết lập, lấy lại chất lượng âm thanh đầy đủ và tắt tiếng bằng AirPods hoặc một phím."
+      ],
+      "native": {
+        "title": "Thiết lập AirPods trong Discord",
+        "items": [
+          "Trước hết, kết nối AirPods với Mac. Nếu AirPods đang phát từ iPhone, hãy chọn chúng trên Mac trong Trung tâm điều khiển hoặc cài đặt Bluetooth.",
+          "Trong Discord, mở Cài đặt người dùng, vào mục giọng nói và video, rồi chọn AirPods làm thiết bị đầu vào và đầu ra.",
+          "Khi micrô AirPods đang được dùng, Bluetooth chuyển chúng sang chế độ cuộc gọi và âm thanh kém đi. Để có chất lượng đầy đủ, hãy chọn micrô của Mac làm đầu vào và giữ AirPods làm đầu ra.",
+          "Phím tắt tắt tiếng riêng của Discord trên Mac là Command-Shift-M."
+        ]
+      },
+      "steps_title": "Tắt tiếng Discord bằng AirPods",
+      "steps": [
+        "Cài đặt Muffle và cho phép truy cập micrô.",
+        "Tham gia một kênh thoại trong Discord.",
+        "Nhấn thân AirPods, hoặc Digital Crown trên AirPods Max, để tắt tiếng. Nhấn lần nữa để bật tiếng.",
+        "Hoặc nhấn Control-Option-M trong bất kỳ ứng dụng nào, và giữ phím trong lúc tắt tiếng để nói."
+      ],
+      "tips": [
+        "Hãy để “Gợi ý micrô tốt nhất cho căn phòng” luôn bật: trong phòng yên tĩnh, Muffle sẽ gợi ý micrô của Mac để AirPods tiếp tục phát với chất lượng đầy đủ.",
+        "Khóa mức micrô để tính năng tự động tăng âm của Discord không liên tục thay đổi nó."
+      ],
+      "faq": [
+        {
+          "q": "Vì sao Discord nghe tệ khi dùng AirPods trên Mac?",
+          "a": "Khi một ứng dụng dùng micrô AirPods, Bluetooth chuyển chúng sang chế độ cuộc gọi có chất lượng thấp hơn. Hãy dùng micrô của Mac làm đầu vào để giữ âm thanh đầy đủ."
+        },
+        {
+          "q": "Có thể tắt tiếng Discord bằng cách nhấn AirPods không?",
+          "a": "Có, với Muffle. Nhấn thân tai nghe trong cuộc gọi thoại để tắt hoặc bật tiếng, kể cả khi Discord chạy nền."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Teams không dùng micrô AirPods trên Mac? Cách khắc phục",
+      "description": "Microsoft Teams trên Mac không nghe thấy bạn qua AirPods? Kiểm tra kết nối, thiết bị trong Teams và quyền micrô, rồi tắt tiếng bằng một lần nhấn.",
+      "h1": "Teams không dùng micrô AirPods của bạn trên Mac?",
+      "intro": [
+        "Khi Teams không nghe thấy bạn qua AirPods, nguyên nhân gần như luôn là một trong ba điều: AirPods đang kết nối với thiết bị khác, Teams đang chọn micrô khác, hoặc Teams không được phép dùng micrô.",
+        "Đây là cách kiểm tra từng điều, và cách tắt tiếng Teams bằng AirPods khi mọi thứ đã hoạt động."
+      ],
+      "native": {
+        "title": "Khắc phục từng bước",
+        "items": [
+          "Đảm bảo AirPods đang kết nối với Mac chứ không phải iPhone. Chọn chúng trong Trung tâm điều khiển hoặc cài đặt Bluetooth.",
+          "Trong Teams, mở Cài đặt, vào mục thiết bị, rồi chọn AirPods làm micrô. Nếu không thấy trong danh sách, hãy thoát Teams và mở lại.",
+          "Mở Cài đặt Hệ thống, chọn Quyền riêng tư & Bảo mật, rồi Micrô, và kiểm tra rằng Microsoft Teams đang bật.",
+          "Teams trên trình duyệt thì cần quyền của trình duyệt. Hãy cho phép micrô khi trình duyệt hỏi."
+        ]
+      },
+      "steps_title": "Tắt tiếng Teams bằng AirPods",
+      "steps": [
+        "Cài đặt Muffle và cho phép truy cập micrô.",
+        "Tham gia cuộc họp Teams khi AirPods đã kết nối.",
+        "Nhấn thân AirPods, hoặc nhấn Control-Option-M trong bất kỳ ứng dụng nào, để tắt tiếng. Biểu tượng trên thanh menu chuyển sang màu đỏ.",
+        "Nhấn lần nữa để bật tiếng. Bảng điều khiển của Muffle cũng cho biết micrô nào đang được dùng."
+      ],
+      "tips": [
+        "Nếu AirPods nghe bẹt trong cuộc họp, đó là chế độ cuộc gọi của chúng, không phải lỗi. Dùng micrô của Mac làm đầu vào sẽ mang lại chất lượng đầy đủ.",
+        "Teams có thể vẫn hiển thị micrô đang bật, vì Muffle tắt tiếng chính micrô chứ không phải nút trong Teams. Mọi người chỉ nghe thấy im lặng khi biểu tượng Muffle có màu đỏ."
+      ],
+      "faq": [
+        {
+          "q": "Vì sao Teams không nhận micrô AirPods của tôi trên Mac?",
+          "a": "Thường là AirPods đang kết nối với thiết bị khác, Teams đang chọn micrô khác, hoặc Teams chưa có quyền dùng micrô. Hãy kiểm tra ba điều này rồi khởi động lại Teams."
+        },
+        {
+          "q": "Nhấn AirPods có tắt tiếng Teams không?",
+          "a": "Điều đó tùy vào phiên bản Teams, vì Teams có thể tự xử lý thao tác nhấn. Phím tắt và biểu tượng trên thanh menu của Muffle luôn tắt tiếng bạn trong mọi trường hợp."
+        }
+      ]
     }
   ],
   "support": {

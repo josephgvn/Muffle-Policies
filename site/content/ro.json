@@ -986,6 +986,205 @@
           "a": "Nu. Izolare voce elimină zgomotul de fundal în timp ce vorbiți. Dezactivarea oprește orice sunet de la microfon. Muffle dezactivează microfonul în sine cu AirPods sau cu o combinație de taste, în orice aplicație."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Ce aplicație folosește microfonul pe Mac? Punctul portocaliu",
+      "description": "Un punct portocaliu în bara de meniu înseamnă că o aplicație folosește microfonul Mac-ului. Iată cum vedeți care este, cum o opriți și cum dezactivați microfonul pentru toate aplicațiile.",
+      "h1": "Ce aplicație folosește microfonul Mac-ului dvs.?",
+      "intro": [
+        "Când o aplicație pornește microfonul Mac-ului, în dreapta sus în bara de meniu apare un punct portocaliu. Rămâne acolo cât timp microfonul este folosit.",
+        "Punctul vă spune că ceva ascultă, dar nu și ce. Iată cum găsiți aplicația, cum o opriți și cum vă asigurați că nicio aplicație nu vă aude când nu vreți."
+      ],
+      "native": {
+        "title": "Verificați doar cu macOS",
+        "items": [
+          "Faceți clic pe punctul portocaliu. Face parte din Centrul de control și arată ce aplicație vă folosește microfonul chiar acum.",
+          "Un punct verde înseamnă că o aplicație folosește camera.",
+          "Ca să opriți definitiv o aplicație, deschideți Configurări sistem, apoi Confidențialitate și securitate, apoi Microfon, și dezactivați-o. Lista arată ce aplicații au voie să folosească microfonul, nu care îl folosește acum.",
+          "Dacă punctul rămâne după un apel, poate că o filă din browser sau o aplicație de apeluri încă ține microfonul. Închideți fila sau ieșiți din aplicație."
+        ]
+      },
+      "steps_title": "Vedeți și dezactivați cu Muffle",
+      "steps": [
+        "Instalați Muffle și faceți clic pe pictograma sa din bara de meniu.",
+        "În partea de sus a panoului scrie ce aplicație are microfonul, de exemplu „Google Chrome utilizează microfonul”, alături de un indicator de nivel în timp real.",
+        "Apăsați Control-Opțiune-M ca să dezactivați microfonul. Muffle oprește microfonul însuși, așa că acea aplicație și toate celelalte aud doar liniște.",
+        "Activați opțiunea „Dezactivează la blocarea ecranului”, ca microfonul să nu rămână niciodată deschis cât sunteți plecat."
+      ],
+      "tips": [
+        "În timpul apelurilor, și Muffle păstrează o conexiune silențioasă cu microfonul, ca să primească apăsarea AirPods. Nu se înregistrează nimic, iar conexiunea se încheie odată cu apelul.",
+        "Pictograma Muffle este roșie cât timp microfonul este dezactivat, indiferent în ce aplicație sunteți."
+      ],
+      "faq": [
+        {
+          "q": "Ce înseamnă punctul portocaliu de pe Mac?",
+          "a": "O aplicație vă folosește microfonul. Faceți clic pe punct ca să vedeți care."
+        },
+        {
+          "q": "Cum împiedic toate aplicațiile să mă audă deodată?",
+          "a": "Dezactivați microfonul însuși. Cu Muffle, o singură scurtătură sau o apăsare pe AirPods oprește toate microfoanele până le reactivați."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Cum dezactivați microfonul încorporat al unui MacBook",
+      "description": "macOS nu are un comutator pentru microfonul încorporat. Ce face de fapt fiecare opțiune, de la volumul de intrare la capacul închis, și cum dezactivați toate microfoanele deodată.",
+      "h1": "Cum dezactivați microfonul încorporat al unui MacBook",
+      "intro": [
+        "În macOS nu există nicio configurare care să oprească microfonul încorporat. Îl puteți da mai încet, îl puteți bloca pentru anumite aplicații sau puteți folosi alt microfon, dar niciuna nu este un comutator adevărat.",
+        "Iată ce face de fapt fiecare opțiune și cum dezactivați cu o singură tastă microfonul încorporat și pe toate celelalte."
+      ],
+      "native": {
+        "title": "Opțiunile dvs. în macOS",
+        "items": [
+          "Dați-l mai încet: deschideți Configurări sistem, apoi Sunet, apoi Intrare, alegeți microfonul MacBook-ului și trageți glisorul pentru volumul de intrare complet spre stânga. Este un nivel, nu un comutator, iar aplicațiile îl pot ridica din nou.",
+          "Blocați-l pentru o aplicație: în Configurări sistem deschideți Confidențialitate și securitate, apoi Microfon, și dezactivați aplicația. Atunci nu mai poate folosi niciun microfon.",
+          "Folosiți alt microfon: alegeți AirPods sau un microfon extern ca intrare în configurările de sunet. Aplicațiile care urmează dispozitivul implicit al sistemului se schimbă odată cu el.",
+          "Închideți capacul: la MacBook-urile cu cip Apple sau cip T2, microfonul încorporat este deconectat hardware cât timp capacul este închis."
+        ]
+      },
+      "steps_title": "Dezactivați-l în toate aplicațiile cu Muffle",
+      "steps": [
+        "Instalați Muffle și permiteți accesul la microfon.",
+        "Apăsați Control-Opțiune-M. Muffle dezactivează toate microfoanele, inclusiv pe cel încorporat, așa că toate aplicațiile aud doar liniște.",
+        "Pictograma din bara de meniu este roșie cât timp microfonul este dezactivat. Apăsați din nou scurtătura ca să-l reactivați.",
+        "Activați opțiunea „Începe fiecare apel cu microfonul dezactivat” ca să intrați în fiecare apel cu microfonul dezactivat."
+      ],
+      "tips": [
+        "Când ieșiți din Muffle, microfonul se reactivează întotdeauna.",
+        "Unele microfoane captează sunet și la cel mai mic volum de intrare. Dezactivarea oprește orice sunet din microfon."
+      ],
+      "faq": [
+        {
+          "q": "Pot dezactiva definitiv microfonul încorporat al unui Mac?",
+          "a": "Nu printr-o configurare din macOS. Puteți bloca fiecare aplicație în Confidențialitate și securitate sau puteți dezactiva toate microfoanele cu Muffle. Rămân dezactivate până le reactivați sau ieșiți din aplicație."
+        },
+        {
+          "q": "Închiderea capacului MacBook-ului oprește microfonul?",
+          "a": "Da. La MacBook-urile cu cip Apple sau cip T2, microfonul încorporat este deconectat hardware cât timp capacul este închis. AirPods sau un microfon extern funcționează în continuare."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Cum dezactivați microfonul în FaceTime pe Mac: buton, AirPods, tastă",
+      "description": "Dezactivați-vă microfonul într-un apel FaceTime pe Mac cu butonul din fereastra apelului, o apăsare pe AirPods sau o scurtătură care funcționează și cu FaceTime în fundal.",
+      "h1": "Cum vă dezactivați microfonul în FaceTime pe Mac",
+      "intro": [
+        "În FaceTime pe Mac, butonul de dezactivare a microfonului apare doar când duceți cursorul peste fereastra apelului. Dacă lucrați în altă aplicație în timpul apelului, trebuie mai întâi să găsiți fereastra.",
+        "Muffle vă oferă o tastă de dezactivare care funcționează din orice aplicație și vă amintește când vorbiți cu microfonul dezactivat. Apăsarea pe AirPods funcționează în FaceTime ca înainte."
+      ],
+      "native": {
+        "title": "Metodele proprii ale FaceTime",
+        "items": [
+          "Duceți cursorul peste fereastra apelului și faceți clic pe butonul de dezactivare. Faceți clic din nou ca să reactivați microfonul. Ceilalți nu vă mai aud, dar dvs. îi auziți în continuare.",
+          "Cu AirPods Pro, AirPods 3 sau mai noi ori AirPods Max, apăsați tija sau Digital Crown în timpul apelului. FaceTime acceptă apăsarea începând cu macOS Sonoma.",
+          "Ca să filtrați zgomotul de fundal, în timpul apelului faceți clic pe iconița de cameră sau de microfon din bara de meniu și alegeți Izolare voce la Mod microfon."
+        ]
+      },
+      "steps_title": "Dezactivați FaceTime din orice aplicație",
+      "steps": [
+        "Instalați Muffle și permiteți accesul la microfon.",
+        "Porniți apelul FaceTime sau intrați în el.",
+        "Apăsați Control-Opțiune-M în orice aplicație ca să dezactivați microfonul. Pictograma Muffle devine roșie, iar FaceTime aude doar liniște.",
+        "Apăsați din nou ca să-l reactivați sau țineți apăsate tastele cât timp microfonul este dezactivat ca să vorbiți."
+      ],
+      "tips": [
+        "În apelurile FaceTime, apăsarea pe AirPods rămâne la FaceTime: Muffle se dă la o parte și arată asta în panoul său. Scurtătura și pictograma din bara de meniu vă dezactivează în continuare microfonul.",
+        "Dacă începeți să vorbiți cu microfonul dezactivat, Muffle afișează mementoul „Sunteți pe mut”."
+      ],
+      "faq": [
+        {
+          "q": "Există o scurtătură de tastatură pentru a dezactiva microfonul în FaceTime pe Mac?",
+          "a": "Ghidul FaceTime de la Apple descrie doar butonul din fereastra apelului. Scurtătura Control-Opțiune-M din Muffle vă dezactivează microfonul în FaceTime și în orice altă aplicație, chiar dacă FaceTime este în fundal."
+        },
+        {
+          "q": "Pot dezactiva microfonul în FaceTime cu AirPods pe Mac?",
+          "a": "Da. Începând cu macOS Sonoma, apăsați tija AirPods sau Digital Crown la AirPods Max în timpul apelului."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods cu Discord pe Mac: microfon, sunet și dezactivare",
+      "description": "Configurați AirPods în Discord pe Mac, reparați sunetul plat când pornește microfonul lor și dezactivați-vă microfonul cu o apăsare sau o tastă din orice aplicație.",
+      "h1": "Cum folosiți AirPods cu Discord pe Mac",
+      "intro": [
+        "AirPods funcționează în Discord pe Mac, dar două lucruri îi surprind pe mulți: Discord poate folosi în continuare alt microfon, iar de îndată ce pornește microfonul AirPods, tot ce auziți sună plat.",
+        "Iată cum le configurați, cum recuperați calitatea completă a sunetului și cum vă dezactivați microfonul cu AirPods sau cu o singură tastă."
+      ],
+      "native": {
+        "title": "Configurați AirPods în Discord",
+        "items": [
+          "Mai întâi conectați AirPods la Mac. Dacă redau de pe iPhone, alegeți-le pe Mac în Centrul de control sau în configurările Bluetooth.",
+          "În Discord, deschideți Setări utilizator, apoi secțiunea pentru voce și video, și alegeți AirPods ca dispozitiv de intrare și de ieșire.",
+          "Cât timp microfonul AirPods este folosit, Bluetooth le trece în modul de apel și sunetul se înrăutățește. Pentru calitate completă, alegeți microfonul Mac-ului ca intrare și păstrați AirPods ca ieșire.",
+          "Scurtătura proprie a Discord pentru dezactivarea microfonului pe Mac este Comandă-Shift-M."
+        ]
+      },
+      "steps_title": "Dezactivați Discord cu AirPods",
+      "steps": [
+        "Instalați Muffle și permiteți accesul la microfon.",
+        "Intrați într-un canal vocal din Discord.",
+        "Apăsați tija AirPods sau Digital Crown la AirPods Max ca să dezactivați microfonul. Apăsați din nou ca să-l reactivați.",
+        "Sau apăsați Control-Opțiune-M în orice aplicație și țineți apăsate tastele cât timp microfonul este dezactivat ca să vorbiți."
+      ],
+      "tips": [
+        "Lăsați activată opțiunea „Sugerează cel mai bun microfon pentru încăpere”: într-o cameră liniștită, Muffle vă sugerează microfonul Mac-ului, ca AirPods să redea în continuare la calitate completă.",
+        "Blocați nivelul microfonului, ca amplificarea automată din Discord să nu-l tot schimbe."
+      ],
+      "faq": [
+        {
+          "q": "De ce sună rău Discord cu AirPods pe Mac?",
+          "a": "Când o aplicație folosește microfonul AirPods, Bluetooth le trece într-un mod de apel cu calitate mai slabă. Folosiți microfonul Mac-ului ca intrare ca să păstrați sunetul complet."
+        },
+        {
+          "q": "Pot dezactiva microfonul în Discord cu o apăsare pe AirPods?",
+          "a": "Da, cu Muffle. Apăsați tija în timpul unui apel vocal ca să dezactivați sau să reactivați microfonul, chiar dacă Discord este în fundal."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Teams nu folosește microfonul AirPods pe Mac? Cum rezolvați",
+      "description": "Microsoft Teams pe Mac nu vă aude prin AirPods? Verificați conexiunea, dispozitivele din Teams și accesul la microfon, apoi dezactivați-vă microfonul cu o apăsare.",
+      "h1": "Teams nu folosește microfonul AirPods pe Mac?",
+      "intro": [
+        "Când Teams nu vă aude prin AirPods, aproape întotdeauna e vorba de unul dintre trei lucruri: AirPods sunt conectate la alt dispozitiv, în Teams este ales alt microfon sau Teams nu are voie să folosească microfonul.",
+        "Iată cum verificați fiecare lucru și cum vă dezactivați microfonul în Teams cu AirPods după ce totul funcționează."
+      ],
+      "native": {
+        "title": "Rezolvați pas cu pas",
+        "items": [
+          "Asigurați-vă că AirPods sunt conectate la Mac, nu la iPhone. Alegeți-le în Centrul de control sau în configurările Bluetooth.",
+          "În Teams, deschideți Setări, apoi secțiunea de dispozitive, și alegeți AirPods ca microfon. Dacă nu apar în listă, ieșiți din Teams și deschideți-l din nou.",
+          "Deschideți Configurări sistem, apoi Confidențialitate și securitate, apoi Microfon, și verificați că Microsoft Teams este activat.",
+          "Teams în browser are nevoie în schimb de permisiunea browserului. Permiteți microfonul când browserul vă întreabă."
+        ]
+      },
+      "steps_title": "Dezactivați Teams cu AirPods",
+      "steps": [
+        "Instalați Muffle și permiteți accesul la microfon.",
+        "Intrați în ședința Teams cu AirPods conectate.",
+        "Apăsați tija AirPods sau Control-Opțiune-M în orice aplicație ca să dezactivați microfonul. Pictograma din bara de meniu devine roșie.",
+        "Apăsați din nou ca să-l reactivați. Panoul Muffle arată și ce microfon este folosit."
+      ],
+      "tips": [
+        "Dacă AirPods sună plat în ședință, acesta este modul lor de apel, nu o defecțiune. Cu microfonul Mac-ului ca intrare, calitatea completă revine.",
+        "Teams poate arăta în continuare microfonul ca activ, pentru că Muffle dezactivează microfonul însuși, nu butonul din Teams. Toată lumea aude liniște cât timp pictograma Muffle este roșie."
+      ],
+      "faq": [
+        {
+          "q": "De ce nu detectează Teams microfonul AirPods pe Mac?",
+          "a": "De obicei, AirPods sunt conectate la alt dispozitiv, în Teams este ales alt microfon sau Teams nu are acces la microfon. Verificați aceste trei lucruri și reporniți Teams."
+        },
+        {
+          "q": "Apăsarea pe AirPods dezactivează microfonul în Teams?",
+          "a": "Depinde de versiunea Teams, pentru că Teams poate prelua singur apăsarea. Scurtătura Muffle și pictograma din bara de meniu vă dezactivează microfonul în orice caz."
+        }
+      ]
     }
   ],
   "support": {

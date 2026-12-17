@@ -986,6 +986,205 @@
           "a": "Nie. Izolacja głosu usuwa hałas w tle, gdy mówisz. Wyciszenie zatrzymuje cały dźwięk z mikrofonu. Muffle wycisza sam mikrofon za pomocą AirPods lub jednego skrótu, w każdej aplikacji."
         }
       ]
+    },
+    {
+      "slug": "which-app-is-using-microphone-mac",
+      "title": "Która aplikacja używa mikrofonu na Macu? Pomarańczowa kropka",
+      "description": "Pomarańczowa kropka na pasku menu oznacza, że jakaś aplikacja używa mikrofonu Maca. Zobacz, która to, jak ją zatrzymać i jak wyciszyć mikrofon dla wszystkich aplikacji.",
+      "h1": "Która aplikacja używa mikrofonu na Twoim Macu?",
+      "intro": [
+        "Gdy aplikacja włącza mikrofon Maca, w prawym górnym rogu paska menu pojawia się pomarańczowa kropka. Widać ją tak długo, jak mikrofon jest używany.",
+        "Kropka mówi, że coś słucha, ale nie mówi co. Oto jak znaleźć aplikację, zatrzymać ją i mieć pewność, że żadna aplikacja Cię nie słyszy, gdy tego nie chcesz."
+      ],
+      "native": {
+        "title": "Sprawdź w samym macOS",
+        "items": [
+          "Kliknij pomarańczową kropkę. Jest częścią centrum sterowania i pokazuje, która aplikacja używa teraz mikrofonu.",
+          "Zielona kropka oznacza, że aplikacja używa kamery.",
+          "Aby zablokować aplikację na stałe, otwórz Ustawienia systemowe, potem Prywatność i ochrona, potem Mikrofon, i wyłącz ją. Ta lista pokazuje, które aplikacje mogą używać mikrofonu, a nie która używa go teraz.",
+          "Jeśli kropka zostaje po rozmowie, karta przeglądarki albo aplikacja do rozmów może nadal mieć mikrofon. Zamknij kartę albo zakończ aplikację."
+        ]
+      },
+      "steps_title": "Zobacz i wycisz w Muffle",
+      "steps": [
+        "Zainstaluj Muffle i kliknij jego ikonę na pasku menu.",
+        "Na górze panelu widać, która aplikacja ma Twój mikrofon, na przykład „Google Chrome korzysta z Twojego mikrofonu”, razem ze wskaźnikiem poziomu na żywo.",
+        "Naciśnij Control-Option-M, aby się wyciszyć. Muffle wyłącza sam mikrofon, więc ta aplikacja i każda inna słyszą tylko ciszę.",
+        "Włącz opcję „Wycisz po zablokowaniu ekranu”, aby mikrofon nigdy nie zostawał włączony, gdy odchodzisz od komputera."
+      ],
+      "tips": [
+        "Podczas rozmów Muffle też utrzymuje ciche połączenie z mikrofonem, aby odbierać naciśnięcia AirPods. Nic nie jest nagrywane, a połączenie kończy się razem z rozmową.",
+        "Ikona Muffle jest czerwona, dopóki mikrofon jest wyłączony, niezależnie od aplikacji, w której jesteś."
+      ],
+      "faq": [
+        {
+          "q": "Co oznacza pomarańczowa kropka na moim Macu?",
+          "a": "Jakaś aplikacja używa Twojego mikrofonu. Kliknij kropkę, aby zobaczyć, która."
+        },
+        {
+          "q": "Jak sprawić, żeby żadna aplikacja mnie nie słyszała?",
+          "a": "Wycisz sam mikrofon. W Muffle jeden skrót albo naciśnięcie AirPods wyłącza wszystkie mikrofony, dopóki ich nie włączysz."
+        }
+      ]
+    },
+    {
+      "slug": "turn-off-built-in-microphone-mac",
+      "title": "Jak wyłączyć wbudowany mikrofon w MacBooku",
+      "description": "macOS nie ma wyłącznika wbudowanego mikrofonu. Co naprawdę robi każda opcja, od głośności wejściowej po zamkniętą pokrywę, i jak wyciszyć wszystkie mikrofony naraz.",
+      "h1": "Jak wyłączyć wbudowany mikrofon w MacBooku",
+      "intro": [
+        "W macOS nie ma ustawienia, które wyłącza wbudowany mikrofon. Możesz go ściszyć, zablokować dla wybranych aplikacji albo używać innego mikrofonu, ale żadna z tych opcji nie jest prawdziwym wyłącznikiem.",
+        "Oto co naprawdę robi każda opcja i jak wyciszyć wbudowany mikrofon, a także każdy inny, jednym klawiszem."
+      ],
+      "native": {
+        "title": "Twoje opcje w macOS",
+        "items": [
+          "Ścisz go: otwórz Ustawienia systemowe, potem Dźwięk i Wejście, wybierz mikrofon MacBooka i przeciągnij suwak głośności wejściowej do końca w lewo. To poziom, a nie wyłącznik, i aplikacje mogą go znowu podnieść.",
+          "Zablokuj go dla jednej aplikacji: w Ustawieniach systemowych otwórz Prywatność i ochrona, potem Mikrofon, i wyłącz aplikację. Wtedy nie może używać żadnego mikrofonu.",
+          "Używaj innego mikrofonu: wybierz AirPods albo zewnętrzny mikrofon jako wejście w ustawieniach dźwięku. Aplikacje, które korzystają z urządzenia systemowego, przełączą się razem z nim.",
+          "Zamknij pokrywę: w MacBookach z układem Apple albo układem T2 wbudowany mikrofon jest sprzętowo odłączany, gdy pokrywa jest zamknięta."
+        ]
+      },
+      "steps_title": "Wycisz go we wszystkich aplikacjach w Muffle",
+      "steps": [
+        "Zainstaluj Muffle i pozwól na dostęp do mikrofonu.",
+        "Naciśnij Control-Option-M. Muffle wycisza wszystkie mikrofony, także wbudowany, więc każda aplikacja słyszy tylko ciszę.",
+        "Ikona na pasku menu jest czerwona, dopóki mikrofon jest wyłączony. Naciśnij skrót ponownie, aby go włączyć.",
+        "Włącz opcję „Rozpoczynaj każde połączenie z wyciszonym mikrofonem”, aby dołączać do każdej rozmowy z wyłączonym mikrofonem."
+      ],
+      "tips": [
+        "Gdy zamkniesz Muffle, mikrofon zawsze znowu się włącza.",
+        "Niektóre mikrofony zbierają dźwięk nawet przy najniższej głośności wejściowej. Wyciszenie zatrzymuje cały dźwięk z mikrofonu."
+      ],
+      "faq": [
+        {
+          "q": "Czy da się na stałe wyłączyć wbudowany mikrofon w Macu?",
+          "a": "Nie za pomocą ustawienia w macOS. Możesz zablokować każdą aplikację w sekcji Prywatność i ochrona albo wyciszyć wszystkie mikrofony w Muffle. Zostają wyciszone, dopóki ich nie włączysz albo nie zamkniesz aplikacji."
+        },
+        {
+          "q": "Czy zamknięcie pokrywy MacBooka wyłącza mikrofon?",
+          "a": "Tak. W MacBookach z układem Apple albo układem T2 wbudowany mikrofon jest sprzętowo odłączany, gdy pokrywa jest zamknięta. AirPods albo zewnętrzny mikrofon nadal działają."
+        }
+      ]
+    },
+    {
+      "slug": "mute-facetime-on-mac",
+      "title": "Jak wyciszyć się w FaceTime na Macu: przycisk, AirPods, skrót",
+      "description": "Wycisz się w rozmowie FaceTime na Macu przyciskiem w oknie rozmowy, naciśnięciem AirPods albo skrótem, który działa, gdy FaceTime jest w tle.",
+      "h1": "Jak wyciszyć się w FaceTime na Macu",
+      "intro": [
+        "W FaceTime na Macu przycisk wyciszania pojawia się dopiero, gdy najedziesz wskaźnikiem na okno rozmowy. Jeśli w trakcie rozmowy pracujesz w innej aplikacji, najpierw musisz znaleźć to okno.",
+        "Muffle daje Ci klawisz wyciszania, który działa w każdej aplikacji, i przypomina, gdy mówisz z wyciszonym mikrofonem. Naciśnięcie AirPods działa w FaceTime tak jak wcześniej."
+      ],
+      "native": {
+        "title": "Sposoby wyciszania w samym FaceTime",
+        "items": [
+          "Najedź wskaźnikiem na okno rozmowy i kliknij przycisk wyciszania. Kliknij ponownie, aby włączyć mikrofon. Inni Cię nie słyszą, ale Ty nadal ich słyszysz.",
+          "Z AirPods Pro, AirPods 3 lub nowszymi albo AirPods Max naciśnij trzonek lub Digital Crown w trakcie rozmowy. FaceTime obsługuje to naciśnięcie od macOS Sonoma.",
+          "Aby odfiltrować hałas w tle, w trakcie rozmowy kliknij ikonę kamery lub mikrofonu na pasku menu i wybierz Izolacja głosu w menu Tryb mikrofonu."
+        ]
+      },
+      "steps_title": "Wycisz FaceTime z dowolnej aplikacji",
+      "steps": [
+        "Zainstaluj Muffle i pozwól na dostęp do mikrofonu.",
+        "Rozpocznij rozmowę FaceTime albo do niej dołącz.",
+        "Naciśnij Control-Option-M w dowolnej aplikacji, aby się wyciszyć. Ikona Muffle zmieni kolor na czerwony, a FaceTime słyszy tylko ciszę.",
+        "Naciśnij ponownie, aby włączyć mikrofon, albo przytrzymaj klawisze przy wyciszeniu, aby mówić."
+      ],
+      "tips": [
+        "Podczas rozmów FaceTime naciśnięcie AirPods zostaje przy FaceTime: Muffle ustępuje i pokazuje to w swoim panelu. Skrót i ikona na pasku menu nadal Cię wyciszają.",
+        "Jeśli zaczniesz mówić przy wyciszeniu, Muffle pokaże przypomnienie „Masz wyciszony mikrofon”."
+      ],
+      "faq": [
+        {
+          "q": "Czy jest skrót klawiszowy do wyciszania FaceTime na Macu?",
+          "a": "Podręcznik FaceTime od Apple opisuje tylko przycisk wyciszania w oknie rozmowy. Skrót Control-Option-M w Muffle wycisza Cię w FaceTime i każdej innej aplikacji, także gdy FaceTime jest w tle."
+        },
+        {
+          "q": "Czy mogę wyciszyć FaceTime za pomocą AirPods na Macu?",
+          "a": "Tak. Od macOS Sonoma naciśnij trzonek AirPods albo Digital Crown w AirPods Max w trakcie rozmowy."
+        }
+      ]
+    },
+    {
+      "slug": "airpods-discord-mac",
+      "title": "AirPods z Discordem na Macu: mikrofon, dźwięk i wyciszanie",
+      "description": "Skonfiguruj AirPods w Discordzie na Macu, napraw płaski dźwięk po włączeniu ich mikrofonu i wyciszaj się naciśnięciem albo jednym klawiszem z dowolnej aplikacji.",
+      "h1": "Jak używać AirPods z Discordem na Macu",
+      "intro": [
+        "AirPods działają w Discordzie na Macu, ale dwie rzeczy zaskakują wiele osób: Discord może dalej używać innego mikrofonu, a gdy tylko włączy się mikrofon AirPods, wszystko, co słyszysz, brzmi płasko.",
+        "Oto jak je skonfigurować, odzyskać pełną jakość dźwięku i wyciszać się za pomocą AirPods albo jednego klawisza."
+      ],
+      "native": {
+        "title": "Skonfiguruj AirPods w Discordzie",
+        "items": [
+          "Najpierw połącz AirPods z Makiem. Jeśli grają z iPhone'a, wybierz je na Macu w centrum sterowania albo w ustawieniach Bluetooth.",
+          "W Discordzie otwórz Ustawienia użytkownika, potem sekcję głosu i wideo, i wybierz AirPods jako urządzenie wejściowe i wyjściowe.",
+          "Gdy mikrofon AirPods jest używany, Bluetooth przełącza je w tryb rozmowy i dźwięk się pogarsza. Aby mieć pełną jakość, wybierz mikrofon Maca jako wejście, a AirPods zostaw jako wyjście.",
+          "Własny skrót Discorda do wyciszania na Macu to Command-Shift-M."
+        ]
+      },
+      "steps_title": "Wycisz Discorda za pomocą AirPods",
+      "steps": [
+        "Zainstaluj Muffle i pozwól na dostęp do mikrofonu.",
+        "Dołącz do kanału głosowego w Discordzie.",
+        "Naciśnij trzonek AirPods albo Digital Crown w AirPods Max, aby się wyciszyć. Naciśnij ponownie, aby włączyć mikrofon.",
+        "Albo naciśnij Control-Option-M w dowolnej aplikacji i przytrzymaj klawisze przy wyciszeniu, aby mówić."
+      ],
+      "tips": [
+        "Zostaw włączoną opcję „Sugeruj najlepszy mikrofon dla otoczenia”: w cichym pokoju Muffle proponuje mikrofon Maca, dzięki czemu AirPods dalej grają w pełnej jakości.",
+        "Zablokuj poziom mikrofonu, aby automatyczne wzmocnienie Discorda go ciągle nie zmieniało."
+      ],
+      "faq": [
+        {
+          "q": "Dlaczego Discord brzmi źle z AirPods na Macu?",
+          "a": "Gdy aplikacja używa mikrofonu AirPods, Bluetooth przełącza je w tryb rozmowy o niższej jakości. Używaj mikrofonu Maca jako wejścia, aby zachować pełny dźwięk."
+        },
+        {
+          "q": "Czy mogę wyciszyć Discorda naciśnięciem AirPods?",
+          "a": "Tak, z Muffle. Naciśnij trzonek w trakcie rozmowy głosowej, aby się wyciszyć albo włączyć mikrofon, także gdy Discord jest w tle."
+        }
+      ]
+    },
+    {
+      "slug": "teams-airpods-microphone-mac",
+      "title": "Teams nie używa mikrofonu AirPods na Macu? Jak to naprawić",
+      "description": "Microsoft Teams na Macu nie słyszy Cię przez AirPods? Sprawdź połączenie, urządzenia w Teams i dostęp do mikrofonu, a potem wyciszaj się naciśnięciem.",
+      "h1": "Teams nie używa mikrofonu Twoich AirPods na Macu?",
+      "intro": [
+        "Gdy Teams nie słyszy Cię przez AirPods, prawie zawsze chodzi o jedną z trzech rzeczy: AirPods są połączone z innym urządzeniem, w Teams wybrany jest inny mikrofon albo Teams nie ma dostępu do mikrofonu.",
+        "Oto jak sprawdzić każdą z nich i jak wyciszać Teams za pomocą AirPods, gdy wszystko już działa."
+      ],
+      "native": {
+        "title": "Napraw to krok po kroku",
+        "items": [
+          "Upewnij się, że AirPods są połączone z Makiem, a nie z iPhone'em. Wybierz je w centrum sterowania albo w ustawieniach Bluetooth.",
+          "W Teams otwórz Ustawienia, potem sekcję urządzeń, i wybierz AirPods jako mikrofon. Jeśli ich nie ma na liście, zamknij Teams i otwórz go ponownie.",
+          "Otwórz Ustawienia systemowe, potem Prywatność i ochrona, potem Mikrofon, i sprawdź, czy Microsoft Teams jest włączony.",
+          "Teams w przeglądarce potrzebuje zamiast tego zgody przeglądarki. Zezwól na mikrofon, gdy przeglądarka zapyta."
+        ]
+      },
+      "steps_title": "Wycisz Teams za pomocą AirPods",
+      "steps": [
+        "Zainstaluj Muffle i pozwól na dostęp do mikrofonu.",
+        "Dołącz do spotkania w Teams z połączonymi AirPods.",
+        "Naciśnij trzonek AirPods albo Control-Option-M w dowolnej aplikacji, aby się wyciszyć. Ikona na pasku menu zmieni kolor na czerwony.",
+        "Naciśnij ponownie, aby włączyć mikrofon. Panel Muffle pokazuje też, który mikrofon jest używany."
+      ],
+      "tips": [
+        "Jeśli AirPods brzmią płasko na spotkaniu, to ich tryb rozmowy, a nie usterka. Gdy używasz mikrofonu Maca jako wejścia, pełna jakość wraca.",
+        "Teams może nadal pokazywać mikrofon jako włączony, bo Muffle wycisza sam mikrofon, a nie przycisk w Teams. Wszyscy słyszą ciszę, dopóki ikona Muffle jest czerwona."
+      ],
+      "faq": [
+        {
+          "q": "Dlaczego Teams nie wykrywa mikrofonu moich AirPods na Macu?",
+          "a": "Zwykle AirPods są połączone z innym urządzeniem, w Teams wybrany jest inny mikrofon albo Teams nie ma dostępu do mikrofonu. Sprawdź te trzy rzeczy i uruchom Teams ponownie."
+        },
+        {
+          "q": "Czy naciśnięcie AirPods wycisza Teams?",
+          "a": "To zależy od wersji Teams, bo Teams może sam obsługiwać naciśnięcie. Skrót Muffle i ikona na pasku menu wyciszają Cię w każdym przypadku."
+        }
+      ]
     }
   ],
   "support": {

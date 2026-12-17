@@ -397,8 +397,8 @@ def page(lang, c, path, title, description, body, jsonld, languages, not_found=F
 # The same three things are named on every page, so search engines and AI assistants read them as one.
 APP_ID, ORG_ID, SITE_ID = NEW_BASE + "/#app", NEW_BASE + "/#organization", NEW_BASE + "/#website"
 # Update these two when a new version is on the App Store (and the version rows in content/en.json, under "about").
-VERSION = "1.0"
-RELEASED = "2026-10-07"
+VERSION = "1.1"
+RELEASED = "2026-12-15"
 
 
 def organization_ld():
@@ -767,23 +767,28 @@ def guide_native(g):
 
 # The guides to offer under each guide, closest topic first. A guide without an entry gets the next ones in the list.
 RELATED = {
-    "mute-with-airpods-on-mac": ["airpods-mute-not-working-on-mac", "mute-google-meet-with-airpods", "mute-zoom-with-airpods", "airpods-sound-quality-mac-calls"],
+    "mute-with-airpods-on-mac": ["airpods-mute-not-working-on-mac", "mute-facetime-on-mac", "mute-google-meet-with-airpods", "airpods-discord-mac"],
     "mute-google-meet-with-airpods": ["mute-browser-calls", "airpods-mute-not-working-on-mac", "mute-shortcuts-mac", "airpods-sound-quality-mac-calls"],
     "mute-zoom-with-airpods": ["mute-shortcuts-mac", "push-to-talk-on-mac", "airpods-mute-not-working-on-mac", "stop-apps-changing-mic-volume"],
-    "mute-microsoft-teams-with-airpods": ["mute-with-airpods-on-mac", "mute-shortcuts-mac", "push-to-talk-on-mac", "airpods-mute-not-working-on-mac"],
+    "mute-microsoft-teams-with-airpods": ["teams-airpods-microphone-mac", "mute-with-airpods-on-mac", "mute-shortcuts-mac", "push-to-talk-on-mac"],
     "mute-slack-huddles": ["mute-shortcuts-mac", "mute-discord-on-mac", "youre-muted-reminder", "mute-microphone-keyboard-shortcut-mac"],
-    "mute-discord-on-mac": ["push-to-talk-on-mac", "mute-shortcuts-mac", "stop-apps-changing-mic-volume", "mute-microphone-keyboard-shortcut-mac"],
+    "mute-discord-on-mac": ["airpods-discord-mac", "push-to-talk-on-mac", "mute-shortcuts-mac", "stop-apps-changing-mic-volume"],
     "mute-webex-on-mac": ["mute-zoom-with-airpods", "mute-microsoft-teams-with-airpods", "mute-microphone-keyboard-shortcut-mac", "youre-muted-reminder"],
     "mute-browser-calls": ["mute-google-meet-with-airpods", "airpods-mute-not-working-on-mac", "mute-microphone-on-mac", "voice-isolation-mac"],
-    "airpods-mute-not-working-on-mac": ["mute-with-airpods-on-mac", "mute-google-meet-with-airpods", "airpods-sound-quality-mac-calls", "mute-browser-calls"],
+    "airpods-mute-not-working-on-mac": ["mute-with-airpods-on-mac", "mute-google-meet-with-airpods", "airpods-sound-quality-mac-calls", "teams-airpods-microphone-mac"],
     "mute-microphone-keyboard-shortcut-mac": ["mute-shortcuts-mac", "push-to-talk-on-mac", "mute-microphone-on-mac", "mute-discord-on-mac"],
     "mute-shortcuts-mac": ["mute-microphone-keyboard-shortcut-mac", "push-to-talk-on-mac", "mute-zoom-with-airpods", "mute-microsoft-teams-with-airpods"],
     "push-to-talk-on-mac": ["mute-discord-on-mac", "mute-microphone-keyboard-shortcut-mac", "mute-shortcuts-mac", "mute-zoom-with-airpods"],
-    "stop-apps-changing-mic-volume": ["airpods-sound-quality-mac-calls", "voice-isolation-mac", "mute-microphone-on-mac", "mute-discord-on-mac"],
-    "mute-microphone-on-mac": ["mute-with-airpods-on-mac", "mute-microphone-keyboard-shortcut-mac", "mute-shortcuts-mac", "airpods-mute-not-working-on-mac"],
-    "youre-muted-reminder": ["mute-microphone-on-mac", "mute-microphone-keyboard-shortcut-mac", "mute-google-meet-with-airpods", "voice-isolation-mac"],
-    "airpods-sound-quality-mac-calls": ["mute-with-airpods-on-mac", "voice-isolation-mac", "airpods-mute-not-working-on-mac", "stop-apps-changing-mic-volume"],
+    "stop-apps-changing-mic-volume": ["airpods-sound-quality-mac-calls", "voice-isolation-mac", "mute-microphone-on-mac", "turn-off-built-in-microphone-mac"],
+    "mute-microphone-on-mac": ["turn-off-built-in-microphone-mac", "which-app-is-using-microphone-mac", "mute-with-airpods-on-mac", "mute-microphone-keyboard-shortcut-mac"],
+    "youre-muted-reminder": ["which-app-is-using-microphone-mac", "mute-microphone-on-mac", "mute-facetime-on-mac", "voice-isolation-mac"],
+    "airpods-sound-quality-mac-calls": ["mute-with-airpods-on-mac", "airpods-discord-mac", "teams-airpods-microphone-mac", "voice-isolation-mac"],
     "voice-isolation-mac": ["airpods-sound-quality-mac-calls", "stop-apps-changing-mic-volume", "youre-muted-reminder", "mute-microphone-on-mac"],
+    "which-app-is-using-microphone-mac": ["mute-microphone-on-mac", "turn-off-built-in-microphone-mac", "youre-muted-reminder", "mute-browser-calls"],
+    "turn-off-built-in-microphone-mac": ["mute-microphone-on-mac", "which-app-is-using-microphone-mac", "mute-microphone-keyboard-shortcut-mac", "airpods-sound-quality-mac-calls"],
+    "mute-facetime-on-mac": ["mute-with-airpods-on-mac", "mute-zoom-with-airpods", "youre-muted-reminder", "voice-isolation-mac"],
+    "airpods-discord-mac": ["mute-discord-on-mac", "airpods-sound-quality-mac-calls", "mute-with-airpods-on-mac", "push-to-talk-on-mac"],
+    "teams-airpods-microphone-mac": ["mute-microsoft-teams-with-airpods", "airpods-sound-quality-mac-calls", "mute-with-airpods-on-mac", "airpods-mute-not-working-on-mac"],
 }
 
 
